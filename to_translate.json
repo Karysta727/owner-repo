@@ -3257,15 +3257,15 @@
     "scene_name": "Never have I ever given a massage!"
   },
   {
-    "content": "*Massage*"
+    "content": "*Сделать массаж*"
   },
   {
-    "content": "*Don't massage*"
+    "content": "*Не делать массаж*"
   },
   {
     "id": "621",
-    "name": "Guy",
-    "text": "So how about that massage?"
+    "name": "Парень",
+    "text": "Так как насчёт того массажа?"
   },
   {
     "scene_name": "Never have I ever given a massage!"
@@ -3273,51 +3273,51 @@
   {
     "id": "622",
     "name": "Luna",
-    "text": "Don’t complain about back pain later!"
+    "text": "Только потом не жалуйся на боль в спине!"
   },
   {
     "id": "623",
-    "name": "Guy",
-    "text": "Just don’t injure me, okay?"
+    "name": "Парень",
+    "text": "Только не калечь меня, ладно?"
   },
   {
     "id": "624",
-    "name": "Guy",
-    "text": "We all know you’re the strongest one here!"
+    "name": "Парень",
+    "text": "Мы все знаем, что ты здесь самая сильная!"
   },
   {
     "id": "625",
     "name": "Luna",
-    "text": "Alright."
+    "text": "Ладно."
   },
   {
     "id": "626",
     "name": "Luna",
-    "text": "I know something truly amazing."
+    "text": "Я знаю кое-что поистине удивительное."
   },
   {
     "id": "627",
-    "text": "*Luna stands behind the man and places her hands on his neck.*"
+    "text": "*Луна встаёт за спиной парня и кладёт руки ему на шею.*"
   },
   {
     "id": "628",
     "name": "Luna",
-    "text": "I need you to relax."
+    "text": "Мне нужно, чтобы ты расслабился."
   },
   {
     "id": "629",
-    "name": "Guy",
-    "text": "I... can feel your... gloves."
+    "name": "Парень",
+    "text": "Я... чувствую твои... перчатки."
   },
   {
     "id": "630",
-    "name": "Guy",
-    "text": "Your leather gloves."
+    "name": "Парень",
+    "text": "Твои кожаные перчатки."
   },
   {
     "id": "631",
-    "name": "Guy",
-    "text": "Could you take them off so I can relax?"
+    "name": "Парень",
+    "text": "Могла бы ты их снять, чтобы я мог расслабиться?"
   },
   {
     "id": "632",
@@ -3327,235 +3327,235 @@
   {
     "id": "633",
     "name": "Luna",
-    "text": "Of course."
+    "text": "Конечно."
   },
   {
     "id": "634",
-    "name": "Guy",
-    "text": "*Luna takes off her gloves.*"
+    "name": "Парень",
+    "text": "*Луна снимает перчатки.*"
   },
   {
     "id": "635",
-    "name": "Guy",
-    "text": "Wow, I can feel your touch..."
+    "name": "Парень",
+    "text": "Ух, я чувствую твои прикосновения..."
   },
   {
     "id": "636",
-    "name": "Guy",
-    "text": "Your fingers..."
+    "name": "Парень",
+    "text": "Твои пальцы..."
   },
   {
     "id": "637",
     "name": "Luna",
-    "text": "Just relax."
+    "text": "Просто расслабься."
   },
   {
     "id": "638",
-    "name": "Guy",
-    "text": "Mmm... Okay."
+    "name": "Парень",
+    "text": "Ммм... Хорошо."
   },
   {
     "id": "639",
     "name": "Luna",
-    "text": "Well..."
+    "text": "Ну..."
   },
   {
     "id": "640",
-    "text": "*Luna carefully squeezes the man’s neck and runs her fingers along it.*"
+    "text": "*Луна осторожно разминает шею парня и проводит по ней пальцами.*"
   },
   {
     "id": "641",
-    "text": "*She gently massages between the bones and along the back of his head, feeling for the most sensitive spots.*"
+    "text": "*Она нежно массирует промежутки между позвонками и затылок, нащупывая самые чувствительные точки.*"
   },
   {
     "id": "642",
-    "name": "Guy",
-    "text": "Oho-ho... wow."
+    "name": "Парень",
+    "text": "Охо-хо... ничего себе."
   },
   {
     "id": "643",
-    "name": "Crowd",
-    "text": "Looks like he likes it."
+    "name": "Толпа",
+    "text": "Похоже, ему нравится."
   },
   {
     "id": "644",
-    "name": "Crowd",
-    "text": "Yeah... I would like it too."
+    "name": "Толпа",
+    "text": "Да уж... я бы тоже не отказался."
   },
   {
     "id": "645",
-    "text": "*Luna massages his shoulders and neck. A faint cracking sound rings out.*"
+    "text": "*Луна разминает его плечи и шею. Раздаётся тихий хруст.*"
   },
   {
     "id": "646",
-    "name": "Guy",
-    "text": "Oof!"
+    "name": "Парень",
+    "text": "Оф!"
   },
   {
     "id": "647",
     "name": "Luna",
-    "text": "Sorry!"
+    "text": "Прости!"
   },
   {
     "id": "648",
     "name": "Luna",
-    "text": "I’ll put it back!"
+    "text": "Сейчас поставлю на место!"
   },
   {
     "id": "649",
-    "name": "Guy",
-    "text": "Put it... back?!"
+    "name": "Парень",
+    "text": "Поставишь... на место?!"
   },
   {
     "id": "650",
-    "text": "*Luna pressures very specific points. Another cracking sound rings out, and the man sighs.*"
+    "text": "*Луна надавливает на определённые точки. Снова раздаётся хруст, и парень выдыхает.*"
   },
   {
     "id": "651",
-    "name": "Guy",
-    "text": "Haaaaaah!"
+    "name": "Парень",
+    "text": "Хааааах!"
   },
   {
     "id": "652",
-    "name": "Guy",
-    "text": "What was that?"
+    "name": "Парень",
+    "text": "Что это было?"
   },
   {
     "id": "653",
     "name": "Luna",
-    "text": "A relaxing massage, just like you wanted."
+    "text": "Расслабляющий массаж, как ты и хотел."
   },
   {
     "id": "654",
-    "name": "Guy",
-    "text": "That... wasn’t bad."
+    "name": "Парень",
+    "text": "Это... было неплохо."
   },
   {
     "id": "655",
-    "name": "Guy",
-    "text": "It’s as if I’ve experienced something new!"
+    "name": "Парень",
+    "text": "Как будто я пережил что-то новое!"
   },
   {
     "id": "656",
     "name": "Luna",
-    "text": "Men often say that after getting to know me."
+    "text": "Мужчины часто так говорят после знакомства со мной."
   },
   {
     "id": "657",
-    "name": "Guy",
-    "text": "I... need to catch my breath."
+    "name": "Парень",
+    "text": "Мне... нужно отдышаться."
   },
   {
     "id": "658",
     "name": "Luna",
-    "text": "Ha, I’m surprised you really thought you'd get a massage."
+    "text": "Ха, удивлена, что ты всерьёз думал, будто получишь массаж."
   },
   {
     "id": "659",
     "name": "Luna",
-    "text": "Do I look like a masseuse?"
+    "text": "Я похожа на массажистку?"
   },
   {
     "id": "660",
-    "name": "Guy",
-    "text": "Wait... but what about the rules?"
+    "name": "Парень",
+    "text": "Погоди... а как же правила?"
   },
   {
     "id": "661",
-    "name": "Guy",
-    "text": "You have to give a massage!"
+    "name": "Парень",
+    "text": "Ты же обязана сделать массаж!"
   },
   {
     "id": "662",
     "name": "Luna",
-    "text": "Hey, you should be glad I'm not going to touch you."
+    "text": "Эй, радуйся, что я вообще не собираюсь тебя трогать."
   },
   {
     "id": "663",
     "name": "Luna",
-    "text": "Your bones can’t handle it, believe me."
+    "text": "Твои кости этого не выдержат, поверь мне."
   },
   {
     "id": "664",
     "name": "Luna",
-    "text": "And I don’t do soft."
+    "text": "А мягко я не умею."
   },
   {
     "id": "665",
-    "name": "Guy",
-    "text": "That’s... darn!"
+    "name": "Парень",
+    "text": "Это... обидно!"
   },
   {
     "id": "666",
-    "name": "Crowd",
-    "text": "Aw, now nobody gets a massage."
+    "name": "Толпа",
+    "text": "Эх, теперь никто массаж не получит."
   },
   {
     "id": "667",
-    "name": "Crowd",
-    "text": "Yeah, bad luck, I guess."
+    "name": "Толпа",
+    "text": "Ага, не повезло, видимо."
   },
   {
     "id": "668",
-    "name": "Guy",
-    "text": "Fine, I’ll just have a drink then."
+    "name": "Парень",
+    "text": "Ладно, тогда я просто выпью."
   },
   {
     "id": "669",
-    "name": "Guy",
-    "text": "It was nice to see you and all that."
+    "name": "Парень",
+    "text": "Приятно было увидеться и всё такое."
   },
   {
     "id": "670",
-    "text": "*The guy drinks a bit more and looks at Luna for a moment.*"
+    "text": "*Парень делает ещё несколько глотков и на мгновение смотрит на Луну.*"
   },
   {
     "id": "671",
-    "text": "*He finally gets up from the table.*"
+    "text": "*Наконец он встаёт из-за стола.*"
   },
   {
     "id": "672",
-    "text": "*Another guy takes his place.*"
+    "text": "*Его место занимает другой парень.*"
   },
   {
     "scene_name": "Don't drink too much!"
   },
   {
     "id": "1000",
-    "text": "*Luna drains the mug... or tries to, at least.*"
+    "text": "*Луна осушает кружку... или, по крайней мере, пытается.*"
   },
   {
     "id": "1001",
-    "text": "*The last gulp is especially difficult, and Luna’s grip on her mug weakens. And so does her consciousness.*"
+    "text": "*Последний глоток даётся особенно тяжело, хватка Луны слабеет. Как и её сознание.*"
   },
   {
     "id": "1002",
-    "text": "*The mug falls on the floor, followed by Luna.*"
+    "text": "*Кружка падает на пол, следом за ней — Луна.*"
   },
   {
     "id": "1003",
-    "name": "Guy",
-    "text": "Uhh, guys?"
+    "name": "Парень",
+    "text": "Эм, ребята?"
   },
   {
     "id": "1004",
-    "name": "Crowd",
-    "text": "It looks like Luna lost the game."
+    "name": "Толпа",
+    "text": "Похоже, Луна проиграла в эту игру."
   },
   {
     "id": "1005",
-    "name": "Crowd",
-    "text": "And here I thought she’d be hardier."
+    "name": "Толпа",
+    "text": "А я-то думал, она выносливее."
   },
   {
     "id": "1006",
-    "name": "Crowd",
-    "text": "She was doing so well, I didn’t know she was at her limit."
+    "name": "Толпа",
+    "text": "Она так держалась, я и не знал, что она на пределе."
   },
   {
     "id": "1007",
-    "name": "Guy",
-    "text": "Stood in line for so long and didn’t get to drink with Luna anyway."
+    "name": "Парень",
+    "text": "Столь долго стоял в очереди и так и не выпил с Луной."
   },
   {
     "id": "1008",
@@ -3563,60 +3563,60 @@
   },
   {
     "id": "1009",
-    "name": "Guy",
-    "text": "Thanks for helping, she can recover here."
+    "name": "Парень",
+    "text": "Спасибо за помощь, пусть она здесь придёт в себя."
   },
   {
     "id": "1010",
-    "name": "Another guy",
-    "text": "No problem. Let’s go have a drink, maybe some other heroes will appear."
+    "name": "Другой парень",
+    "text": "Не за что. Пойдём выпьем, может, появятся ещё герои."
   },
   {
     "id": "1011",
-    "name": "Guy",
-    "text": "Yeah, hold on... I’ll just catch my breath."
+    "name": "Парень",
+    "text": "Да, погоди... я только отдышусь."
   },
   {
     "id": "1012",
-    "name": "Guy",
-    "text": "She’s so heavy with all that armor on!"
+    "name": "Парень",
+    "text": "Какая же она тяжёлая во всей этой броне!"
   },
   {
     "id": "1013",
-    "name": "Another guy",
-    "text": "You’re just weak!"
+    "name": "Другой парень",
+    "text": "Ты просто слабак!"
   },
   {
     "id": "1014",
-    "name": "Another guy",
-    "text": "We’ll be waiting inside."
+    "name": "Другой парень",
+    "text": "Мы будем ждать внутри."
   },
   {
     "scene_name": "Don't drink too much!"
   },
   {
     "id": "1015",
-    "name": "Guy",
-    "text": "Fffff..."
+    "name": "Парень",
+    "text": "Фффф..."
   },
   {
     "id": "1016",
-    "name": "Guy",
-    "text": "Phew."
+    "name": "Парень",
+    "text": "Уф."
   },
   {
     "id": "1017",
-    "name": "Guy",
-    "text": "The guys are right. I should start lifting."
+    "name": "Парень",
+    "text": "Ребята правы. Надо бы начать качаться."
   },
   {
     "id": "1018",
-    "name": "Guy",
-    "text": "I rarely have to carry a famous heroine to a stable, after all."
+    "name": "Парень",
+    "text": "Не каждый же день таскаешь известную героиню до конюшни."
   },
   {
     "id": "1019",
-    "name": "Guy",
+    "name": "Парень",
     "text": "..."
   },
   {
@@ -4083,80 +4083,80 @@
   {
     "id": "1104",
     "name": "Luna",
-    "text": "I don’t think I need a room anymore."
+    "text": "Не думаю, что комната мне теперь нужна."
   },
   {
     "id": "1105",
     "name": "TitDang",
-    "text": "You've reached one of the game's endings - Don't drink too much!"
+    "text": "Вы достигли одной из концовок игры — «Не пей слишком много!»"
   },
   {
     "id": "1106",
     "name": "TitDang",
-    "text": "There are 5 different endings in this version!"
+    "text": "В этой версии 5 разных концовок!"
   },
   {
     "id": "1107",
     "name": "TitDang",
-    "text": "Try to find them all!"
+    "text": "Попробуйте найти их все!"
   },
   {
     "id": "1108",
     "name": "TitDang",
-    "text": "And we will continue developing the story!"
+    "text": "А мы продолжим развивать историю!"
   },
   {
     "id": "1109",
     "name": "TitDang",
-    "text": "Support us (small button at the top) if you like this game!"
+    "text": "Поддержите нас (маленькая кнопка сверху), если вам нравится игра!"
   },
   {
     "scene_name": "It's better to be drunk"
   },
   {
     "id": "2000",
-    "name": "Guy",
-    "text": "*The next guy... the next few guys take his place.*"
+    "name": "Парень",
+    "text": "*Следующий парень... следующие несколько парней занимают его место.*"
   },
   {
     "id": "2001",
-    "name": "Guy",
-    "text": "*It seems an argument has broken out.*"
+    "name": "Парень",
+    "text": "*Кажется, разгорелся спор.*"
   },
   {
     "id": "2002",
-    "name": "Guy",
-    "text": "Hey, I’m next in line!"
+    "name": "Парень",
+    "text": "Эй, я следующий в очереди!"
   },
   {
     "id": "2003",
-    "name": "Another guy",
-    "text": "What the hell, man?"
+    "name": "Другой парень",
+    "text": "Какого чёрта, чувак?"
   },
   {
     "id": "2004",
-    "name": "Another guy",
-    "text": "I’m next!"
+    "name": "Другой парень",
+    "text": "Я следующий!"
   },
   {
     "id": "2005",
-    "name": "Guy",
-    "text": "I was standing in line!!"
+    "name": "Парень",
+    "text": "Я стоял в очереди!!"
   },
   {
     "id": "2006",
     "name": "Luna",
-    "text": "Hey boys!"
+    "text": "Эй, парни!"
   },
   {
     "id": "2007",
     "name": "Luna",
-    "text": "I think you’re a little overexcited!"
+    "text": "Мне кажется, вы немного разгорячились!"
   },
   {
     "id": "2008",
     "name": "Luna",
-    "text": "Let’s just calm down..."
+    "text": "Давайте просто успокоимся..."
   },
   {
     "id": "2009",
@@ -4438,559 +4438,559 @@
   {
     "id": "2061",
     "name": "TitDang",
-    "text": "You've reached one of the game's endings - It's better to be drunk!"
+    "text": "Вы достигли одной из концовок игры — «Лучше быть пьяным!»"
   },
   {
     "id": "2062",
     "name": "TitDang",
-    "text": "There are 5 different endings in this version!"
+    "text": "В этой версии 5 разных концовок!"
   },
   {
     "id": "2063",
     "name": "TitDang",
-    "text": "Try to find them all!"
+    "text": "Попробуйте найти их все!"
   },
   {
     "id": "2064",
     "name": "TitDang",
-    "text": "And we will continue developing the story!"
+    "text": "А мы продолжим развивать историю!"
   },
   {
     "id": "2065",
     "name": "TitDang",
-    "text": "Support us (small button at the top) if you like this game!"
+    "text": "Поддержите нас (маленькая кнопка сверху), если вам нравится игра!"
   },
   {
     "scene_name": "Let's destroy everything"
   },
   {
     "id": "3000",
-    "text": "*The guy takes a few more sips, but doesn’t get up from the table.*"
+    "text": "*Парень делает ещё несколько глотков, но не встаёт из-за стола.*"
   },
   {
     "id": "3001",
-    "text": "*Several people approach Luna. It seems they’re angry about something.*"
+    "text": "*К Луне подходят несколько человек. Кажется, они на что-то злятся.*"
   },
   {
     "id": "3002",
-    "name": "Guy",
-    "text": "You know, Luna, we think this is wrong."
+    "name": "Парень",
+    "text": "Знаешь, Луна, мы считаем, это неправильно."
   },
   {
     "id": "3003",
-    "name": "Guy",
-    "text": "You’re not following the rules. You’ve broken them yet again!"
+    "name": "Парень",
+    "text": "Ты не соблюдаешь правила. Ты снова их нарушила!"
   },
   {
     "id": "3004",
     "name": "Luna",
-    "text": "What do you mean?"
+    "text": "В каком смысле?"
   },
   {
     "id": "3005",
-    "name": "Guy",
-    "text": "People want fun, and you’re not giving them what they want."
+    "name": "Парень",
+    "text": "Люди хотят веселья, а ты не даёшь им того, чего они хотят."
   },
   {
     "id": "3006",
-    "text": "*The men are visibly angry.*"
+    "text": "*Мужчины заметно злятся.*"
   },
   {
     "id": "3007",
-    "name": "Guy",
-    "text": "What I mean is, we stand in line."
+    "name": "Парень",
+    "text": "Я к тому, что мы стоим в очереди."
   },
   {
     "id": "3008",
-    "name": "Guy",
-    "text": "We pay to enter, we pay for your and our drinks..."
+    "name": "Парень",
+    "text": "Мы платим за вход, платим за твою и нашу выпивку..."
   },
   {
     "id": "3009",
-    "name": "Crowd",
-    "text": "Yeah, this feels like a scam!"
+    "name": "Толпа",
+    "text": "Да, это похоже на развод!"
   },
   {
     "id": "3010",
-    "name": "Crowd",
-    "text": "You just want to profit from us!"
+    "name": "Толпа",
+    "text": "Ты просто хочешь нажиться на нас!"
   },
   {
     "id": "3011",
-    "name": "Owner",
-    "text": "*whispering* This is what I was talking about, Luna. You’ve made them angry."
+    "name": "Хозяин",
+    "text": "*шёпотом* Вот о чём я и говорил, Луна. Ты их разозлила."
   },
   {
     "id": "3012",
-    "name": "Owner",
-    "text": "*whispering* I know how tavern brawls start. If you don’t, you can watch."
+    "name": "Хозяин",
+    "text": "*шёпотом* Я знаю, как начинаются тавернные драки. Если не знаешь — можешь посмотреть."
   },
   {
     "id": "3013",
-    "name": "Crowd",
-    "text": "Not only are there barely any heroes here today, but the ones that are don’t play by the rules!"
+    "name": "Толпа",
+    "text": "Мало того, что героев сегодня почти нет, так ещё и те, что есть, не играют по правилам!"
   },
   {
     "id": "3014",
-    "name": "Crowd",
-    "text": "Yeah, not cool!"
+    "name": "Толпа",
+    "text": "Да, это не по-честному!"
   },
   {
     "id": "3015",
-    "name": "Crowd",
-    "text": "I want my money back!"
+    "name": "Толпа",
+    "text": "Верните мне деньги!"
   },
   {
     "id": "3016",
-    "name": "Crowd",
-    "text": "Me too!"
+    "name": "Толпа",
+    "text": "Мне тоже!"
   },
   {
     "id": "3017",
-    "name": "Crowd",
-    "text": "It’s all Luna’s fault!"
+    "name": "Толпа",
+    "text": "Всё из-за Луны!"
   },
   {
     "id": "3018",
-    "name": "Crowd",
-    "text": "She’s conspired with Owner to help him steal our money!!"
+    "name": "Толпа",
+    "text": "Она сговорилась с Хозяином, чтобы помогать ему воровать наши деньги!!"
   },
   {
     "id": "3019",
-    "name": "Crowd",
-    "text": "A real scam!"
+    "name": "Толпа",
+    "text": "Настоящий обман!"
   },
   {
     "id": "3020",
-    "name": "Crowd",
-    "text": "Booo, Luna!"
+    "name": "Толпа",
+    "text": "Буу, Луна!"
   },
   {
     "id": "3021",
-    "name": "Crowd",
-    "text": "Booooo!!!"
+    "name": "Толпа",
+    "text": "Буууу!!!"
   },
   {
     "id": "3022",
-    "text": "*The tension escalates, and the shouts of a few people quickly turn into the roar of a crowd.*"
+    "text": "*Напряжение растёт, и крики нескольких человек быстро превращаются в рёв толпы.*"
   },
   {
     "id": "3023",
-    "text": "*Someone grabs someone else, shoves them, the drunkest fall on the floor, and a brawl begins.*"
+    "text": "*Кто-то хватает другого, толкает, самые пьяные падают на пол — начинается драка.*"
   },
   {
     "id": "3024",
-    "text": "*Bottles and mugs are fashioned into weapons, and whoever didn’t get one uses a chair.*"
+    "text": "*Бутылки и кружки превращаются в оружие, а кому не досталось — машет стулом.*"
   },
   {
     "scene_name": "Let's destroy everything"
   },
   {
     "id": "3025",
-    "text": "*The tavern is suddenly flooded with moonlight, and beams of white knock down the troublemakers with overwhelming force, destroying the rest of the furniture in the process.*"
+    "text": "*Таверну внезапно заливает лунный свет, и белые лучи сокрушительной силой сбивают с ног зачинщиков, по пути уничтожая остатки мебели.*"
   },
   {
     "id": "3026",
-    "text": "*Everything ends as quickly as it started, and the only one on her feet is Luna.*"
+    "text": "*Всё заканчивается так же быстро, как началось, и на ногах остаётся лишь Луна.*"
   },
   {
     "id": "3027",
     "name": "Luna",
-    "text": "Be grateful that you’re still alive."
+    "text": "Радуйтесь, что ещё живы."
   },
   {
     "id": "3028",
     "name": "Luna",
-    "text": "Next time you’ll drop dead."
+    "text": "В следующий раз умрёте на месте."
   },
   {
     "id": "3029",
     "name": "Luna",
-    "text": "Now crawl away before I summon another Eclipse."
+    "text": "А теперь уползайте, пока я не призвала ещё одно Затмение."
   },
   {
     "id": "3030",
-    "name": "Owner",
-    "text": "Shit..."
+    "name": "Хозяин",
+    "text": "Чёрт..."
   },
   {
     "id": "3031",
-    "name": "Owner",
-    "text": "I’m afraid, Luna, that there will be no next time."
+    "name": "Хозяин",
+    "text": "Боюсь, Луна, что в следующий раз вас здесь не будет."
   },
   {
     "id": "3032",
     "name": "Luna",
-    "text": "What?"
+    "text": "Что?"
   },
   {
     "id": "3033",
-    "name": "Owner",
-    "text": "You injured my patrons... Broke my furniture..."
+    "name": "Хозяин",
+    "text": "Ты покалечила моих посетителей... Сломала мою мебель..."
   },
   {
     "id": "3034",
     "name": "Luna",
-    "text": "Wait! They started it! They broke it!"
+    "text": "Погоди! Это они начали! Это они сломали!"
   },
   {
     "id": "3035",
     "name": "Luna",
-    "text": "I was just defending myself!"
+    "text": "Я просто защищалась!"
   },
   {
     "id": "3036",
-    "name": "Owner",
-    "text": "That won’t do, Luna, you can’t injure my patrons!"
+    "name": "Хозяин",
+    "text": "Так дело не пойдёт, Луна, нельзя калечить моих посетителей!"
   },
   {
     "id": "3037",
-    "name": "Owner",
-    "text": "I will have to close this tavern’s doors to you."
+    "name": "Хозяин",
+    "text": "Мне придётся закрыть для вас двери этой таверны."
   },
   {
     "id": "3038",
-    "name": "Owner",
-    "text": "You’re costing me too much."
+    "name": "Хозяин",
+    "text": "Ты обходишься мне слишком дорого."
   },
   {
     "id": "3039",
-    "name": "Owner",
-    "text": "To cover these losses... I’ll need a hefty sum."
+    "name": "Хозяин",
+    "text": "Чтобы покрыть эти убытки... мне понадобится кругленькая сумма."
   },
   {
     "id": "3040",
-    "name": "Guy",
-    "text": "Ah... I can’t move..."
+    "name": "Парень",
+    "text": "Ах... я не могу двигаться..."
   },
   {
     "id": "3041",
-    "name": "Another guy",
-    "text": "I think I broke something!"
+    "name": "Другой парень",
+    "text": "Кажется, я что-то сломал!"
   },
   {
     "id": "3042",
     "name": "Luna",
-    "text": "You saw it! They started it!"
+    "text": "Вы же видели! Это они начали!"
   },
   {
     "id": "3043",
     "name": "Luna",
-    "text": "It was self-defense!"
+    "text": "Это была самооборона!"
   },
   {
     "id": "3044",
-    "name": "Owner",
-    "text": "I’m used to tavern brawls, but for someone to destroy everything like that..."
+    "name": "Хозяин",
+    "text": "Я привык к тавернным дракам, но чтобы вот так всё разрушить..."
   },
   {
     "id": "3045",
     "name": "Luna",
-    "text": "This is a hero tavern!"
+    "text": "Это таверна героев!"
   },
   {
     "id": "3046",
     "name": "Luna",
-    "text": "You can’t just kick me out!"
+    "text": "Нельзя просто взять и выгнать меня!"
   },
   {
     "id": "3047",
     "name": "Luna",
-    "text": "I'll pay!"
+    "text": "Я заплачу!"
   },
   {
     "id": "3048",
-    "name": "Owner",
-    "text": "And what about the damage to my reputation?"
+    "name": "Хозяин",
+    "text": "А как же ущерб для моей репутации?"
   },
   {
     "id": "3049",
-    "name": "Owner",
-    "text": "I must do something."
+    "name": "Хозяин",
+    "text": "Я должен что-то с этим сделать."
   },
   {
     "id": "3050",
     "name": "Luna",
-    "text": "No, wait!"
+    "text": "Нет, погоди!"
   },
   {
     "id": "3051",
     "name": "Luna",
-    "text": "We can fix this, I’m sure!"
+    "text": "Мы можем это уладить, я уверена!"
   },
   {
     "id": "3052",
     "name": "Luna",
-    "text": "We can... make a deal, right?"
+    "text": "Мы можем... договориться, да?"
   },
   {
     "id": "3053",
-    "name": "Owner",
-    "text": "You don’t want to be kicked out that much?"
+    "name": "Хозяин",
+    "text": "Не так уж ты и боишься быть выгнанной?"
   },
   {
     "id": "3054",
     "name": "Luna",
-    "text": "It would be a disgrace! A hero kicked out of the hero tavern..."
+    "text": "Это был бы позор! Героя выгнали из таверны героев..."
   },
   {
     "id": "3055",
-    "name": "Owner",
-    "text": "Alright."
+    "name": "Хозяин",
+    "text": "Ладно."
   },
   {
     "id": "3056",
-    "name": "Owner",
-    "text": "I’ve got an idea."
+    "name": "Хозяин",
+    "text": "У меня есть идея."
   },
   {
     "id": "3057",
-    "text": "*Special day! Today the only waitress is Luna!*"
+    "text": "*Особенный день! Сегодня единственная официантка — Луна!*"
   },
   {
     "id": "3058",
-    "name": "Owner",
-    "text": "Luna!"
+    "name": "Хозяин",
+    "text": "Луна!"
   },
   {
     "id": "3059",
-    "name": "Owner",
-    "text": "Table four is still waiting for their order!"
+    "name": "Хозяин",
+    "text": "Четвёртый столик всё ещё ждёт свой заказ!"
   },
   {
     "id": "3060",
     "name": "Luna",
-    "text": "Yes, yes!"
+    "text": "Да, да!"
   },
   {
     "id": "3061",
     "name": "Luna",
-    "text": "I hear you..."
+    "text": "Слышу, слышу..."
   },
   {
     "id": "3062",
-    "name": "Owner",
-    "text": "And the beer for those lads in the corner’s been ready for a while!"
+    "name": "Хозяин",
+    "text": "И пиво для тех ребят в углу давно готово!"
   },
   {
     "id": "3063",
     "name": "Luna",
-    "text": "Yes, yes..."
+    "text": "Да, да..."
   },
   {
     "id": "3064",
     "name": "Luna",
-    "text": "Is it just me... or are there even more clients than during an open house today?!"
+    "text": "Мне кажется, или посетителей сегодня даже больше, чем в день открытых дверей?!"
   },
   {
     "id": "3065",
-    "name": "Owner",
-    "text": "Don’t get distracted!"
+    "name": "Хозяин",
+    "text": "Не отвлекайся!"
   },
   {
     "id": "3066",
-    "name": "Owner",
-    "text": "We’ll keep working until we restore my reputation!"
+    "name": "Хозяин",
+    "text": "Будем работать, пока не восстановим мою репутацию!"
   },
   {
     "id": "3067",
     "name": "TitDang",
-    "text": "You've reached one of the game's endings - Let's destroy everything!"
+    "text": "Вы достигли одной из концовок игры — «Давайте всё разрушим!»"
   },
   {
     "id": "3068",
     "name": "TitDang",
-    "text": "There are 5 different endings in this version!"
+    "text": "В этой версии 5 разных концовок!"
   },
   {
     "id": "3069",
     "name": "TitDang",
-    "text": "Try to find them all!"
+    "text": "Попробуйте найти их все!"
   },
   {
     "id": "3070",
     "name": "TitDang",
-    "text": "And we will continue developing the story!"
+    "text": "А мы продолжим развивать историю!"
   },
   {
     "id": "3071",
     "name": "TitDang",
-    "text": "Support us (small button at the top) if you like this game!"
+    "text": "Поддержите нас (маленькая кнопка сверху), если вам нравится игра!"
   },
   {
     "scene_name": "Shit-faced Luna and her friends"
   },
   {
     "id": "4000",
-    "text": "*Several people approach Luna. It seems they’re angry about something.*"
+    "text": "*К Луне подходят несколько человек. Кажется, они на что-то злятся.*"
   },
   {
     "id": "4001",
-    "name": "Guy",
-    "text": "You know, Luna, we think this is wrong."
+    "name": "Парень",
+    "text": "Знаешь, Луна, мы считаем, это неправильно."
   },
   {
     "id": "4002",
-    "name": "Guy",
-    "text": "You’re not following the rules. You’ve broken them yet again!"
+    "name": "Парень",
+    "text": "Ты не соблюдаешь правила. Ты снова их нарушила!"
   },
   {
     "id": "4003",
     "name": "Luna",
-    "text": "What do you mean?"
+    "text": "В каком смысле?"
   },
   {
     "id": "4004",
-    "name": "Guy",
-    "text": "People want fun, and you’re not giving them what they want."
+    "name": "Парень",
+    "text": "Люди хотят веселья, а ты не даёшь им того, чего они хотят."
   },
   {
     "id": "4005",
-    "text": "*The men are visibly angry.*"
+    "text": "*Мужчины заметно злятся.*"
   },
   {
     "id": "4006",
-    "name": "Guy",
-    "text": "What I mean is, we stand in line."
+    "name": "Парень",
+    "text": "Я к тому, что мы стоим в очереди."
   },
   {
     "id": "4007",
-    "name": "Guy",
-    "text": "We pay to enter, we pay for your and our drinks..."
+    "name": "Парень",
+    "text": "Мы платим за вход, платим за твою и нашу выпивку..."
   },
   {
     "id": "4008",
-    "name": "Crowd",
-    "text": "Yeah, this feels like a scam!"
+    "name": "Толпа",
+    "text": "Да, это похоже на развод!"
   },
   {
     "id": "4009",
-    "name": "Crowd",
-    "text": "You just want to profit from us!"
+    "name": "Толпа",
+    "text": "Ты просто хочешь нажиться на нас!"
   },
   {
     "id": "4010",
-    "name": "Owner",
-    "text": "*whispering* This is what I was talking about, Luna. You’ve made them angry."
+    "name": "Хозяин",
+    "text": "*шёпотом* Вот о чём я и говорил, Луна. Ты их разозлила."
   },
   {
     "id": "4011",
-    "name": "Owner",
-    "text": "*whispering* I know how tavern brawls start. If you don’t, you can watch."
+    "name": "Хозяин",
+    "text": "*шёпотом* Я знаю, как начинаются тавернные драки. Если не знаешь — можешь посмотреть."
   },
   {
     "id": "4012",
-    "name": "Crowd",
-    "text": "Not only are there barely any heroes here today, but the ones that are don’t play by the rules!"
+    "name": "Толпа",
+    "text": "Мало того, что героев сегодня почти нет, так ещё и те, что есть, не играют по правилам!"
   },
   {
     "id": "4013",
-    "name": "Crowd",
-    "text": "Yeah, not cool!"
+    "name": "Толпа",
+    "text": "Да, это не по-честному!"
   },
   {
     "id": "4014",
-    "name": "Crowd",
-    "text": "I want my money back!"
+    "name": "Толпа",
+    "text": "Верните мне деньги!"
   },
   {
     "id": "4015",
-    "name": "Crowd",
-    "text": "Me too!"
+    "name": "Толпа",
+    "text": "Мне тоже!"
   },
   {
     "id": "4016",
-    "name": "Crowd",
-    "text": "It’s all Luna’s fault!"
+    "name": "Толпа",
+    "text": "Всё из-за Луны!"
   },
   {
     "id": "4017",
-    "name": "Crowd",
-    "text": "She’s conspired with Owner to help him steal our money!!"
+    "name": "Толпа",
+    "text": "Она сговорилась с Хозяином, чтобы помогать ему воровать наши деньги!!"
   },
   {
     "id": "4018",
-    "name": "Crowd",
-    "text": "A real scam!"
+    "name": "Толпа",
+    "text": "Настоящий обман!"
   },
   {
     "id": "4019",
-    "name": "Crowd",
-    "text": "Booo, Luna!"
+    "name": "Толпа",
+    "text": "Буу, Луна!"
   },
   {
     "id": "4020",
-    "name": "Crowd",
-    "text": "Booooo!!!"
+    "name": "Толпа",
+    "text": "Буууу!!!"
   },
   {
     "id": "4021",
-    "text": "*The tension escalates, and the shouts of a few people quickly turn into the roar of a crowd.*"
+    "text": "*Напряжение растёт, и крики нескольких человек быстро превращаются в рёв толпы.*"
   },
   {
     "id": "4022",
-    "text": "*Someone grabs someone else, shoves them, the drunkest fall on the floor, and a brawl begins.*"
+    "text": "*Кто-то хватает другого, толкает, самые пьяные падают на пол — начинается драка.*"
   },
   {
     "id": "4023",
-    "text": "*Bottles and mugs are fashioned into weapons, and whoever didn’t get one uses a chair.*"
+    "text": "*Бутылки и кружки превращаются в оружие, а кому не досталось — машет стулом.*"
   },
   {
     "id": "4024",
-    "text": "*It doesn’t last long, and ends as quickly as it started.*"
+    "text": "*Драка длится недолго и заканчивается так же быстро, как началась.*"
   },
   {
     "id": "4025",
-    "text": "*The bruised patrons nurse their injuries and catch their breath.* Some dust themselves off and leave the tavern, some sit down and the drunkest stay on the floor.*"
+    "text": "*Побитые посетители охают, потирая ушибы, и переводят дыхание. Кто-то отряхивается и уходит из таверны, кто-то садится, а самые пьяные так и остаются лежать на полу.*"
   },
   {
     "id": "4026",
-    "text": "*Luna, too, lies on the floor next to one of the tables.*"
+    "text": "*Луна тоже лежит на полу рядом с одним из столов.*"
   },
   {
     "id": "4027",
     "name": "Luna",
-    "text": "Ahh..."
+    "text": "Ах..."
   },
   {
     "id": "4028",
     "name": "Luna",
-    "text": "So much alcohol my strength betrayed me... hic..."
+    "text": "Столько алкоголя, что силы меня покинули... ик..."
   },
   {
     "id": "4029",
     "name": "Luna",
-    "text": "I... Can’t even move..."
+    "text": "Я... не могу даже пошевелиться..."
   },
   {
     "id": "4030",
-    "name": "Guy",
-    "text": "Heh, looks like Luna got so drunk she couldn’t handle ordinary men."
+    "name": "Парень",
+    "text": "Хе, похоже, Луна так напилась, что обычных мужчин одолеть не смогла."
   },
   {
     "id": "4031",
-    "name": "Another guy",
-    "text": "And here I thought heroes were invincible."
+    "name": "Другой парень",
+    "text": "А я-то думал, герои непобедимы."
   },
   {
     "id": "4032",
-    "name": "Another guy",
-    "text": "Can’t hold her drink at all."
+    "name": "Другой парень",
+    "text": "Совершенно не умеет пить."
   },
   {
     "id": "4033",
-    "name": "Guy",
-    "text": "This is the same Luna that mows down creeps by the dozen?"
+    "name": "Парень",
+    "text": "Это та самая Луна, что выкашивает крипов десятками?"
   },
   {
     "id": "4034",
-    "name": "Guy",
-    "text": "Not like her at all."
+    "name": "Парень",
+    "text": "Совсем на неё не похоже."
   },
   {
     "id": "4035",
-    "name": "Another guy",
-    "text": "She got what was coming to her!"
+    "name": "Другой парень",
+    "text": "Так ей и надо!"
   },
   {
     "id": "4036",
@@ -5144,42 +5144,42 @@
   {
     "id": "4061",
     "name": "Luna",
-    "text": "Damn it... I shouldn't mix alcohol, fights and a lot of men in one room..."
+    "text": "Чёрт... не стоило смешивать в одной комнате алкоголь, драку и кучу мужчин..."
   },
   {
     "id": "4062",
     "name": "Luna",
-    "text": "Just like the old days..."
+    "text": "Прямо как в старые времена..."
   },
   {
     "id": "4063",
-    "name": "Guy",
-    "text": "Never would have thought Luna would enjoy this!"
+    "name": "Парень",
+    "text": "Никогда бы не подумал, что Луне это понравится!"
   },
   {
     "id": "4064",
-    "name": "Guy",
-    "text": "But it looks like I’m done."
+    "name": "Парень",
+    "text": "Но, похоже, я закончил."
   },
   {
     "id": "4065",
-    "name": "Owner",
-    "text": "Order another tincture, you’ll have more energy immediately!"
+    "name": "Хозяин",
+    "text": "Заказывайте ещё настойку — сразу прибавится сил!"
   },
   {
     "id": "4066",
-    "name": "Guy",
-    "text": "What a crook you are!"
+    "name": "Парень",
+    "text": "Ну и жулик же ты!"
   },
   {
     "id": "4067",
-    "name": "Guy",
-    "text": "I don’t have the money or the desire."
+    "name": "Парень",
+    "text": "У меня нет ни денег, ни желания."
   },
   {
     "id": "4068",
-    "name": "Guy",
-    "text": "Time to get out of here."
+    "name": "Парень",
+    "text": "Пора сматываться отсюда."
   },
   {
     "id": "4069",
@@ -5193,23 +5193,23 @@
   },
   {
     "id": "4071",
-    "name": "Owner",
+    "name": "Хозяин",
     "text": "..."
   },
   {
     "id": "4072",
-    "name": "Owner",
-    "text": "Well."
+    "name": "Хозяин",
+    "text": "Что ж."
   },
   {
     "id": "4073",
-    "name": "Owner",
-    "text": "Luna, I’m afraid that with the mess they’ve made because of you I can’t let you use my room."
+    "name": "Хозяин",
+    "text": "Луна, боюсь, с учётом того беспорядка, который они устроили из-за тебя, я не могу позволить тебе пользоваться моей комнатой."
   },
   {
     "id": "4074",
-    "name": "Owner",
-    "text": "At least I've managed to compensate for the losses somewhat by selling the potency tincture."
+    "name": "Хозяин",
+    "text": "По крайней мере, мне удалось частично компенсировать убытки, продавая настойку потенции."
   },
   {
     "id": "4075",
@@ -5219,32 +5219,32 @@
   {
     "id": "4076",
     "name": "Luna",
-    "text": "I’ll never come to an open house again..."
+    "text": "Больше я никогда не приду на день открытых дверей..."
   },
   {
     "id": "4077",
     "name": "TitDang",
-    "text": "You've reached one of the game's endings - Shit-faced Luna and her friends!"
+    "text": "Вы достигли одной из концовок игры — «Пьяная Луна и её друзья!»"
   },
   {
     "id": "4078",
     "name": "TitDang",
-    "text": "There are 5 different endings in this version!"
+    "text": "В этой версии 5 разных концовок!"
   },
   {
     "id": "4079",
     "name": "TitDang",
-    "text": "Try to find them all!"
+    "text": "Попробуйте найти их все!"
   },
   {
     "id": "4080",
     "name": "TitDang",
-    "text": "And we will continue developing the story!"
+    "text": "А мы продолжим развивать историю!"
   },
   {
     "id": "4081",
     "name": "TitDang",
-    "text": "Support us (small button at the top) if you like this game!"
+    "text": "Поддержите нас (маленькая кнопка сверху), если вам нравится игра!"
   },
   {
     "scene_name": "Luna takes a break"
