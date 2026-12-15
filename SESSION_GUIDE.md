@@ -20,11 +20,11 @@
 - Переводятся `text` и имена в `name`; `scene_name` не переводится.
 - **Все имена персонажей переводятся на русский.** Герои Dota 2 — по официальной
   русской локализации: Luna→Луна, Lanaya→Ланая, Lyralei→Лиралей, Lina→Лина,
-  Rylai→Райлай, Mirana→Мирана, Tusk→Туск, Bristleback→Бристлбек, Tresdin→Тресдин,
-  Axe→Акс, Anti-Mage→Антимаг, Shadow Demon→Теневой демон, Sagan→Саган,
+  Rylai→Рийлай, Mirana→Мирана, Tusk→Таск, Bristleback→Бристлбек, Tresdin→Тресдин,
+  Axe→Акс, Anti-Mage→Антимаг, Shadow Demon→Шадоу демон, Sagan→Саган,
   Selemene→Селемина, Nova→Нова, Roshan→Рошан, Aegis→Эгида, creep→крип.
-  Прочие: Higgs→Хиггс, Mimihr→Мимир, Goodkind→Гудкинд, Matt→Мэтт, Patt→Пэтт,
-  Jackie→Джеки, Whisper of the Dread→Шёпот Ужаса. TitDang НЕ переводить.
+  Прочие: Higgs→Хиггс, Mimihr→Мимир, Goodkind→Гудкайнд, Matt→Мэтт, Patt→Пэтт,
+  Jackie→Джеки, Whisper of the Dread — не переводить (предмет Dota 2). TitDang НЕ переводить.
   Полный список — в translation-notes.md.
 - Безымянные: Owner→Хозяин, Crowd→Толпа, Guy→Парень, Man→Мужчина, Someone→Кто-то,
   Someone behind→Кто-то за спиной, Creep in the tavern→Крип в таверне и т.д.
