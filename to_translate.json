@@ -735,22 +735,22 @@
   },
   {
     "id": "144",
-    "text": "*The guy gets up from the table and another one immediately takes his place*"
+    "text": "*Парень встаёт из-за стола, и его место тут же занимает другой*"
   },
   {
     "id": "145",
-    "name": "Guy",
-    "text": "Hi Luna!"
+    "name": "Парень",
+    "text": "Привет, Луна!"
   },
   {
     "id": "146",
-    "name": "Guy",
-    "text": "I really am glad to see you in this tavern!"
+    "name": "Парень",
+    "text": "Я правда рад видеть тебя в этой таверне!"
   },
   {
     "id": "147",
-    "name": "Guy",
-    "text": "I... I’m a little nervous!"
+    "name": "Парень",
+    "text": "Я... я немного нервничаю!"
   },
   {
     "scene_name": "Luna in the Bar"
@@ -763,8 +763,8 @@
   },
   {
     "id": "148",
-    "name": "Guy",
-    "text": "Let’s just have a drink first!"
+    "name": "Парень",
+    "text": "Давай сначала просто выпьем!"
   },
   {
     "scene_name": "Luna in the Bar"
@@ -772,55 +772,55 @@
   {
     "id": "149",
     "name": "Luna",
-    "text": "Glad to see me?"
+    "text": "Рада меня видеть?"
   },
   {
     "id": "150",
     "name": "Luna",
-    "text": "Then to our meeting!"
+    "text": "Тогда за нашу встречу!"
   },
   {
     "id": "151",
-    "text": "*Luna takes a few gulps, the guy follows her lead.*"
+    "text": "*Луна делает несколько глотков, парень следует её примеру.*"
   },
   {
     "id": "152",
-    "text": "*Owner immediately refills their mugs.*"
+    "text": "*Хозяин тут же наполняет их кружки.*"
   },
   {
     "id": "153",
     "name": "Luna",
-    "text": "Everything’s fine, relax!"
+    "text": "Всё в порядке, расслабься!"
   },
   {
     "id": "154",
     "name": "Luna",
-    "text": "I’m here with you for now."
+    "text": "Я пока здесь, с тобой."
   },
   {
     "id": "156",
     "name": "Luna",
-    "text": "But rules are rules."
+    "text": "Но правила есть правила."
   },
   {
     "id": "157",
     "name": "Luna",
-    "text": "Tell me what you’ve never done, and I’ll drink if I have done it!"
+    "text": "Скажи, чего ты никогда не делал, а я выпью, если это делала я!"
   },
   {
     "id": "158",
-    "name": "Guy",
-    "text": "Okaaay."
+    "name": "Парень",
+    "text": "Ла-а-адно."
   },
   {
     "id": "159",
-    "name": "Guy",
-    "text": "Sooo, yes... Hmm..."
+    "name": "Парень",
+    "text": "Та-ак, да... Хм..."
   },
   {
     "id": "160",
-    "name": "Guy",
-    "text": "Never have I ever stolen from heroes!"
+    "name": "Парень",
+    "text": "Я никогда не воровал у героев!"
   },
   {
     "scene_name": "Never have I ever stolen from heroes!"
@@ -834,19 +834,19 @@
   {
     "id": "161",
     "name": "Luna",
-    "text": "Khm... (Question: Never have I ever stolen from heroes!)"
+    "text": "Кхм... (Вопрос: Я никогда не воровал у героев!)"
   },
   {
     "scene_name": "Never have I ever stolen from heroes!"
   },
   {
     "id": "162",
-    "text": "*Luna drains her mug.*"
+    "text": "*Луна осушает свою кружку.*"
   },
   {
     "id": "163",
-    "name": "Guy",
-    "text": "Wow, so you really took something from other heroes without their permission?"
+    "name": "Парень",
+    "text": "Ничего себе, так ты правда забирала что-то у других героев без разрешения?"
   },
   {
     "scene_name": "Never have I ever stolen from heroes!"
@@ -862,135 +862,135 @@
   },
   {
     "id": "164",
-    "name": "Guy",
-    "text": "What was it?"
+    "name": "Парень",
+    "text": "А что именно?"
   },
   {
     "scene_name": "Never have I ever stolen from heroes!"
   },
   {
     "id": "170",
-    "name": "Guy",
-    "text": "A creep?"
+    "name": "Парень",
+    "text": "Крипа?"
   },
   {
     "id": "171",
     "name": "Luna",
-    "text": "Yes, heroes sometimes compete over who gets the creeps."
+    "text": "Да, герои порой соревнуются, кто перебьёт больше крипов."
   },
   {
     "id": "172",
-    "name": "Creep in the tavern",
-    "text": "That's fucking cruel!"
+    "name": "Крип в таверне",
+    "text": "Это же охренеть как жестоко!"
   },
   {
     "id": "173",
-    "name": "Creep in the tavern",
-    "text": "All the 'heroes' are so cruel!"
+    "name": "Крип в таверне",
+    "text": "Все «герои» такие жестокие!"
   },
   {
     "id": "174",
-    "name": "Guy",
-    "text": "Wow, that really is a little creepy, huh."
+    "name": "Парень",
+    "text": "Ничего себе, а это и вправду немного жутко, да."
   },
   {
     "id": "175",
-    "name": "Guy",
-    "text": "Whenever I hear how many creeps some heroes have killed, I can’t believe my own ears."
+    "name": "Парень",
+    "text": "Всякий раз, когда я слышу, сколько крипов убили некоторые герои, я не верю своим ушам."
   },
   {
     "id": "176",
-    "name": "Guy",
-    "text": "You guys are real butchers, huh?"
+    "name": "Парень",
+    "text": "Вы, ребята, настоящие мясники, да?"
   },
   {
     "id": "177",
-    "text": "*Luna stays silent.*"
+    "text": "*Луна молчит.*"
   },
   {
     "id": "178",
-    "name": "Guy",
-    "text": "The A-aegis?!!"
+    "name": "Парень",
+    "text": "Э-эгида?!!"
   },
   {
     "id": "179",
-    "name": "Guy",
-    "text": "Wait, what?"
+    "name": "Парень",
+    "text": "Стоп, что?"
   },
   {
     "id": "180",
-    "name": "Guy",
-    "text": "We heard you correctly, right?"
+    "name": "Парень",
+    "text": "Мы же правильно расслышали, да?"
   },
   {
     "id": "181",
     "name": "Luna",
-    "text": "Yes, it was the Aegis itself!"
+    "text": "Да, это была сама Эгида!"
   },
   {
     "id": "182",
     "name": "Luna",
-    "text": "Other heroes finished off Roshan and I managed to slip through and steal the Aegis!"
+    "text": "Другие герои добивали Рошана, а я успела проскользнуть и украсть Эгиду!"
   },
   {
     "id": "183",
-    "name": "Guy",
-    "text": "Wow, what a story!"
+    "name": "Парень",
+    "text": "Ничего себе история!"
   },
   {
     "id": "184",
-    "name": "Guy",
-    "text": "That’s a hero for you! They don’t just steal any old rubbish lying around, they steal the Aegis!"
+    "name": "Парень",
+    "text": "Вот это герой! Они тырят не какую-нибудь рухлядь, а сразу Эгиду!"
   },
   {
     "id": "185",
     "name": "Luna",
-    "text": "You guessed wrong! Drink!"
+    "text": "Ты угадал неверно! Пей!"
   },
   {
     "id": "186",
-    "name": "Guy",
-    "text": "But then you have to steal something."
+    "name": "Парень",
+    "text": "Но тогда тебе нужно что-то украсть."
   },
   {
     "id": "187",
     "name": "Luna",
-    "text": "Huh?"
+    "text": "А?"
   },
   {
     "id": "188",
-    "name": "Crowd",
-    "text": "Not from me!"
+    "name": "Толпа",
+    "text": "Только не у меня!"
   },
   {
     "id": "189",
-    "name": "Crowd",
-    "text": "Ah, Luna, you've already stolen my heart!"
+    "name": "Толпа",
+    "text": "Ах, Луна, ты ведь уже украла моё сердце!"
   },
   {
     "id": "190",
-    "name": "Crowd",
-    "text": "Shut up! That doesn’t count!"
+    "name": "Толпа",
+    "text": "Заткнись! Это не считается!"
   },
   {
     "id": "191",
     "name": "Luna",
-    "text": "But I'm not a thief, you know."
+    "text": "Но я, знаешь ли, не воровка."
   },
   {
     "id": "192",
     "name": "Luna",
-    "text": "How am I supposed to steal something?!"
+    "text": "Как мне вообще что-то украсть?!"
   },
   {
     "id": "193",
-    "name": "Guy",
-    "text": "Hey, how about my mug of beer?"
+    "name": "Парень",
+    "text": "Слышь, как насчёт моей кружки пива?"
   },
   {
     "id": "194",
-    "name": "Guy",
-    "text": "Yeah, it’s twice as big as yours..."
+    "name": "Парень",
+    "text": "Она, кстати, вдвое больше твоей..."
   },
   {
     "scene_name": "Never have I ever stolen from heroes!"
@@ -1003,8 +1003,8 @@
   },
   {
     "id": "195",
-    "name": "Guy",
-    "text": "But I’ll let you steal it if you immediately drink it to the last drop!"
+    "name": "Парень",
+    "text": "Но я разрешу её украсть, если ты тут же выпьешь её до последней капли!"
   },
   {
     "scene_name": "Never have I ever stolen from heroes!"
@@ -1012,106 +1012,106 @@
   {
     "id": "196",
     "name": "Luna",
-    "text": "So be it!"
+    "text": "Да будет так!"
   },
   {
     "id": "197",
     "name": "Luna",
-    "text": "What’s yours is mine!"
+    "text": "Что твоё, то моё!"
   },
   {
     "id": "198",
-    "text": "*Luna grabs the man’s mug and immediately downs it*"
+    "text": "*Луна хватает кружку парня и немедленно осушает её*"
   },
   {
     "id": "199",
-    "text": "*A normal mug takes significantly more time, but no one cares.*"
+    "text": "*С обычной кружкой уходит заметно больше времени, но никому нет дела.*"
   },
   {
     "id": "200",
     "name": "Luna",
-    "text": "Yahhhh!"
+    "text": "Яхххх!"
   },
   {
     "id": "201",
-    "name": "Crowd",
-    "text": "Wow, that was a clever way to get Luna to drink! The lad’s sharp as a tack!"
+    "name": "Толпа",
+    "text": "Ничего себе, какой хитрый способ заставить Луну выпить! Парень соображает!"
   },
   {
     "id": "202",
-    "name": "Guy",
-    "text": "Thanks for the company, Luna!"
+    "name": "Парень",
+    "text": "Спасибо за компанию, Луна!"
   },
   {
     "id": "203",
     "name": "Luna",
-    "text": "I don’t think so!"
+    "text": "Да уж, конечно!"
   },
   {
     "id": "204",
     "name": "Luna",
-    "text": "I’m no thief!"
+    "text": "Я не воровка!"
   },
   {
     "id": "205",
     "name": "Luna",
-    "text": "I can’t drink a mug this big in one go anyway!"
+    "text": "Кружку такого размера я всё равно не осилю залпом!"
   },
   {
     "id": "206",
-    "name": "Guy",
-    "text": "Hmm... Too bad!"
+    "name": "Парень",
+    "text": "Хм... Жаль!"
   },
   {
     "id": "207",
-    "name": "Guy",
-    "text": "Then I’ll drink it!"
+    "name": "Парень",
+    "text": "Тогда выпью я!"
   },
   {
     "id": "208",
-    "text": "*The guy takes a few more sips and looks at Luna for a moment.*"
+    "text": "*Парень делает ещё несколько глотков и на мгновение смотрит на Луну.*"
   },
   {
     "id": "209",
-    "text": "*He finally gets up from the table. Another guy takes his place.*"
+    "text": "*Наконец он встаёт из-за стола. Его место занимает другой парень.*"
   },
   {
     "scene_name": "Luna in the bar"
   },
   {
     "id": "210",
-    "name": "Guy",
-    "text": "Luna, so glad to see you!"
+    "name": "Парень",
+    "text": "Луна, как я рад тебя видеть!"
   },
   {
     "id": "211",
     "name": "Luna",
-    "text": "Glad to see you too!"
+    "text": "Я тоже рада тебя видеть!"
   },
   {
     "id": "212",
-    "name": "Guy",
-    "text": "Let’s get straight to business!"
+    "name": "Парень",
+    "text": "Перейдём сразу к делу!"
   },
   {
     "id": "213",
-    "name": "Guy",
-    "text": "Never have I ever lied!"
+    "name": "Парень",
+    "text": "Я никогда не лгал!"
   },
   {
     "id": "214",
     "name": "Luna",
-    "text": "Whoa, really?"
+    "text": "Ого, серьёзно?"
   },
   {
     "id": "215",
     "name": "Luna",
-    "text": "You’ve never lied in your life?"
+    "text": "Ты ни разу в жизни не лгал?"
   },
   {
     "id": "216",
-    "name": "Guy",
-    "text": "Yep!"
+    "name": "Парень",
+    "text": "Ага!"
   },
   {
     "scene_name": "Never have I ever lied!"
@@ -1124,75 +1124,75 @@
   },
   {
     "id": "217",
-    "name": "Guy",
-    "text": "I’ll tell you how that happened if you drink! (Question: Never have I ever lied!)"
+    "name": "Парень",
+    "text": "Расскажу, как это вышло, если выпьешь! (Вопрос: Я никогда не лгал!)"
   },
   {
     "scene_name": "Never have I ever lied!"
   },
   {
     "id": "218",
-    "text": "*Luna drains her mug.*"
+    "text": "*Луна осушает свою кружку.*"
   },
   {
     "id": "219",
-    "name": "Guy",
-    "text": "Heh, that wasn’t hard!"
+    "name": "Парень",
+    "text": "Хе-хе, это было нетрудно!"
   },
   {
     "id": "220",
     "name": "Luna",
-    "text": "I must say, your statement is very suspicious!"
+    "text": "Должна сказать, твоё заявление очень подозрительно!"
   },
   {
     "id": "221",
     "name": "Luna",
-    "text": "But let it be on your conscience."
+    "text": "Но пусть это останется на твоей совести."
   },
   {
     "id": "222",
-    "name": "Guy",
-    "text": "Oh, it’s the honest truth!"
+    "name": "Парень",
+    "text": "О, это чистая правда!"
   },
   {
     "id": "223",
-    "name": "Guy",
-    "text": "Back when I was a little boy I swore to never lie or misdirect, and have been upholding that oath ever since."
+    "name": "Парень",
+    "text": "Ещё когда я был мальчишкой, я поклялся никогда не лгать и не вводить в заблуждение — и с тех пор держу эту клятву."
   },
   {
     "id": "224",
     "name": "Luna",
-    "text": "Well, what do you know..."
+    "text": "Ну, надоже..."
   },
   {
     "id": "225",
     "name": "Luna",
-    "text": "You meet all kinds of people when you play “Never have I ever...”"
+    "text": "В игре «Я никогда не...» встречаются всякие люди."
   },
   {
     "id": "226",
     "name": "Luna",
-    "text": "I'm starting to remember why I liked this game."
+    "text": "Я начинаю вспоминать, почему мне нравилась эта игра."
   },
   {
     "id": "227",
     "name": "Luna",
-    "text": "And why I didn't like it..."
+    "text": "И почему не нравилась..."
   },
   {
     "id": "228",
-    "name": "Guy",
-    "text": "Huuuuh?"
+    "name": "Парень",
+    "text": "Чееего?"
   },
   {
     "id": "229",
-    "name": "Guy",
-    "text": "You... you’ve never lied either?"
+    "name": "Парень",
+    "text": "Ты... ты тоже никогда не лгала?"
   },
   {
     "id": "230",
-    "name": "Crowd",
-    "text": "Hey, that’s just not possible!"
+    "name": "Толпа",
+    "text": "Да ну, так не бывает!"
   },
   {
     "scene_name": "Never have I ever lied!"
@@ -1205,8 +1205,8 @@
   },
   {
     "id": "231",
-    "name": "Crowd",
-    "text": "That’s unfair!"
+    "name": "Толпа",
+    "text": "Это нечестно!"
   },
   {
     "scene_name": "Never have I ever lied!"
@@ -1214,52 +1214,52 @@
   {
     "id": "232",
     "name": "Luna",
-    "text": "Wait, wait, do you want to know why Luna has never lied?"
+    "text": "Погодите, погодите, хотите знать, почему Луна никогда не лгала?"
   },
   {
     "id": "233",
     "name": "Luna",
-    "text": "Because when I became a protector of Selemene, I have been granted a new life and a new name."
+    "text": "Потому что, когда я стала защитницей Селемен, мне даровали новую жизнь и новое имя."
   },
   {
     "id": "234",
     "name": "Luna",
-    "text": "Since then, the one you know as Luna has never lied."
+    "text": "С тех пор та, кого вы знаете как Луну, ни разу не солгала."
   },
   {
     "id": "235",
-    "name": "Guy",
-    "text": "Wow, I have a similar story!"
+    "name": "Парень",
+    "text": "Ого, у меня похожая история!"
   },
   {
     "id": "236",
-    "name": "Crowd",
-    "text": "Hmm, there’s something to that."
+    "name": "Толпа",
+    "text": "Хм, в этом что-то есть."
   },
   {
     "id": "237",
     "name": "Luna",
-    "text": "Hey, if you want to play this game you have to trust me!"
+    "text": "Эй, если хотите играть в эту игру — вам придётся мне доверять!"
   },
   {
     "id": "238",
     "name": "Luna",
-    "text": "As I trust you!"
+    "text": "Как доверяю я вам!"
   },
   {
     "id": "239",
     "name": "Luna",
-    "text": "I don’t have anything against a person not lying for the entirety of their life!"
+    "text": "Я ничего не имею против того, чтобы человек всю жизнь не лгал!"
   },
   {
     "id": "240",
-    "name": "Crowd",
-    "text": "I feel cheated anyway."
+    "name": "Толпа",
+    "text": "Всё равно чувствую себя обманутым."
   },
   {
     "id": "241",
-    "name": "Crowd",
-    "text": "Me too, that’s just boring."
+    "name": "Толпа",
+    "text": "Я тоже, это просто скучно."
   },
   {
     "scene_name": "Never have I ever lied!"
@@ -1275,8 +1275,8 @@
   },
   {
     "id": "242",
-    "name": "Guy",
-    "text": "Now you have to lie! Yeah! Say something lewd!"
+    "name": "Парень",
+    "text": "Теперь тебе придётся солгать! Да! Скажи что-нибудь непристойное!"
   },
   {
     "scene_name": "Never have I ever lied!"
@@ -1284,67 +1284,67 @@
   {
     "id": "243",
     "name": "Luna",
-    "text": "Hmm, you know..."
+    "text": "Хм, знаете..."
   },
   {
     "id": "244",
     "name": "Luna",
-    "text": "I was a very good girl when I was little!"
+    "text": "В детстве я была очень хорошей девочкой!"
   },
   {
     "id": "245",
     "name": "Luna",
-    "text": "I was very obedient and grew up as a real role model!"
+    "text": "Я была очень послушной и выросла настоящим образцом для подражания!"
   },
   {
     "id": "246",
-    "name": "Guy",
-    "text": "Huuh?"
+    "name": "Парень",
+    "text": "Чего-о?"
   },
   {
     "id": "247",
-    "name": "Guy",
-    "text": "Sounds like the truth."
+    "name": "Парень",
+    "text": "Похоже на правду."
   },
   {
     "id": "248",
     "name": "Luna",
-    "text": "Nope. It’s a real lie."
+    "text": "Не-а. Это настоящая ложь."
   },
   {
     "id": "249",
     "name": "Luna",
-    "text": "I was a pain in the ass as a child, and then made my own raiding band."
+    "text": "В детстве я была сущим наказанием, а потом собрала собственный разбойничий отряд."
   },
   {
     "id": "250",
-    "name": "Guy",
-    "text": "Hoo. Heroic deeds probably come easier to you than lying."
+    "name": "Парень",
+    "text": "Хо. Подвиги, наверное, даются тебе легче, чем ложь."
   },
   {
     "id": "251",
     "name": "Luna",
-    "text": "Hmm, you know..."
+    "text": "Хм, знаете..."
   },
   {
     "id": "252",
     "name": "Luna",
-    "text": "I... uh... mishandled... a Blink Dagger once..."
+    "text": "Я... эм... как-то неудачно... обращалась с Кинжалом Прыжка..."
   },
   {
     "id": "253",
     "name": "Luna",
-    "text": "And ended up stuck in a hole in a wall in a monster den..."
+    "text": "И застряла в дыре в стене в логове монстров..."
   },
   {
     "id": "254",
-    "name": "Crowd",
-    "text": "Ooh!"
+    "name": "Толпа",
+    "text": "О-о!"
   },
   {
     "id": "255",
     "name": "Luna",
-    "text": "I couldn't get out immediately."
+    "text": "Я не могла выбраться сразу."
   },
   {
     "id": "256",
@@ -1368,115 +1368,115 @@
   },
   {
     "id": "260",
-    "name": "Crowd",
-    "text": "Wow! That was some good fiction!"
+    "name": "Толпа",
+    "text": "Ух! Вот это художественный вымысел!"
   },
   {
     "id": "261",
     "name": "Luna",
-    "text": "Yeah... You could say that..."
+    "text": "Да... Можно и так сказать..."
   },
   {
     "id": "262",
-    "name": "Guy",
-    "text": "Oooooh..."
+    "name": "Парень",
+    "text": "Оооо..."
   },
   {
     "id": "263",
-    "name": "Guy",
-    "text": "I think I’ll have another drink."
+    "name": "Парень",
+    "text": "Я, пожалуй, выпью ещё."
   },
   {
     "id": "264",
     "name": "Luna",
-    "text": "Hey, I've never lied before!"
+    "text": "Эй, я ни разу не лгала!"
   },
   {
     "id": "265",
     "name": "Luna",
-    "text": "And I’m not going to betray my principles for a tavern game!"
+    "text": "И не собираюсь изменять своим принципам ради тавернной игры!"
   },
   {
     "id": "266",
-    "name": "Guy",
-    "text": "Meh..."
+    "name": "Парень",
+    "text": "М-э-э..."
   },
   {
     "id": "267",
-    "name": "Crowd",
-    "text": "That’s boring!"
+    "name": "Толпа",
+    "text": "Это скучно!"
   },
   {
     "id": "268",
-    "name": "Crowd",
-    "text": "Yeah, it’s not what I expected at all."
+    "name": "Толпа",
+    "text": "Да, это совсем не то, чего я ожидал."
   },
   {
     "id": "269",
-    "text": "*The guy takes a few more sips and looks at Luna for a moment.*"
+    "text": "*Парень делает ещё несколько глотков и на мгновение смотрит на Луну.*"
   },
   {
     "id": "270",
-    "text": "*Finally, he gets up from the table.*"
+    "text": "*Наконец он встаёт из-за стола.*"
   },
   {
     "id": "271",
-    "text": "*Another guy takes his place.*"
+    "text": "*Его место занимает другой парень.*"
   },
   {
     "id": "272",
-    "name": "Guy",
-    "text": "So you're Luna?"
+    "name": "Парень",
+    "text": "Так ты и есть Луна?"
   },
   {
     "id": "273",
-    "name": "Guy",
-    "text": "And you’re a heroine?"
+    "name": "Парень",
+    "text": "И ты героиня?"
   },
   {
     "id": "274",
     "name": "Luna",
-    "text": "Something like that."
+    "text": "Типа того."
   },
   {
     "id": "275",
-    "name": "Guy",
-    "text": "So you’re responsible for all the ruckus."
+    "name": "Парень",
+    "text": "Значит, это из-за тебя весь переполох."
   },
   {
     "id": "276",
-    "name": "Guy",
-    "text": "I’m not really a fan of yours like those lads are."
+    "name": "Парень",
+    "text": "Я не то чтобы твой поклонник, как эти ребята."
   },
   {
     "id": "277",
-    "name": "Guy",
-    "text": "But thought I might as well participate."
+    "name": "Парень",
+    "text": "Но подумал, что тоже могу поучаствовать."
   },
   {
     "id": "278",
     "name": "Luna",
-    "text": "Well, I don’t have anything against that!"
+    "text": "Ну, я ничего не имею против!"
   },
   {
     "id": "279",
-    "name": "Guy",
-    "text": "So I need to guess what you have done that I haven’t..."
+    "name": "Парень",
+    "text": "Значит, мне нужно угадать, что ты делала, а я нет..."
   },
   {
     "id": "280",
-    "name": "Guy",
-    "text": "There, I know!"
+    "name": "Парень",
+    "text": "Вот, знаю!"
   },
   {
     "id": "281",
-    "name": "Guy",
-    "text": "Never have I ever been under arrest!"
+    "name": "Парень",
+    "text": "Я никогда не был под арестом!"
   },
   {
     "id": "282",
     "name": "Luna",
-    "text": "Under arrest?"
+    "text": "Под арестом?"
   },
   {
     "scene_name": "Never have I ever been under arrest!"
@@ -1490,44 +1490,44 @@
   {
     "id": "283",
     "name": "Luna",
-    "text": "You mean under guard? (Question: Never have I ever been under arrest!)"
+    "text": "Ты имеешь в виду под охраной? (Вопрос: Я никогда не был под арестом!)"
   },
   {
     "scene_name": "Never have I ever been under arrest!"
   },
   {
     "id": "284",
-    "text": "*Luna drains her mug.*"
+    "text": "*Луна осушает свою кружку.*"
   },
   {
     "id": "285",
-    "name": "Guy",
-    "text": "Hah, really?"
+    "name": "Парень",
+    "text": "Ха, правда?"
   },
   {
     "id": "286",
-    "name": "Guy",
-    "text": "How'd you get arrested?"
+    "name": "Парень",
+    "text": "А как ты попала под арест?"
   },
   {
     "id": "287",
     "name": "Luna",
-    "text": "Ah, I have a few stories!"
+    "text": "Ах, у меня есть парочка историй!"
   },
   {
     "id": "288",
     "name": "Luna",
-    "text": "Do you want something violent?"
+    "text": "Хочешь что-нибудь брутальное?"
   },
   {
     "id": "289",
     "name": "Luna",
-    "text": "Or something vulgar?"
+    "text": "Или что-нибудь пошлое?"
   },
   {
     "id": "290",
-    "name": "Crowd",
-    "text": "Let’s go with violence!"
+    "name": "Толпа",
+    "text": "Давай брутальное!"
   },
   {
     "scene_name": "Never have I ever been under arrest!"
@@ -1540,8 +1540,8 @@
   },
   {
     "id": "291",
-    "name": "Crowd",
-    "text": "And I’d like to hear something obscene!"
+    "name": "Толпа",
+    "text": "А я хотел бы послушать что-нибудь непристойное!"
   },
   {
     "scene_name": "Never have I ever been under arrest!"
@@ -1549,132 +1549,132 @@
   {
     "id": "292",
     "name": "Luna",
-    "text": "Some of you may know I used to have my own raiding band."
+    "text": "Кое-кто из вас, может, знает: раньше у меня был собственный разбойничий отряд."
   },
   {
     "id": "293",
     "name": "Luna",
-    "text": "After another successful raid we were feeling cocky, and I got careless."
+    "text": "После очередного удачного налёта мы зазнались, и я стала беспечной."
   },
   {
     "id": "294",
     "name": "Luna",
-    "text": "I fell into some local hunters’ trap. I was captured and delivered into custody at a local town."
+    "text": "Я попала в ловушку местных охотников. Меня схватили и доставили под стражу в местный городок."
   },
   {
     "id": "295",
     "name": "Luna",
-    "text": "I was about to be judged and hanged, but my band arrived in town."
+    "text": "Меня вот-вот должны были судить и повесить, но в город прибыл мой отряд."
   },
   {
     "id": "296",
     "name": "Luna",
-    "text": "There was a big brawl... almost all the guards were killed..."
+    "text": "Разгорелась большая драка... почти вся стража была перебита..."
   },
   {
     "id": "297",
     "name": "Luna",
-    "text": "And I escaped."
+    "text": "А я сбежала."
   },
   {
     "id": "298",
-    "name": "Guy",
-    "text": "Well, well..."
+    "name": "Парень",
+    "text": "Ну и ну..."
   },
   {
     "id": "299",
-    "name": "Guy",
-    "text": "So you were a bandit?"
+    "name": "Парень",
+    "text": "Так ты была бандиткой?"
   },
   {
     "id": "300",
-    "name": "Guy",
-    "text": "Murder, pillaging and all that?"
+    "name": "Парень",
+    "text": "Убийства, грабежи и всё такое?"
   },
   {
     "id": "301",
     "name": "Luna",
-    "text": "Until I became the person I am today."
+    "text": "Пока я не стала той, кем являюсь сегодня."
   },
   {
     "id": "302",
-    "name": "Crowd",
-    "text": "Sad story."
+    "name": "Толпа",
+    "text": "Грустная история."
   },
   {
     "id": "303",
     "name": "Luna",
-    "text": "Well... this is a really inappropriate story..."
+    "text": "Ну... это очень неподходящая история..."
   },
   {
     "id": "304",
     "name": "Luna",
-    "text": "I am a bit embarrassed..."
+    "text": "Мне немного неловко..."
   },
   {
     "id": "305",
-    "name": "Crowd",
-    "text": "Come on!"
+    "name": "Толпа",
+    "text": "Давай же!"
   },
   {
     "id": "306",
-    "name": "Crowd",
-    "text": "It’s just what we need for a game like this!"
+    "name": "Толпа",
+    "text": "Это именно то, что нужно для такой игры!"
   },
   {
     "id": "307",
     "name": "Luna",
-    "text": "When I became a protector of Selemene, everyone’s attitude changed."
+    "text": "Когда я стала защитницей Селемен, отношение ко мне изменилось."
   },
   {
     "id": "308",
     "name": "Luna",
-    "text": "Men started to fear me, and I even started missing... companionship."
+    "text": "Мужчины стали меня бояться, и я даже начала скучать по... мужскому вниманию."
   },
   {
     "id": "309",
     "name": "Luna",
-    "text": "Once, after stopping in a small town, I decided to take what I wanted myself."
+    "text": "Однажды, остановившись в маленьком городке, я решила взять желаемое сама."
   },
   {
     "id": "310",
     "name": "Luna",
-    "text": "First I hooked up with a man on the street. Then I did the same with another one on a different evening."
+    "text": "Сначала я закрутила с мужчиной прямо на улице. Потом тем же занялась с другим, в другой вечер."
   },
   {
     "id": "311",
     "name": "Luna",
-    "text": "They were a bit afraid of me, so that was probably why they couldn’t refuse."
+    "text": "Они немного меня побаивались, потому, вероятно, и не могли отказать."
   },
   {
     "id": "312",
     "name": "Luna",
-    "text": "In the end I stayed in that town longer than I intended, and someone’s wife reported me to the guard."
+    "text": "В итоге я задержалась в том городке дольше, чем собиралась, и чья-то жена донесла на меня страже."
   },
   {
     "id": "313",
     "name": "Luna",
-    "text": "As if I was stealing their husbands!"
+    "text": "Мол, я у них мужей краду!"
   },
   {
     "id": "314",
-    "name": "Guy",
-    "text": "Ha-ha! So how did it end?"
+    "name": "Парень",
+    "text": "Ха-ха! И чем это закончилось?"
   },
   {
     "id": "315",
     "name": "Luna",
-    "text": "I was arrested to figure out what was going on."
+    "text": "Меня арестовали, чтобы разобраться, что происходит."
   },
   {
     "id": "316",
     "name": "Luna",
-    "text": "And then the guards and I got to know each other more intimately... And I was released."
+    "text": "А потом мы со стражниками поближе познакомились... И меня отпустили."
   },
   {
     "id": "317",
-    "name": "Crowd",
-    "text": "I can’t believe Luna is such a slut!"
+    "name": "Толпа",
+    "text": "Не могу поверить, что Луна такая потаскушка!"
   },
   {
     "id": "318",
@@ -1683,88 +1683,88 @@
   },
   {
     "id": "319",
-    "name": "Crowd",
-    "text": "Hey, watch your tongue!"
+    "name": "Толпа",
+    "text": "Эй, следи за языком!"
   },
   {
     "id": "320",
-    "name": "Crowd",
-    "text": "She *is* a hero, after all!"
+    "name": "Толпа",
+    "text": "Она всё-таки герой!"
   },
   {
     "id": "321",
-    "name": "Guy",
-    "text": "Um, please excuse their behavior."
+    "name": "Парень",
+    "text": "Эм, извините за их поведение."
   },
   {
     "id": "322",
     "name": "Luna",
-    "text": "It’s fine..."
+    "text": "Да всё нормально..."
   },
   {
     "id": "323",
     "name": "Luna",
-    "text": "I was never under arrest!"
+    "text": "Я никогда не была под арестом!"
   },
   {
     "id": "324",
-    "name": "Guy",
-    "text": "Ah, I guessed wrong!"
+    "name": "Парень",
+    "text": "Ах, я угадал неверно!"
   },
   {
     "id": "325",
-    "name": "Guy",
-    "text": "And I’ll drink!"
+    "name": "Парень",
+    "text": "И я выпью!"
   },
   {
     "id": "326",
-    "name": "Guy",
-    "text": "So you’re a respectable girl, aren’t you?"
+    "name": "Парень",
+    "text": "Так ты приличная девушка, да?"
   },
   {
     "id": "327",
     "name": "Luna",
-    "text": "In a sense."
+    "text": "В каком-то смысле."
   },
   {
     "id": "328",
     "name": "Luna",
-    "text": "So, who's brave enough to arrest me?"
+    "text": "Так, кто смелый арестовать меня?"
   },
   {
     "id": "329",
     "name": "Luna",
-    "text": "You?"
+    "text": "Ты?"
   },
   {
     "id": "330",
     "name": "Luna",
-    "text": "You think you can handle me?"
+    "text": "Думаешь, справишься со мной?"
   },
   {
     "id": "331",
-    "name": "Guy",
-    "text": "Ummmmmm..."
+    "name": "Парень",
+    "text": "Эээээээ..."
   },
   {
     "id": "332",
-    "name": "Crowd",
-    "text": "Hah, the lad chickened out!"
+    "name": "Толпа",
+    "text": "Ха, парень струсил!"
   },
   {
     "id": "333",
-    "name": "Crowd",
-    "text": "I’d hesitate to arrest Luna too..."
+    "name": "Толпа",
+    "text": "Я бы тоже поостерёгся арестовывать Луну..."
   },
   {
     "id": "334",
-    "name": "Crowd",
-    "text": "She’d arrest anyone herself!"
+    "name": "Толпа",
+    "text": "Она сама кого угодно арестует!"
   },
   {
     "id": "335",
-    "name": "Someone",
-    "text": "Miss Luna, you are under arrest!"
+    "name": "Кто-то",
+    "text": "Мисс Луна, вы арестованы!"
   },
   {
     "id": "336",
@@ -1774,12 +1774,12 @@
   {
     "id": "337",
     "name": "Luna",
-    "text": "Hey, what is this?"
+    "text": "Эй, что это такое?"
   },
   {
     "id": "338",
-    "name": "Crowd",
-    "text": "He-he, Luna's under arrest!"
+    "name": "Толпа",
+    "text": "Хе-хе, Луна под арестом!"
   },
   {
     "scene_name": "Never have I ever been under arrest!"
@@ -1792,8 +1792,8 @@
   },
   {
     "id": "339",
-    "name": "Crowd",
-    "text": "What’s she gonna do?"
+    "name": "Толпа",
+    "text": "А что она будет делать?"
   },
   {
     "scene_name": "Never have I ever been under arrest!"
@@ -1801,238 +1801,238 @@
   {
     "id": "340",
     "name": "Luna",
-    "text": "You're lucky I'm in a good mood."
+    "text": "Тебе повезло, что я в хорошем настроении."
   },
   {
     "id": "341",
     "name": "Luna",
-    "text": "I don’t usually give up that easily!"
+    "text": "Я обычно так просто не сдаюсь!"
   },
   {
     "id": "342",
-    "name": "Someone behind",
-    "text": "I arrested Luna!"
+    "name": "Кто-то за спиной",
+    "text": "Я арестовал Луну!"
   },
   {
     "id": "343",
-    "name": "Someone behind",
-    "text": "And what do they do to prisoners?"
+    "name": "Кто-то за спиной",
+    "text": "А что делают с пленниками?"
   },
   {
     "id": "344",
-    "name": "Crowd",
-    "text": "They search them!"
+    "name": "Толпа",
+    "text": "Их обыскивают!"
   },
   {
     "id": "345",
-    "name": "Someone behind",
-    "text": "Right!"
+    "name": "Кто-то за спиной",
+    "text": "Верно!"
   },
   {
     "id": "346",
-    "name": "Someone behind",
-    "text": "Let’s see what we have here!"
+    "name": "Кто-то за спиной",
+    "text": "Посмотрим, что у нас тут!"
   },
   {
     "id": "347",
     "name": "Luna",
-    "text": "Hey, easy!"
+    "text": "Эй, полегче!"
   },
   {
     "id": "348",
     "name": "Luna",
-    "text": "Ahh.."
+    "text": "Ах.."
   },
   {
     "id": "349",
-    "name": "Someone behind",
-    "text": "I need to search here too!"
+    "name": "Кто-то за спиной",
+    "text": "Тут мне тоже нужно обыскать!"
   },
   {
     "id": "350",
-    "name": "Someone behind",
-    "text": "And here!"
+    "name": "Кто-то за спиной",
+    "text": "И здесь!"
   },
   {
     "id": "351",
-    "name": "Someone behind",
-    "text": "This latex suit definitely has some hidden secrets!"
+    "name": "Кто-то за спиной",
+    "text": "В этом латексном костюме точно есть скрытые секреты!"
   },
   {
     "id": "352",
-    "name": "Crowd",
-    "text": "Yeah, I can see a couple of “secrets” sticking out!"
+    "name": "Толпа",
+    "text": "Да, я вижу парочку «секретов», торчащих наружу!"
   },
   {
     "id": "353",
     "name": "Luna",
-    "text": "You’re pushing it!"
+    "text": "Ты переходишь границы!"
   },
   {
     "id": "354",
-    "name": "Crowd",
-    "text": "We’re just playing!"
+    "name": "Толпа",
+    "text": "Мы просто играем!"
   },
   {
     "id": "355",
-    "name": "Someone behind",
-    "text": "Hmm, now this is interesting!"
+    "name": "Кто-то за спиной",
+    "text": "Хм, вот это интересно!"
   },
   {
     "id": "356",
-    "name": "Someone behind",
-    "text": "Very interesting!"
+    "name": "Кто-то за спиной",
+    "text": "Очень интересно!"
   },
   {
     "id": "357",
-    "name": "Crowd",
-    "text": "I want to 'search' Luna too..."
+    "name": "Толпа",
+    "text": "Я тоже хочу «обыскать» Луну..."
   },
   {
     "id": "358",
     "name": "Luna",
-    "text": "Ah... I think we need to wrap this up..."
+    "text": "Ах... кажется, нам пора это сворачивать..."
   },
   {
     "id": "359",
-    "name": "Someone behind",
-    "text": "And there..."
+    "name": "Кто-то за спиной",
+    "text": "А там..."
   },
   {
     "id": "360",
-    "name": "Someone behind",
-    "text": "Well, we're done searching!"
+    "name": "Кто-то за спиной",
+    "text": "Ну что, обыск окончен!"
   },
   {
     "id": "361",
-    "name": "Someone behind",
-    "text": "No violations found, Luna is released from arrest!"
+    "name": "Кто-то за спиной",
+    "text": "Нарушений не обнаружено, Луна освобождена из-под ареста!"
   },
   {
     "id": "362",
-    "name": "Someone behind",
-    "text": "Looks like Luna is a good girl!"
+    "name": "Кто-то за спиной",
+    "text": "Похоже, Луна — хорошая девочка!"
   },
   {
     "id": "363",
-    "name": "Guy",
-    "text": "Ha-ha! That was amusing!"
+    "name": "Парень",
+    "text": "Ха-ха! Это было забавно!"
   },
   {
     "id": "364",
-    "text": "*In one swift motion, Luna shrugs off the stranger’s hands*"
+    "text": "*Одним быстрым движением Луна сбрасывает с себя руки незнакомца*"
   },
   {
     "id": "365",
     "name": "Luna",
-    "text": "Keep your hands to yourself!"
+    "text": "Руки убрал!"
   },
   {
     "id": "366",
     "name": "Luna",
-    "text": "Don't grope me without permission!"
+    "text": "Не щупай меня без разрешения!"
   },
   {
     "id": "367",
-    "name": "Someone behind",
-    "text": "Heeeeey! We’re just playing!"
+    "name": "Кто-то за спиной",
+    "text": "Ээээй! Мы же просто играем!"
   },
   {
     "id": "368",
-    "name": "Crowd",
-    "text": "Man, what a wasted opportunity!"
+    "name": "Толпа",
+    "text": "Мужик, какая упущенная возможность!"
   },
   {
     "id": "369",
-    "name": "Crowd",
-    "text": "Looks like Luna isn't easy to arrest."
+    "name": "Толпа",
+    "text": "Похоже, Луну непросто арестовать."
   },
   {
     "id": "370",
-    "name": "Guy",
-    "text": "Ummm... Alright."
+    "name": "Парень",
+    "text": "Эмм... Ладно."
   },
   {
     "id": "371",
-    "name": "Guy",
-    "text": "That was kind of rude."
+    "name": "Парень",
+    "text": "Это было немного грубо."
   },
   {
     "id": "372",
-    "text": "*The guy takes a few more sips and looks at Luna for a moment.*"
+    "text": "*Парень делает ещё несколько глотков и на мгновение смотрит на Луну.*"
   },
   {
     "id": "373",
-    "text": "*He finally gets up from the table.*"
+    "text": "*Наконец он встаёт из-за стола.*"
   },
   {
     "id": "374",
-    "text": "*Another guy takes his place.*"
+    "text": "*Его место занимает другой парень.*"
   },
   {
     "id": "375",
-    "name": "Guy",
-    "text": "Luna!"
+    "name": "Парень",
+    "text": "Луна!"
   },
   {
     "id": "376",
-    "name": "Guy",
-    "text": "I bought some guy a barrel of booze so he’d give me his spot in line!"
+    "name": "Парень",
+    "text": "Я купил одному парню бочку выпивки, чтобы он уступил мне своё место в очереди!"
   },
   {
     "id": "377",
     "name": "Luna",
-    "text": "Wow!"
+    "text": "Ого!"
   },
   {
     "id": "378",
     "name": "Luna",
-    "text": "You wanted to see me that badly?"
+    "text": "Ты так сильно хотел меня увидеть?"
   },
   {
     "id": "379",
-    "name": "Owner",
-    "text": "Don’t forget to buy drinks for Luna and yourself now!"
+    "name": "Хозяин",
+    "text": "Не забудь теперь купить выпивку Луне и себе!"
   },
   {
     "id": "380",
-    "name": "Guy",
-    "text": "Sure, sure!"
+    "name": "Парень",
+    "text": "Конечно, конечно!"
   },
   {
     "id": "381",
-    "name": "Guy",
-    "text": "I... I wanted to meet you so much, Luna!"
+    "name": "Парень",
+    "text": "Я... я так хотел познакомиться с тобой, Луна!"
   },
   {
     "id": "382",
-    "name": "Guy",
-    "text": "I'm your biggest fan!"
+    "name": "Парень",
+    "text": "Я твой самый большой поклонник!"
   },
   {
     "id": "383",
     "name": "Luna",
-    "text": "Um, thanks!"
+    "text": "Эм, спасибо!"
   },
   {
     "id": "384",
-    "name": "Guy",
-    "text": "I think you're much cooler than Mirana!"
+    "name": "Парень",
+    "text": "Я думаю, ты гораздо круче Мираны!"
   },
   {
     "id": "385",
     "name": "Luna",
-    "text": "Ummmm..."
+    "text": "Эммм..."
   },
   {
     "id": "386",
-    "name": "Guy",
-    "text": "And... your boobs are much bigger, too!"
+    "name": "Парень",
+    "text": "И... у тебя грудь гораздо больше!"
   },
   {
     "id": "387",
-    "name": "Crowd",
-    "text": "Oh..."
+    "name": "Толпа",
+    "text": "Ох..."
   },
   {
     "id": "388",
@@ -2042,92 +2042,92 @@
   {
     "id": "389",
     "name": "Luna",
-    "text": "...Thanks?"
+    "text": "...Спасибо?"
   },
   {
     "id": "390",
     "name": "Luna",
-    "text": "Do you want to say anything else?"
+    "text": "Хочешь что-нибудь ещё сказать?"
   },
   {
     "id": "391",
-    "name": "Guy",
-    "text": "Huh?"
+    "name": "Парень",
+    "text": "А?"
   },
   {
     "id": "392",
-    "name": "Guy",
-    "text": "Ah! The game!"
+    "name": "Парень",
+    "text": "Ах! Игра же!"
   },
   {
     "id": "393",
-    "name": "Guy",
-    "text": "Yes! Of course!"
+    "name": "Парень",
+    "text": "Да! Конечно!"
   },
   {
     "id": "394",
-    "name": "Guy",
-    "text": "I..."
+    "name": "Парень",
+    "text": "Я..."
   },
   {
     "id": "395",
-    "name": "Guy",
-    "text": "Hmm..."
+    "name": "Парень",
+    "text": "Хм..."
   },
   {
     "id": "396",
-    "name": "Guy",
-    "text": "No, that's not it."
+    "name": "Парень",
+    "text": "Нет, не то."
   },
   {
     "id": "397",
-    "name": "Crowd",
-    "text": "Come on already."
+    "name": "Толпа",
+    "text": "Да давай уже."
   },
   {
     "id": "398",
-    "name": "Crowd",
-    "text": "Say something!"
+    "name": "Толпа",
+    "text": "Скажи что-нибудь!"
   },
   {
     "id": "399",
-    "name": "Guy",
-    "text": "Never have I ever fought... in a tavern!"
+    "name": "Парень",
+    "text": "Я никогда не дрался... в таверне!"
   },
   {
     "id": "400",
-    "name": "Guy",
-    "text": "Yeah, in a tavern!"
+    "name": "Парень",
+    "text": "Да, именно в таверне!"
   },
   {
     "id": "401",
-    "name": "Guy",
-    "text": "You’re a hero, you’ve probably fought a lot!"
+    "name": "Парень",
+    "text": "Ты герой, ты наверняка много дралась!"
   },
   {
     "id": "402",
-    "name": "Guy",
-    "text": "So it would be stupid to pick just fighting."
+    "name": "Парень",
+    "text": "Так что выбирать просто драку было бы глупо."
   },
   {
     "id": "403",
-    "name": "Guy",
-    "text": "Am I right?"
+    "name": "Парень",
+    "text": "Я прав?"
   },
   {
     "id": "404",
-    "name": "Guy",
-    "text": "This isn't against the rules, is it?"
+    "name": "Парень",
+    "text": "Это же не против правил, да?"
   },
   {
     "id": "405",
     "name": "Luna",
-    "text": "Yeeeaaaah... It's fine."
+    "text": "Ну-у-у... Ладно."
   },
   {
     "id": "406",
     "name": "Luna",
-    "text": "It's nothing."
+    "text": "Это пустяки."
   },
   {
     "scene_name": "Never have I ever fought in a tavern!"
