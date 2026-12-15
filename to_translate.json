@@ -251,303 +251,303 @@
   },
   {
     "id": "49",
-    "name": "Crowd",
-    "text": "Luna!"
+    "name": "Толпа",
+    "text": "Луна!"
   },
   {
     "id": "50",
-    "name": "Crowd",
-    "text": "Is that really her?"
+    "name": "Толпа",
+    "text": "Это правда она?"
   },
   {
     "id": "51",
-    "name": "Crowd",
-    "text": "Wow, she really does look like Luna."
+    "name": "Толпа",
+    "text": "Ничего себе, и правда похожа на Луну."
   },
   {
     "id": "52",
-    "name": "Crowd",
-    "text": "A real protector of Selemene in this tavern?"
+    "name": "Толпа",
+    "text": "Настоящая защитница Селемен в нашей таверне?"
   },
   {
     "id": "53",
-    "name": "Crowd",
-    "text": "She’s so beautiful, guys..."
+    "name": "Толпа",
+    "text": "Она такая красивая, мужики..."
   },
   {
     "id": "54",
     "name": "Luna",
-    "text": "Hey, hey!"
+    "text": "Эй, эй!"
   },
   {
     "id": "55",
     "name": "Luna",
-    "text": "There’s... quite a lot of you!"
+    "text": "Вас тут... довольно много!"
   },
   {
     "id": "56",
     "name": "Luna",
-    "text": "One at a time, please!"
+    "text": "По одному, пожалуйста!"
   },
   {
     "id": "57",
-    "name": "Crowd",
-    "text": "You’ll really drink with us, Luna?"
+    "name": "Толпа",
+    "text": "Луна, ты правда будешь пить с нами?"
   },
   {
     "id": "58",
-    "name": "Crowd",
-    "text": "I’ll be happy to buy you a drink, Luna!"
+    "name": "Толпа",
+    "text": "Я с радостью куплю тебе выпивку, Луна!"
   },
   {
     "id": "59",
-    "name": "Crowd",
-    "text": "Me too!"
+    "name": "Толпа",
+    "text": "Я тоже!"
   },
   {
     "id": "60",
-    "name": "Crowd",
-    "text": "Hey, I want to buy her a drink too!"
+    "name": "Толпа",
+    "text": "Эй, я тоже хочу купить ей выпивку!"
   },
   {
     "id": "61",
     "name": "Luna",
-    "text": "I can’t drink with every single one of you, guys!"
+    "text": "Ребята, я не могу выпить с каждым из вас!"
   },
   {
     "id": "62",
     "name": "Luna",
-    "text": "There’s... a lot of you!"
+    "text": "Вас... очень много!"
   },
   {
     "id": "63",
-    "name": "Owner",
-    "text": "*whispering* Be more polite with them."
+    "name": "Хозяин",
+    "text": "*шёпотом* Будь с ними повежливее."
   },
   {
     "id": "64",
     "name": "Luna",
-    "text": "Let’s do it like this!"
+    "text": "Давайте так!"
   },
   {
     "id": "65",
     "name": "Luna",
-    "text": "I can't drink with everyone, but I can give everyone a chance!"
+    "text": "Я не могу выпить со всеми, но могу дать шанс каждому!"
   },
   {
     "id": "66",
-    "name": "Crowd",
-    "text": "What do you mean?"
+    "name": "Толпа",
+    "text": "В каком смысле?"
   },
   {
     "id": "67",
     "name": "Luna",
-    "text": "Have you heard of 'Never have I ever'?"
+    "text": "Вы слышали об игре «Я никогда не...»?"
   },
   {
     "id": "68",
     "name": "Luna",
-    "text": "Well, every person here can tell me what he has never done, one at a time!"
+    "text": "Так вот, каждый из присутствующих может сказать мне по очереди, чего он никогда не делал!"
   },
   {
     "id": "69",
     "name": "Luna",
-    "text": "If I’ve done that, I’ll take a drink!"
+    "text": "Если я это делала — я пью!"
   },
   {
     "id": "70",
-    "name": "Crowd",
-    "text": "And if you haven’t done that then you do it, ha!"
+    "name": "Толпа",
+    "text": "А если не делала — то сделаешь это, ха!"
   },
   {
     "id": "71",
     "name": "Luna",
-    "text": "Hey, that is not in the rules!"
+    "text": "Эй, такого нет в правилах!"
   },
   {
     "id": "72",
-    "name": "Crowd",
-    "text": "Yeah, that sounds fun!"
+    "name": "Толпа",
+    "text": "Да, звучит весело!"
   },
   {
     "id": "73",
-    "name": "Crowd",
-    "text": "We won’t force you to do anything!"
+    "name": "Толпа",
+    "text": "Мы не будем ничего заставлять тебя делать!"
   },
   {
     "id": "74",
-    "name": "Crowd",
-    "text": "Everything will be fine, we can just try it out!"
+    "name": "Толпа",
+    "text": "Всё будет хорошо, мы просто попробуем!"
   },
   {
     "id": "75",
     "name": "Luna",
-    "text": "B-but..."
+    "text": "Н-но..."
   },
   {
     "id": "76",
-    "name": "Owner",
-    "text": "She agrees, of course!"
+    "name": "Хозяин",
+    "text": "Она, конечно, согласна!"
   },
   {
     "id": "77",
-    "name": "Owner",
-    "text": "Whoever thought of that gets a free pint from me!"
+    "name": "Хозяин",
+    "text": "Кто это придумал — получит от меня бесплатную пинту!"
   },
   {
     "id": "78",
-    "name": "Owner",
-    "text": "I’ll prepare special mugs for Luna! If you pick the right question, she’ll drink the whole thing at once!"
+    "name": "Хозяин",
+    "text": "Я приготовлю Луне особые кружки! Если попадёте в правильный вопрос, она выпьет всё залпом!"
   },
   {
     "id": "79",
     "name": "Luna",
-    "text": "A-all at once?"
+    "text": "В-выпьет залпом?"
   },
   {
     "id": "80",
-    "name": "Owner",
-    "text": "But the drinks are on you!"
+    "name": "Хозяин",
+    "text": "Но выпивка за ваш счёт!"
   },
   {
     "id": "81",
-    "name": "Owner",
-    "text": "*whispering to Luna* Don’t worry. These are my double bottom mugs for the most obnoxious customers."
+    "name": "Хозяин",
+    "text": "*шёпотом Луне* Не волнуйся. Это мои кружки с двойным дном для самых навязчивых клиентов."
   },
   {
     "id": "82",
     "name": "Luna",
-    "text": "F-fine!"
+    "text": "Х-хорошо!"
   },
   {
     "id": "83",
     "name": "Luna",
-    "text": "But I can decline anything obscene!"
+    "text": "Но непристойное я могу отклонить!"
   },
   {
     "id": "84",
-    "name": "Crowd",
-    "text": "Of coooourse!"
+    "name": "Толпа",
+    "text": "Коооонечно!"
   },
   {
     "id": "85",
-    "name": "Crowd",
-    "text": "*someone whispering* Just don’t decline too often..."
+    "name": "Толпа",
+    "text": "*чей-то шёпот* Только не отклоняй слишком часто..."
   },
   {
     "id": "86",
     "name": "Luna",
-    "text": "So..."
+    "text": "Итак..."
   },
   {
     "id": "87",
     "name": "Luna",
-    "text": "Who's first?"
+    "text": "Кто первый?"
   },
   {
     "id": "88",
-    "name": "Guy",
-    "text": "M-me!"
+    "name": "Парень",
+    "text": "Я... я!"
   },
   {
     "id": "89",
-    "name": "Guy",
-    "text": "I'll go first!"
+    "name": "Парень",
+    "text": "Я буду первым!"
   },
   {
     "id": "90",
-    "name": "Guy",
-    "text": "Luna, I'm your biggest fan!"
+    "name": "Парень",
+    "text": "Луна, я твой самый большой поклонник!"
   },
   {
     "id": "91",
-    "name": "Guy",
-    "text": "Let me buy you a drink!"
+    "name": "Парень",
+    "text": "Позволь купить тебе выпивку!"
   },
   {
     "id": "92",
-    "name": "Guy",
-    "text": "What would you like?"
+    "name": "Парень",
+    "text": "Что будешь?"
   },
   {
     "id": "93",
     "name": "Luna",
-    "text": "Ah, how about something that doesn't knock me under the table right at the start."
+    "text": "Ах, что-нибудь, что не уложит меня под стол в самом начале."
   },
   {
     "id": "94",
-    "name": "Owner",
-    "text": "I recommend the Western Forest lager!"
+    "name": "Хозяин",
+    "text": "Рекомендую лагер «Западный Лес»!"
   },
   {
     "id": "95",
-    "name": "Owner",
-    "text": "The best choice for a lady, and for a warrior!"
+    "name": "Хозяин",
+    "text": "Лучший выбор и для дамы, и для воина!"
   },
   {
     "id": "96",
-    "name": "Guy",
-    "text": "Of course!"
+    "name": "Парень",
+    "text": "Конечно!"
   },
   {
     "id": "97",
-    "name": "Guy",
-    "text": "It's a little pricey compared to other drinks, though..."
+    "name": "Парень",
+    "text": "Правда, он дороговат по сравнению с другими напитками..."
   },
   {
     "id": "98",
-    "name": "Guy",
-    "text": "So, I wanted to say..."
+    "name": "Парень",
+    "text": "Так вот, я хотел сказать..."
   },
   {
     "id": "99",
-    "name": "Guy",
-    "text": "What *am* I supposed to say?"
+    "name": "Парень",
+    "text": "А что *вообще* нужно говорить?"
   },
   {
     "id": "100",
-    "name": "Crowd",
-    "text": "Pfft, and he went first?"
+    "name": "Толпа",
+    "text": "Пфф, и этот пошёл первым?"
   },
   {
     "id": "101",
-    "name": "Crowd",
-    "text": "Kid, do you even know how to play this game?"
+    "name": "Толпа",
+    "text": "Парень, ты вообще знаешь, как играть в эту игру?"
   },
   {
     "id": "102",
-    "name": "Crowd",
-    "text": "Hey, relax!"
+    "name": "Толпа",
+    "text": "Эй, расслабься!"
   },
   {
     "id": "103",
-    "name": "Crowd",
-    "text": "Just say something you've never done."
+    "name": "Толпа",
+    "text": "Просто скажи что-нибудь, чего ты никогда не делал."
   },
   {
     "id": "104",
-    "name": "Crowd",
-    "text": "That's it. It's very simple!"
+    "name": "Толпа",
+    "text": "Вот и всё. Всё очень просто!"
   },
   {
     "id": "105",
-    "name": "Guy",
-    "text": "Well..."
+    "name": "Парень",
+    "text": "Ну..."
   },
   {
     "id": "106",
-    "name": "Guy",
-    "text": "Never have I..."
+    "name": "Парень",
+    "text": "Я никогда не..."
   },
   {
     "id": "107",
-    "name": "Guy",
-    "text": "Never have I ever killed Roshan!"
+    "name": "Парень",
+    "text": "Я никогда не убивал Рошана!"
   },
   {
     "id": "108",
     "name": "Luna",
-    "text": "Hm!"
+    "text": "Хм!"
   },
   {
     "scene_name": "Never have I ever killed Roshan"
@@ -561,110 +561,110 @@
   {
     "id": "109",
     "name": "Luna",
-    "text": "Just what I needed! (Question: Never have I ever killed Roshan!)"
+    "text": "То, что нужно! (Вопрос: Я никогда не убивал Рошана!)"
   },
   {
     "scene_name": "Never have I ever killed Roshan"
   },
   {
     "id": "110",
-    "text": "*Luna drains her mug.*"
+    "text": "*Луна осушает свою кружку.*"
   },
   {
     "id": "111",
     "name": "Luna",
-    "text": "Ah, not bad!"
+    "text": "Ах, недурно!"
   },
   {
     "id": "112",
-    "name": "Guy",
-    "text": "Wow, you've killed Roshan!"
+    "name": "Парень",
+    "text": "Ничего себе, ты убивала Рошана!"
   },
   {
     "id": "113",
-    "name": "Guy",
-    "text": "How did it go?"
+    "name": "Парень",
+    "text": "И как это было?"
   },
   {
     "id": "114",
-    "name": "Guy",
-    "text": "Were you alone or with allies?"
+    "name": "Парень",
+    "text": "Ты была одна или с союзниками?"
   },
   {
     "id": "115",
     "name": "Luna",
-    "text": "Well, I was definitely with my lion Nova!"
+    "text": "Ну, я точно была со своим львом — Новой!"
   },
   {
     "id": "116",
     "name": "Luna",
-    "text": "That's a different story. Maybe I'll tell it at some point..."
+    "text": "Это уже другая история. Может, как-нибудь расскажу..."
   },
   {
     "id": "117",
-    "text": "*The guy drinks from his mug and smiles happily*"
+    "text": "*Парень пьёт из своей кружки и счастливо улыбается*"
   },
   {
     "id": "119",
     "name": "Luna",
-    "text": "Ah, I’m afraid you’ll have to drink!"
+    "text": "Ах, боюсь, тебе придётся выпить!"
   },
   {
     "id": "120",
-    "name": "Guy",
-    "text": "Oh. So you haven’t killed him..."
+    "name": "Парень",
+    "text": "Ох. Значит, ты его не убивала..."
   },
   {
     "id": "121",
-    "name": "Guy",
-    "text": "Well... Roshan is a truly legendary creature."
+    "name": "Парень",
+    "text": "Ну... Рошан — поистине легендарное создание."
   },
   {
     "id": "122",
-    "name": "Guy",
-    "text": "You’d need a large squad to defeat him. Maybe even an army!"
+    "name": "Парень",
+    "text": "Чтобы одолеть его, нужен большой отряд. А может, и целая армия!"
   },
   {
     "id": "123",
-    "text": "*The guy drinks from his mug.*"
+    "text": "*Парень пьёт из своей кружки.*"
   },
   {
     "id": "124",
     "name": "Luna",
-    "text": "I hope no one is expecting me to just go and fight Roshan right now?"
+    "text": "Надеюсь, никто не ждёт, что я прямо сейчас пойду сражаться с Рошаном?"
   },
   {
     "id": "125",
-    "name": "Crowd",
-    "text": "Oh no, Luna, of course not!"
+    "name": "Толпа",
+    "text": "О нет, Луна, конечно нет!"
   },
   {
     "id": "126",
-    "name": "Crowd",
-    "text": "Ha-ha! I’d beat his ass, though!"
+    "name": "Толпа",
+    "text": "Ха-ха! А я бы его отделал!"
   },
   {
     "id": "127",
-    "name": "Crowd",
-    "text": "Oi, settle down... you can’t even stand up straight!"
+    "name": "Толпа",
+    "text": "Эй, тише ты... ты даже стоять ровно не можешь!"
   },
   {
     "id": "128",
-    "name": "Crowd",
-    "text": "Hey Luna!"
+    "name": "Толпа",
+    "text": "Эй, Луна!"
   },
   {
     "id": "129",
-    "name": "Crowd",
-    "text": "Look, I made Roshan for you!"
+    "name": "Толпа",
+    "text": "Смотри, я сделал для тебя Рошана!"
   },
   {
     "id": "130",
-    "text": "*The guy has arranged pieces of paper in the shape of Roshan’s head on the counter.*"
+    "text": "*Парень выложил на стойке из клочков бумаги голову Рошана.*"
   },
   {
     "id": "131",
-    "text": "*The Aegis on his head has been replaced with a shot of alcohol.*"
+    "text": "*Эгида на его голове заменена рюмкой алкоголя.*"
   },
   {
     "scene_name": "Never have I ever killed Roshan"
@@ -677,61 +677,61 @@
   },
   {
     "id": "132",
-    "name": "Crowd",
-    "text": "If you can defeat him, you get the shot... I mean the Aegis!"
+    "name": "Толпа",
+    "text": "Если одолеешь его, получишь рюмку... то есть Эгиду!"
   },
   {
     "scene_name": "Never have I ever killed Roshan"
   },
   {
     "id": "133",
-    "text": "*Luna grabs a napkin, crumples it up and launches it at “Roshan”.*"
+    "text": "*Луна берёт салфетку, сминает её и запускает в «Рошана».*"
   },
   {
     "id": "134",
-    "text": "*As if guided by magic, the napkin ricochets from one piece to another. In the end all the pieces scatter, leaving only the shot of alcohol on the counter.*"
+    "text": "*Словно ведомая магией, салфетка рикошетит от одного клочка к другому. В конце все клочки разлетаются, и на стойке остаётся только рюмка алкоголя.*"
   },
   {
     "id": "135",
-    "name": "Crowd",
-    "text": "Wow, congratulations to the winner!"
+    "name": "Толпа",
+    "text": "Ух, поздравляем победителя!"
   },
   {
     "id": "136",
-    "name": "Crowd",
-    "text": "This is your Aegis!"
+    "name": "Толпа",
+    "text": "Это твоя Эгида!"
   },
   {
     "id": "137",
-    "text": "*Luna chugs the small shot.*"
+    "text": "*Луна опрокидывает маленькую рюмку.*"
   },
   {
     "id": "138",
-    "text": "*You don’t refuse an Aegis, after all.*"
+    "text": "*Эгиду ведь не отказываются брать.*"
   },
   {
     "id": "139",
     "name": "Luna",
-    "text": "This Roshan seems weak."
+    "text": "Этот Рошан кажется слабым."
   },
   {
     "id": "140",
     "name": "Luna",
-    "text": "And his Aegis is unimpressive."
+    "text": "И Эгида у него так себе."
   },
   {
     "id": "141",
     "name": "Luna",
-    "text": "So not this time, sorry."
+    "text": "Так что не в этот раз, извини."
   },
   {
     "id": "142",
-    "name": "Guy",
-    "text": "Aw, and I tried so hard too..."
+    "name": "Парень",
+    "text": "Ох, а я так старался..."
   },
   {
     "id": "143",
-    "text": "*People around the table murmur until a new guy approaches Luna*"
+    "text": "*Люди вокруг стола перешёптываются, пока к Луне не подходит новый парень*"
   },
   {
     "id": "144",
