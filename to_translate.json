@@ -4,19 +4,19 @@
   },
   {
     "id": "0",
-    "text": "This little story happened on one of the days when the Sundered Moon Tavern’s doors were open to everyone."
+    "text": "Эта небольшая история случилась в один из тех дней, когда двери таверны «Расколотая Луна» были открыты для всех."
   },
   {
     "id": "1",
-    "text": "On every such day, it was stuffed full of people since everyone wanted to visit the famous “hero tavern”."
+    "text": "В каждый такой день она была забита людьми под завязку — все хотели побывать в знаменитой «таверне героев»."
   },
   {
     "id": "2",
-    "text": "People booked reservations and paid large sums of money just to see their idols and get an autograph."
+    "text": "Люди бронировали места и платили большие деньги лишь за то, чтобы увидеть своих кумиров и взять автограф."
   },
   {
     "id": "3",
-    "text": "But not every hero liked those days..."
+    "text": "Но не каждому герою нравились такие дни..."
   },
   {
     "scene_name": "In the Tavern"
@@ -34,217 +34,217 @@
   {
     "id": "6",
     "name": "Luna",
-    "text": "Oh, no. Not today."
+    "text": "О нет. Только не сегодня."
   },
   {
     "id": "7",
     "name": "Luna",
-    "text": "Don't tell me today is the open house."
+    "text": "Только не говорите мне, что сегодня день открытых дверей."
   },
   {
     "id": "8",
-    "name": "Owner",
-    "text": "Luna! Come on in, come on in!"
+    "name": "Хозяин",
+    "text": "Луна! Проходи, проходи!"
   },
   {
     "id": "9",
-    "name": "Owner",
-    "text": "We’re happy to see everyone today!"
+    "name": "Хозяин",
+    "text": "Мы сегодня рады каждому!"
   },
   {
     "id": "10",
     "name": "Luna",
-    "text": "*Grumbles* Can’t say I agree."
+    "text": "*Бурчит* Не могу сказать, что разделяю эту радость."
   },
   {
     "id": "11",
-    "name": "Owner",
-    "text": "And of course, we have enough booze for everyone!"
+    "name": "Хозяин",
+    "text": "И, конечно, выпивки хватит на всех!"
   },
   {
     "id": "12",
-    "name": "Owner",
-    "text": "I always stockpile for these occasions!"
+    "name": "Хозяин",
+    "text": "Я всегда запасаюсь впрок на такие случаи!"
   },
   {
     "id": "13",
     "name": "Luna",
-    "text": "Nooo. All I want is a room and some peace and quiet."
+    "text": "Нееет. Мне всего лишь нужна комната и немного тишины."
   },
   {
     "id": "14",
-    "name": "Owner",
-    "text": "A room?"
+    "name": "Хозяин",
+    "text": "Комната?"
   },
   {
     "id": "15",
-    "name": "Owner",
-    "text": "Hoh, there’s a small problem with that. There are no free rooms left!"
+    "name": "Хозяин",
+    "text": "Ох, тут есть небольшая проблемка. Свободных комнат не осталось!"
   },
   {
     "id": "16",
     "name": "Luna",
-    "text": "No fucking way!"
+    "text": "Да ни хрена себе!"
   },
   {
     "id": "17",
     "name": "Luna",
-    "text": "I don’t want to look for another tavern on the other side of town!"
+    "text": "Я не хочу искать другую таверну на другом конце города!"
   },
   {
     "id": "18",
     "name": "Luna",
-    "text": "You always have free rooms!"
+    "text": "У тебя всегда есть свободные комнаты!"
   },
   {
     "id": "19",
-    "name": "Owner",
-    "text": "Sorry, Luna, but if they’re occupied, they’re occupied. No rooms available."
+    "name": "Хозяин",
+    "text": "Извини, Луна, но если они заняты — значит, заняты. Свободных комнат нет."
   },
   {
     "id": "20",
     "name": "Luna",
-    "text": "No, I don't believe you!"
+    "text": "Нет, я тебе не верю!"
   },
   {
     "id": "21",
-    "name": "Owner",
-    "text": "You should've booked in advance!"
+    "name": "Хозяин",
+    "text": "Надо было бронировать заранее!"
   },
   {
     "id": "22",
-    "name": "Owner",
-    "text": "Next time, send a raven with a letter..."
+    "name": "Хозяин",
+    "text": "В следующий раз отправь ворона с письмом..."
   },
   {
     "id": "23",
-    "name": "Owner",
-    "text": "And advance payment!"
+    "name": "Хозяин",
+    "text": "И с предоплатой!"
   },
   {
     "id": "24",
     "name": "Luna",
-    "text": "What am I going to do..."
+    "text": "И что мне теперь делать..."
   },
   {
     "id": "25",
-    "name": "Owner",
-    "text": "Ah, fine."
+    "name": "Хозяин",
+    "text": "Ах, ладно."
   },
   {
     "id": "26",
-    "name": "Owner",
-    "text": "I can’t look at a beautiful warrior woman’s miserable face."
+    "name": "Хозяин",
+    "text": "Не могу же я смотреть на страдальческую физиономию прекрасной воительницы."
   },
   {
     "id": "27",
-    "name": "Owner",
-    "text": "I can give you my room. I’ll have to work all day, all night and all day again anyway."
+    "name": "Хозяин",
+    "text": "Могу отдать тебе свою комнату. Мне всё равно придётся работать весь день, всю ночь и снова весь день."
   },
   {
     "id": "28",
     "name": "Luna",
-    "text": "Really? You’ll give me your room?"
+    "text": "Серьёзно? Ты отдашь мне свою комнату?"
   },
   {
     "id": "29",
-    "name": "Owner",
-    "text": "But you’ll do me a favor in return!"
+    "name": "Хозяин",
+    "text": "Но взамен ты окажешь мне услугу!"
   },
   {
     "id": "30",
-    "name": "Owner",
-    "text": "There are so many people who have come to see heroes here!"
+    "name": "Хозяин",
+    "text": "У меня тут полно людей, пришедших поглядеть на героев!"
   },
   {
     "id": "31",
-    "name": "Owner",
-    "text": "But it seems like heroes are starting to avoid my establishment when everyone is allowed in..."
+    "name": "Хозяин",
+    "text": "Но, похоже, герои начинают сторониться моего заведения, когда в него пускают всех подряд..."
   },
   {
     "id": "32",
-    "name": "Owner",
-    "text": "Help me out, Luna, and I’ll help you out!"
+    "name": "Хозяин",
+    "text": "Выручи меня, Луна, и я выручу тебя!"
   },
   {
     "id": "33",
-    "name": "Owner",
-    "text": "Drink with the guests and you can stay in my room."
+    "name": "Хозяин",
+    "text": "Выпей с гостями — и можешь жить в моей комнате."
   },
   {
     "id": "34",
     "name": "Luna",
-    "text": "Whaaat?"
+    "text": "Чего-о?"
   },
   {
     "id": "35",
     "name": "Luna",
-    "text": "But there are..."
+    "text": "Но их тут..."
   },
   {
     "id": "36",
     "name": "Luna",
-    "text": "...So many!"
+    "text": "...Так много!"
   },
   {
     "id": "37",
-    "name": "Owner",
-    "text": "Hey lads!"
+    "name": "Хозяин",
+    "text": "Эй, ребята!"
   },
   {
     "id": "38",
-    "name": "Owner",
-    "text": "Who wants to have a drink with *the* Luna?"
+    "name": "Хозяин",
+    "text": "Кто хочет выпить с той самой Луной?"
   },
   {
     "id": "39",
-    "name": "Owner",
-    "text": "She is a hero! A real hero! Come here!"
+    "name": "Хозяин",
+    "text": "Она герой! Настоящий герой! Подходи сюда!"
   },
   {
     "id": "40",
-    "name": "Owner",
-    "text": "Order one for her and one for yourself!"
+    "name": "Хозяин",
+    "text": "Заказывай одну ей и одну себе!"
   },
   {
     "id": "41",
-    "name": "Owner",
-    "text": "Don’t miss out, she’s a rare sight in our tavern!"
+    "name": "Хозяин",
+    "text": "Не упускай момент — у нас в таверне такое редко увидишь!"
   },
   {
     "id": "42",
     "name": "Luna",
-    "text": "Oh..."
+    "text": "Ох..."
   },
   {
     "id": "43",
     "name": "Luna",
-    "text": "Fine, I’ll do it."
+    "text": "Ладно, я согласна."
   },
   {
     "id": "44",
     "name": "Luna",
-    "text": "But I get the room for free!"
+    "text": "Но комната достаётся мне бесплатно!"
   },
   {
     "id": "45",
-    "name": "Owner",
-    "text": "*whispering* Heh, that’ll pay off a hundredfold..."
+    "name": "Хозяин",
+    "text": "*шёпотом* Хе-хе, это окупится сторицей..."
   },
   {
     "id": "46",
-    "name": "Owner",
-    "text": "Deal!"
+    "name": "Хозяин",
+    "text": "По рукам!"
   },
   {
     "id": "47",
-    "name": "Owner",
-    "text": "But don’t make the patrons angry!"
+    "name": "Хозяин",
+    "text": "Только не зли посетителей!"
   },
   {
     "id": "48",
-    "name": "Owner",
-    "text": "They’re already displeased because there are barely any heroes in the tavern..."
+    "name": "Хозяин",
+    "text": "Они и так недовольны, что в таверне почти нет героев..."
   },
   {
     "scene_name": "Luna in the Bar"
