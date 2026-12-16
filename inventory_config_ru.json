@@ -1,0 +1,134 @@
+{
+	"inventoryConfig": {
+		"0": {
+			"type": "money_bag",
+			"image": "static/images/inventory_icons/little_money.webp",
+			"title": "Мешочек с монетами",
+			"hands": true,
+			"notification": "*открывает* Монеты!",
+			"openable": true,
+			"description": "Позвякивает, если потрясти"
+		},
+		"1": {
+			"type": "condom",
+			"image": "static/images/inventory_icons/condom.webp",
+			"title": "Презерватив",
+			"hands": true,
+			"pickable": true,
+			"notification": "Эм... Мне не стоит размахивать такой вещью на людях.",
+			"description": "Самый важный артефакт Луны."
+		},
+		"2": {
+			"type": "comb",
+			"image": "static/images/inventory_icons/comb.webp",
+			"title": "Расчёска Новы",
+			"hands": true,
+			"pickable": true,
+			"notification": "Это для Новы, не для меня.",
+			"description": "Одно из любимых занятий Луны — приводить в порядок гриву своего льва."
+
+		},
+		"3": {
+			"type": "helmet",
+			"image": "static/images/inventory_icons/helmet.webp",
+			"title": "Перчатки и шлем",
+			"putable": true,
+
+			"notification": "Слишком жарко, чтобы снова их надевать.",
+			"description": "Луна не любит признавать, что ей приходится несколько раз пытаться, чтобы продеть хвост в отверстие."
+
+		},
+		"4": {
+			"type": "big_money_bag",
+			"image": "static/images/inventory_icons/big_money.webp",
+			"title": "Большой мешок монет",
+			"hands": true,
+			"notification": "*открывает* Ого, сколько монет!",
+			"openable": true,
+			"description": "Так набит монетами, что почти не звенит"
+		},
+		"5": {
+			"type": "weapon",
+			"image": "static/images/inventory_icons/weapon.webp",
+			"title": "Щит и глефа",
+			"hands": true,
+			"pickable": true,
+			"notification": "Я не собираюсь ни с кем сражаться. Пока что.",
+			"description": "Оружие самой преданной Защитницы Селемины"
+		},
+
+		"6": {
+			"type": "phone",
+			"image": "static/images/inventory_icons/phone.webp",
+			"title": "Телефон Луны",
+			"hands": true,
+			"pickable": true,
+			"notification": "Плохой сигнал :0",
+			"description": "Один из немногих мобильных телефонов, сделанных на заказ. Вообще сделанных. Keenfolk Electronics."
+
+		},
+		"7": {
+			"type": "scepter",
+			"image": "static/images/inventory_icons/scepter.webp",
+			"title": "Расколотый Aghanim’s Scepter",
+			"hands": true,
+			"pickable": true,
+			"notification": "Если бы я хотела помахать чем-нибудь, я бы взяла свою глефу.",
+			"description": "Идеальная копия легендарного артефакта. Попала в передрягу, но Мимир уверяет, что всё исправимо!"
+		},
+		"8": {
+			"type": "ring",
+			"image": "static/images/inventory_icons/ring.webp",
+			"title": "Кольцо с Void Stone",
+			"hands": true,
+			"pickable": true,
+			"notification": "Кажется, поток моей маны ускоряется, когда я держу кольцо.",
+			"description": "Неприметное кольцо с примечательным камнем. Мимир говорит, что сможет использовать камень для создания какого-нибудь артефакта."
+		},
+		"9": {
+			"type": "shard",
+			"image": "static/images/inventory_icons/shard.webp",
+			"title": "Aghanim’s Shard",
+			"hands": true,
+			"pickable": true,
+			"notification": "Он всё ещё светится!",
+			"description": "Даже маленький осколок синего кристалла несёт в себе магическую силу."
+		},
+		"10": {
+			"type": "booster",
+			"image": "static/images/inventory_icons/booster.webp",
+			"title": "Аметистовое ожерелье",
+			"hands": true,
+			"pickable": true,
+			"notification": "Мне ведь не придётся постоянно его проверять, да? Всё просто наладится, да?",
+			"description": "Ожерелье эльфа Винфреда. Он говорил, что оно приведёт его к другу. Так где же он?"
+		},
+		"11": {
+			"type": "key",
+			"image": "static/images/inventory_icons/key.webp",
+			"title": "Ключ от странной комнаты",
+			"hands": true,
+			"pickable": true,
+			"notification": "Я правда собираюсь войти?",
+			"description": "Крип Беренвальд сказал, что комната, которую открывает этот ключ, должна стать для него ловушкой."
+		},
+		"12": {
+			"type": "zlaty_money_bag",
+			"image": "static/images/inventory_icons/big_money.webp",
+			"title": "Большой мешок монет",
+			"hands": true,
+			"notification": "*открывает* Ого, сколько монет!",
+			"openable": true,
+			"description": "Так набит монетами, что почти не звенит"
+		},
+		"13": {
+			"type": "energy",
+			"image": "static/images/inventory_icons/energy.webp",
+			"title": "Energy Booster",
+			"hands": true,
+			"pickable": true,
+			"notification": "Он сделает меня ещё сильнее...",
+			"description": "Этот лазуритовый камень предназначен для магов, желающих укрепить свои позиции в бою."
+		}
+	}
+}
