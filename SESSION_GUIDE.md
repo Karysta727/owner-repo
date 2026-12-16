@@ -20,7 +20,7 @@
 - Переводятся `text` и имена в `name`; `scene_name` не переводится.
 - **Все имена персонажей переводятся на русский.** Герои Dota 2 — по официальной
   русской локализации: Luna→Луна, Lanaya→Ланая, Lyralei→Лиралей, Lina→Лина,
-  Rylai→Рийлай, Mirana→Мирана, Tusk→Таск, Bristleback→Бристлбек, Tresdin→Тресдин,
+  Rylai→Рилай, Mirana→Мирана, Tusk→Таск, Bristleback→Бристлбек, Tresdin→Тресдин,
   Axe→Акс, Anti-Mage→Антимаг, Shadow Demon→Шадоу демон, Sagan→Саган,
   Selemene→Селемина, Nova→Нова, Roshan→Рошан, Aegis→Эгида, creep→крип.
   Прочие: Higgs→Хиггс, Mimihr→Мимир, Goodkind→Гудкайнд, Matt→Мэтт, Patt→Пэтт,
