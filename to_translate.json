@@ -39140,36 +39140,36 @@
   {
     "id": "200270",
     "name": "Хозяин",
-    "text": "Go outside!"
+    "text": "Выйдите наружу!"
   },
   {
     "id": "200271",
     "name": "Луна",
-    "text": "Yes, of course!"
+    "text": "Да, конечно!"
   },
   {
     "id": "200272",
     "name": "Луна",
-    "text": "I’m sure we’ll think of something!"
+    "text": "Уверена, что-нибудь придумаем!"
   },
   {
     "id": "200273",
     "name": "Лина",
-    "text": "So?"
+    "text": "Ну?"
   },
   {
     "id": "200274",
     "name": "Лина",
-    "text": "What are we starting with?"
+    "text": "С чего начинаем?"
   },
   {
     "id": "200275",
     "name": "Луна",
-    "text": "Hmm..."
+    "text": "Хмм..."
   },
   {
     "id": "200276",
-    "text": "*You may now move through the tavern and pick different spots to hold contests in.*"
+    "text": "*Теперь вы можете перемещаться по таверне и выбирать разные места для проведения конкурсов.*"
   },
   {
     "scene_name": "Lina and Rylai in the tavern!"
@@ -39184,7 +39184,7 @@
   {
     "id": "201001",
     "name": "Луна",
-    "text": "The tavern is warm and full of people."
+    "text": "В таверне тепло и много народу."
   },
   {
     "scene_name": "Tavern hall"
@@ -39192,7 +39192,7 @@
   {
     "id": "201002",
     "name": "Луна",
-    "text": "What can we do here?"
+    "text": "Что мы можем здесь делать?"
   },
   {
     "content": "*A battle magic contest*"
@@ -39209,27 +39209,27 @@
   {
     "id": "201003",
     "name": "Луна",
-    "text": "How about testing your battle magic?"
+    "text": "Как насчёт проверить вашу боевую магию?"
   },
   {
     "id": "201004",
     "name": "Лина",
-    "text": "Are you suggesting we use the locals as live targets?"
+    "text": "Ты предлагаешь использовать местных как живые мишени?"
   },
   {
     "id": "201005",
     "name": "Хозяин",
-    "text": "I told you, no magic within these walls!"
+    "text": "Я же сказал, никакой магии в этих стенах!"
   },
   {
     "id": "201006",
     "name": "Хозяин",
-    "text": "Or I’ll throw all of you out!"
+    "text": "Иначе я выкину вас всех наружу!"
   },
   {
     "id": "201007",
     "name": "Луна",
-    "text": "He-he!"
+    "text": "Хе-хе!"
   },
   {
     "scene_name": "Tavern hall"
@@ -39237,7 +39237,7 @@
   {
     "id": "201008",
     "name": "Луна",
-    "text": "We’re just kidding!"
+    "text": "Да мы просто шутим!"
   },
   {
     "content": "*Consider your options*"
@@ -39248,27 +39248,27 @@
   {
     "id": "201009",
     "name": "Луна",
-    "text": "We can evaluate your peaceful magic."
+    "text": "Мы можем оценить вашу мирную магию."
   },
   {
     "id": "201010",
     "name": "Луна",
-    "text": "Do you have anything to awe the people with?"
+    "text": "Есть чем поразить публику?"
   },
   {
     "id": "201011",
     "name": "Лина",
-    "text": "Yeah, I’ve got something in mind."
+    "text": "Да, я кое-что придумала."
   },
   {
     "id": "201012",
     "name": "Лина",
-    "text": "But I need more space."
+    "text": "Но мне нужно больше места."
   },
   {
     "id": "201013",
     "name": "Лина",
-    "text": "I’m sure everyone will love it."
+    "text": "Уверен, всем понравится."
   },
   {
     "scene_name": "Tavern hall"
@@ -39276,7 +39276,7 @@
   {
     "id": "201014",
     "name": "Рилай",
-    "text": "He-he, I’ve got something in mind too!"
+    "text": "Хе-хе, я тоже кое-что придумала!"
   },
   {
     "content": "*Consider your options*"
@@ -39287,22 +39287,22 @@
   {
     "id": "201015",
     "name": "Луна",
-    "text": "I think this is a great place for us to start with the basics!"
+    "text": "Думаю, это отличное место, чтобы начать с основ!"
   },
   {
     "id": "201016",
     "name": "Луна",
-    "text": "We can hold a quiz with a few questions to test your knowledge!"
+    "text": "Мы можем провести викторину с несколькими вопросами на проверку знаний!"
   },
   {
     "id": "201017",
     "name": "Рилай",
-    "text": "I’m not sure this is what I want from these contests, but why not."
+    "text": "Не уверенна, что именно этого я хочу от этих конкурсов, но почему бы и нет."
   },
   {
     "id": "201018",
     "name": "Лина",
-    "text": "Let’s consider this a little warmup."
+    "text": "Будем считать это небольшой разминкой."
   },
   {
     "scene_name": "Tavern hall"
@@ -39310,7 +39310,7 @@
   {
     "id": "201019",
     "name": "Лина",
-    "text": "Let’s consider this a little warmup."
+    "text": "Будем считать это небольшой разминкой."
   },
   {
     "content": "*Start the quiz*"
@@ -39331,67 +39331,67 @@
   {
     "id": "201021",
     "name": "Луна",
-    "text": "It’s time to start the quiz!"
+    "text": "Пора начинать викторину!"
   },
   {
     "id": "201022",
     "name": "Луна",
-    "text": "I’ve prepared a few questions to test your knowledge!"
+    "text": "Я подготовила несколько вопросов на проверку знаний!"
   },
   {
     "id": "201023",
     "name": "Луна",
-    "text": "Higgs, can I ask them about anything or just magic?"
+    "text": "Хиггс, я могу спрашивать о чём угодно или только о магии?"
   },
   {
     "id": "201024",
     "name": "Лина",
-    "text": "Hey, if this is contest for best sorceress, the questions should definitely be about magic!"
+    "text": "Эй, раз это конкурс на лучшую чародейку, вопросы точно должны быть о магии!"
   },
   {
     "id": "201025",
     "name": "Хиггс",
-    "text": "Luna, ask whatever you want!"
+    "text": "Луна, спрашивай что хочешь!"
   },
   {
     "id": "201026",
     "name": "Хиггс",
-    "text": "As long as the public likes it!"
+    "text": "Главное, чтобы публике нравилось!"
   },
   {
     "id": "201027",
     "name": "Хиггс",
-    "text": "Come on, don’t be shy!"
+    "text": "Давай, не стесняйся!"
   },
   {
     "id": "201028",
     "name": "Хиггс",
-    "text": "The public will decide whose answers they like."
+    "text": "Публика решит, чьи ответы ей нравятся."
   },
   {
     "id": "201029",
     "name": "Луна",
-    "text": "Hmmm..."
+    "text": "Хммм..."
   },
   {
     "id": "201030",
     "name": "Луна",
-    "text": "Let’s give it a try."
+    "text": "Попробуем."
   },
   {
     "id": "201031",
     "name": "Луна",
-    "text": "The first to answer correctly three times wins!"
+    "text": "Побеждает та, кто первой трижды ответит правильно!"
   },
   {
     "id": "201032",
     "name": "Луна",
-    "text": "I’ll start with an easy one."
+    "text": "Начну с простого."
   },
   {
     "id": "201033",
     "name": "Луна",
-    "text": "Ahem!"
+    "text": "Кхм!"
   },
   {
     "id": "201034",
@@ -39411,187 +39411,187 @@
   {
     "id": "201037",
     "name": "Луна",
-    "text": "What is every sorcerer’s favorite artifact?"
+    "text": "Какой артефакт — любимый у любого чародея?"
   },
   {
     "id": "201038",
     "name": "Рилай",
-    "text": "Oh, I know that!"
+    "text": "О, я знаю это!"
   },
   {
     "id": "201039",
     "name": "Лина",
-    "text": "We-e-ll, you can’t say for sure."
+    "text": "Ну-у-у, точно сказать нельзя."
   },
   {
     "id": "201040",
     "name": "Лина",
-    "text": "In different situations, different sorcerers prefer different..."
+    "text": "В разных ситуациях разные чародеи предпочитают разные..."
   },
   {
     "id": "201041",
     "name": "Рилай",
-    "text": "It’s Aghanim’s Scepter!"
+    "text": "Это Aghanim's Scepter!"
   },
   {
     "id": "201042",
     "name": "Рилай",
-    "text": "The deepest desire of any mage!"
+    "text": "Глубочайшее желание любого мага!"
   },
   {
     "id": "201043",
     "name": "Рилай",
-    "text": "And non-mage, too!"
+    "text": "И не только мага!"
   },
   {
     "id": "201044",
     "name": "Рилай",
-    "text": "Let me tell you what I was willing to do to own a replica of it!"
+    "text": "Рассказать тебе, на что я была готова, чтобы заполучить его копию!"
   },
   {
     "id": "201045",
     "name": "Лина",
-    "text": "Rylai! Restrain yourself!"
+    "text": "Рилай! Придержи себя!"
   },
   {
     "id": "201046",
     "name": "Лина",
-    "text": "Nobody wants to listen to your stories."
+    "text": "Никто не хочет слушать твои истории."
   },
   {
     "id": "201047",
     "name": "Луна",
-    "text": "I accept your answers!"
+    "text": "Принимаю ваши ответы!"
   },
   {
     "id": "201048",
     "name": "Луна",
-    "text": "And Aghanim’s Scepter is the right one!"
+    "text": "И правильный ответ — Aghanim's Scepter!"
   },
   {
     "id": "201049",
     "name": "Луна",
-    "text": "Even I want one."
+    "text": "Даже мне хочется такой."
   },
   {
     "id": "201050",
     "name": "Луна",
-    "text": "*whispering* Even though not everyone gets me..."
+    "text": "*шёпотом* Хоть меня понимают не все..."
   },
   {
     "id": "201051",
     "name": "Лина",
-    "text": "Wait, this is nonsense!"
+    "text": "Подождите, это чушь!"
   },
   {
     "id": "201052",
     "name": "Лина",
-    "text": "Yeah, it’s a cool stick and everything..."
+    "text": "Да, прикольная палочка и всё такое..."
   },
   {
     "id": "201053",
     "name": "Лина",
-    "text": "But it’s far from the most useful artifact!"
+    "text": "Но она далеко не самый полезный артефакт!"
   },
   {
     "id": "201054",
     "name": "Лина",
-    "text": "And not for everyone!"
+    "text": "И не для всех!"
   },
   {
     "id": "201055",
     "name": "Луна",
-    "text": "But the question was about the favorite one!"
+    "text": "Но вопрос был о любимом!"
   },
   {
     "id": "201056",
     "name": "Лина",
-    "text": "I..."
+    "text": "Я..."
   },
   {
     "id": "201057",
     "name": "Лина",
-    "text": "Ohh, forget it!"
+    "text": "Ох, да ладно!"
   },
   {
     "id": "201058",
     "name": "Лина",
-    "text": "I’m not going to argue with you."
+    "text": "Я не собираюсь с тобой спорить."
   },
   {
     "id": "201059",
     "name": "Луна",
-    "text": "Rylai - 1, Lina - 0."
+    "text": "Рилай — 1, Лина — 0."
   },
   {
     "id": "201060",
     "name": "Рилай",
-    "text": "*giggles*"
+    "text": "*хихикает*"
   },
   {
     "id": "201061",
     "name": "Луна",
-    "text": "Next question..."
+    "text": "Следующий вопрос..."
   },
   {
     "id": "201062",
     "name": "Луна",
-    "text": "Who is any mage’s most dangerous enemy?"
+    "text": "Кто самый опасный враг любого мага?"
   },
   {
     "id": "201063",
     "name": "Рилай",
-    "text": "Oh, I know!"
+    "text": "О, я знаю!"
   },
   {
     "id": "201064",
     "name": "Лина",
-    "text": "That’s easy."
+    "text": "Это просто."
   },
   {
     "id": "201065",
     "name": "Лина",
-    "text": "Silencer, of course."
+    "text": "Конечно, Сайленсер."
   },
   {
     "id": "201066",
     "name": "Лина",
-    "text": "If you can’t speak, you can’t use spells!"
+    "text": "Если не можешь говорить — не можешь колдовать!"
   },
   {
     "id": "201067",
     "name": "Рилай",
-    "text": "No! It’s Antimage!"
+    "text": "Нет! Это Антимаг!"
   },
   {
     "id": "201068",
     "name": "Рилай",
-    "text": "If he burns all of your mana you definitely won’t be able to cast anything!"
+    "text": "Если он сожжёт всю твою ману, ты точно не сможешь скастовать ничего!"
   },
   {
     "id": "201069",
     "name": "Лина",
-    "text": "Nonsense!"
+    "text": "Чушь!"
   },
   {
     "id": "201070",
     "name": "Луна",
-    "text": "I accept your answers!"
+    "text": "Принимаю ваши ответы!"
   },
   {
     "id": "201071",
     "name": "Лина",
-    "text": "No, wait!"
+    "text": "Нет, подожди!"
   },
   {
     "id": "201072",
     "name": "Лина",
-    "text": "Let me clarify something!"
+    "text": "Позволь кое-что уточнить!"
   },
   {
     "id": "201073",
     "name": "Рилай",
-    "text": "No! You can’t change your answer!"
+    "text": "Нет! Менять ответ нельзя!"
   },
   {
     "scene_name": "Quiz"
@@ -39599,7 +39599,7 @@
   {
     "id": "201074",
     "name": "Лина",
-    "text": "Luna! I just want to express my thoughts properly!"
+    "text": "Луна! Я просто хочу правильно выразить свою мысль!"
   },
   {
     "content": "*Let Lina correct her answer*"
@@ -39613,67 +39613,67 @@
   {
     "id": "201075",
     "name": "Луна",
-    "text": "Fine, you can elaborate a little."
+    "text": "Ладно, можешь немного пояснить."
   },
   {
     "id": "201076",
     "name": "Рилай",
-    "text": "Hey, you can’t change your answer!"
+    "text": "Эй, менять ответ нельзя!"
   },
   {
     "id": "201077",
     "name": "Рилай",
-    "text": "You didn’t let me tell my story!"
+    "text": "Ты не дала мне рассказать свою историю!"
   },
   {
     "id": "201078",
     "name": "Рилай",
-    "text": "Lina’s going to talk your ears off!"
+    "text": "Лина тебе все уши прожужжит!"
   },
   {
     "id": "201079",
     "name": "Луна",
-    "text": "Don’t worry, Rylai."
+    "text": "Не волнуйся, Рилай."
   },
   {
     "id": "201080",
     "name": "Луна",
-    "text": "I’m very observant."
+    "text": "Я очень наблюдательна."
   },
   {
     "id": "201081",
     "name": "Лина",
-    "text": "Pipe down, sis."
+    "text": "Заткнись, сестрёнка."
   },
   {
     "id": "201082",
     "name": "Лина",
-    "text": "I wanted to tell you that Antimage isn’t so black as he is painted."
+    "text": "Я хотела сказать, что Антимаг не так страшен, как его малюют."
   },
   {
     "id": "201083",
     "name": "Лина",
-    "text": "Have you seen that musclebound mulatto?"
+    "text": "Видела этого мускулистого мулата?"
   },
   {
     "id": "201084",
     "name": "Лина",
-    "text": "Yes, he doesn’t like sorcerers..."
+    "text": "Да, чародеев он не любит..."
   },
   {
     "id": "201085",
     "name": "Лина",
-    "text": "But he likes women!"
+    "text": "Но женщин любит!"
   },
   {
     "id": "201086",
     "name": "Лина",
-    "text": "And even if you, sister, didn’t succeed, I managed to come to an agreement with him."
+    "text": "И если у тебя, сестрёнка, не вышло, то я с ним договорилась."
   },
   {
     "id": "201087",
     "name": "Лина",
-    "text": "Believe me, his magic defense was only useful for our bedroom play."
+    "text": "Поверь, его магическая защита пригодилась только в наших постельных играх."
   },
   {
     "scene_name": "Not so Anti now"
@@ -39681,17 +39681,17 @@
   {
     "id": "201088",
     "name": "Антимаг",
-    "text": "“This... changes nothing between us!”"
+    "text": "«Это... ничего не меняет между нами!»"
   },
   {
     "id": "201089",
     "name": "Антимаг",
-    "text": "You're still a witch!"
+    "text": "Ты всё ещё ведьма!"
   },
   {
     "id": "201090",
     "name": "Лина",
-    "text": "Mmm..."
+    "text": "Ммм..."
   },
   {
     "scene_name": "Not so Anti now"
@@ -39699,67 +39699,67 @@
   {
     "id": "201091",
     "name": "Лина",
-    "text": "Sure does."
+    "text": "Ещё как меняет."
   },
   {
     "id": "201092",
     "name": "Лина",
-    "text": "You’re so helpless right now."
+    "text": "Ты сейчас такой беспомощный."
   },
   {
     "id": "201093",
     "name": "Лина",
-    "text": "And with such a big boner."
+    "text": "И с таким большим стояком."
   },
   {
     "id": "201094",
     "name": "Лина",
-    "text": "Are you sure magic wasn't involved?"
+    "text": "Уверена, тут не обошлось без магии?"
   },
   {
     "id": "201095",
     "name": "Антимаг",
-    "text": "It's... natural!"
+    "text": "Это... естественно!"
   },
   {
     "id": "201096",
     "name": "Лина",
-    "text": "Aren't you ashamed that you're that hard for a sorceress?"
+    "text": "Не стыдно, что ты так стоишь на чародейку?"
   },
   {
     "id": "201097",
     "name": "Лина",
-    "text": "I'm sure you're violating a tenet of your order or something."
+    "text": "Уверена, ты нарушаешь какой-нибудь постулат своего ордена."
   },
   {
     "id": "201098",
     "name": "Антимаг",
-    "text": "You're tempting me!"
+    "text": "Ты меня искушаешь!"
   },
   {
     "id": "201099",
     "name": "Антимаг",
-    "text": "My body does not obey me fully!"
+    "text": "Моё тело не полностью мне подчиняется!"
   },
   {
     "id": "201100",
     "name": "Антимаг",
-    "text": "Had this been a real battle, it would've been different!"
+    "text": "Если бы это была настоящая битва, всё было бы иначе!"
   },
   {
     "id": "201101",
     "name": "Лина",
-    "text": "Oh, dear."
+    "text": "О, милый."
   },
   {
     "id": "201102",
     "name": "Лина",
-    "text": "Remind me, what do you think of mages."
+    "text": "Напомни, что ты думаешь о магах."
   },
   {
     "id": "201103",
     "name": "Антимаг",
-    "text": "Magic is evi..."
+    "text": "Магия — это зло..."
   },
   {
     "scene_name": "Not so Anti now"
@@ -39767,27 +39767,27 @@
   {
     "id": "201104",
     "name": "Антимаг",
-    "text": "Ah..."
+    "text": "Ах..."
   },
   {
     "id": "201105",
     "name": "Антимаг",
-    "text": "Again!"
+    "text": "Опять!"
   },
   {
     "id": "201106",
     "name": "Антимаг",
-    "text": "What are you..."
+    "text": "Что ты..."
   },
   {
     "id": "201107",
     "name": "Антимаг",
-    "text": "Your tongue is so hot!"
+    "text": "У тебя такой горячий язык!"
   },
   {
     "id": "201108",
     "name": "Антимаг",
-    "text": "How are you doing it?"
+    "text": "Как ты это делаешь?"
   },
   {
     "scene_name": "Not so Anti now"
@@ -39795,12 +39795,12 @@
   {
     "id": "201109",
     "name": "Лина",
-    "text": "A couple of magic tricks."
+    "text": "Пара магических трюков."
   },
   {
     "id": "201110",
     "name": "Лина",
-    "text": "I’ve been waiting for the right guy to try this on for so long!"
+    "text": "Я так долго ждала подходящего парня, чтобы попробовать это!"
   },
   {
     "scene_name": "Not so Anti now"
@@ -39808,82 +39808,82 @@
   {
     "id": "201111",
     "name": "Антимаг",
-    "text": "I... agh..."
+    "text": "Я... агх..."
   },
   {
     "id": "201112",
     "name": "Антимаг",
-    "text": "This magic..."
+    "text": "Эта магия..."
   },
   {
     "id": "201113",
     "name": "Антимаг",
-    "text": "Nothing but cheating!"
+    "text": "Ничего, кроме жульничества!"
   },
   {
     "id": "201114",
     "name": "Антимаг",
-    "text": "What is this feeling...!"
+    "text": "Что это за чувство...!"
   },
   {
     "id": "201115",
     "name": "Антимаг",
-    "text": "I’m going to..."
+    "text": "Я сейчас..."
   },
   {
     "id": "201116",
     "name": "Лина",
-    "text": "Oh, should I stop?"
+    "text": "О, мне остановиться?"
   },
   {
     "id": "201117",
     "name": "Лина",
-    "text": "It'd be funny to leave you like that."
+    "text": "Было бы забавно оставить тебя в таком виде."
   },
   {
     "id": "201118",
     "name": "Антимаг",
-    "text": "No!"
+    "text": "Нет!"
   },
   {
     "id": "201119",
     "name": "Лина",
-    "text": "No?"
+    "text": "Нет?"
   },
   {
     "id": "201120",
     "name": "Антимаг",
-    "text": "I must..."
+    "text": "Я должен..."
   },
   {
     "id": "201121",
     "name": "Антимаг",
-    "text": "I must endure this trial."
+    "text": "Я должен выстоять это испытание."
   },
   {
     "id": "201122",
     "name": "Антимаг",
-    "text": "My body will accept any challenge you have, mage."
+    "text": "Моё тело примет любой твой вызов, магистр."
   },
   {
     "id": "201123",
     "name": "Антимаг",
-    "text": "Don't think you're so special..."
+    "text": "Не думай, что ты такая особенная..."
   },
   {
     "id": "201124",
     "name": "Антимаг",
-    "text": "Aggghphhh!"
+    "text": "Аггхффх!"
   },
   {
     "id": "201125",
     "name": "Антимаг",
-    "text": "Again!"
+    "text": "Опять!"
   },
   {
     "id": "201126",
     "name": "Антимаг",
-    "text": "This warmth again...!"
+    "text": "Это тепло опять...!"
   },
   {
     "scene_name": "Not so Anti now"
@@ -39891,17 +39891,17 @@
   {
     "id": "201127",
     "name": "Антимаг",
-    "text": "Yes, Lina!"
+    "text": "Да, Лина!"
   },
   {
     "id": "201128",
     "name": "Антимаг",
-    "text": "Yes..."
+    "text": "Да..."
   },
   {
     "id": "201129",
     "name": "Антимаг",
-    "text": "Ah..."
+    "text": "Ах..."
   },
   {
     "scene_name": "Not so Anti now"
@@ -39909,32 +39909,32 @@
   {
     "id": "201130",
     "name": "Лина",
-    "text": "Uh-huh!"
+    "text": "Угу!"
   },
   {
     "id": "201131",
     "name": "Лина",
-    "text": "You’ve lost this battle."
+    "text": "Ты проиграла эту битву."
   },
   {
     "id": "201132",
     "name": "Лина",
-    "text": "Can you see it now?"
+    "text": "Теперь ты видишь?"
   },
   {
     "id": "201133",
     "name": "Лина",
-    "text": "Not all sorcerers are bad. ♥"
+    "text": "Не все чародеи плохи. ♥"
   },
   {
     "id": "201134",
     "name": "Антимаг",
-    "text": "It's because of your sorcery."
+    "text": "Это из-за твоей чародейки."
   },
   {
     "id": "201135",
     "name": "Антимаг",
-    "text": "No man can handle it..."
+    "text": "Ни один мужчина не выдержит..."
   },
   {
     "scene_name": "Quiz"
@@ -39942,256 +39942,256 @@
   {
     "id": "201136",
     "name": "Рилай",
-    "text": "I should’ve guessed your arguments would turn out to be you being a giant whore again!"
+    "text": "Надо было догадаться, что твои аргументы снова окажутся тем, что ты огромная шлюха!"
   },
   {
     "id": "201137",
     "name": "Рилай",
-    "text": "If you seduced one but not the other, it doesn’t change anything!"
+    "text": "Если ты соблазнила одного, но не другого, это ничего не меняет!"
   },
   {
     "id": "201138",
     "name": "Лина",
-    "text": "Sure does!"
+    "text": "Ещё как меняет!"
   },
   {
     "id": "201139",
     "name": "Лина",
-    "text": "You can’t make any kind of agreement with Silencer!"
+    "text": "С Сайленсером никакого соглашения не заключить!"
   },
   {
     "id": "201140",
     "name": "Лина",
-    "text": "He literally won’t let you talk!"
+    "text": "Он буквально не даст тебе говорить!"
   },
   {
     "id": "201141",
     "name": "Луна",
-    "text": "Enough!"
+    "text": "Хватит!"
   },
   {
     "id": "201142",
     "name": "Луна",
-    "text": "No mana is the right answer."
+    "text": "Правильный ответ — отсутствие маны."
   },
   {
     "id": "201143",
     "name": "Луна",
-    "text": "If Antimage burns all of your mana, you can’t do anything."
+    "text": "Если Антимаг сожжёт всю твою ману, ты ничего не сможешь сделать."
   },
   {
     "id": "201144",
     "name": "Луна",
-    "text": "He has almost no equal in a direct fight."
+    "text": "В прямом бою у него почти нет равных."
   },
   {
     "id": "201145",
     "name": "Лина",
-    "text": "No way! What about my story?!"
+    "text": "Никуда! А как же моя история?!"
   },
   {
     "id": "201146",
     "name": "Луна",
-    "text": "Weeell... Silencer is a sorcerer with the same weaknesses."
+    "text": "Ну-у-у... Сайленсер — чародей с теми же слабостями."
   },
   {
     "id": "201147",
     "name": "Луна",
-    "text": "And the question was about any sorcerer."
+    "text": "А вопрос был о любом чародее."
   },
   {
     "id": "201148",
     "name": "Луна",
-    "text": "Rylai - 2, Lina - 0."
+    "text": "Рилай — 2, Лина — 0."
   },
   {
     "id": "201149",
     "name": "Рилай",
-    "text": "*giggles*"
+    "text": "*хихикает*"
   },
   {
     "id": "201150",
     "name": "Луна",
-    "text": "You shouldn’t, Lina!"
+    "text": "Не стоит, Лина!"
   },
   {
     "id": "201151",
     "name": "Лина",
-    "text": "But... just a bit of extra detail!"
+    "text": "Но... всего пара уточнений!"
   },
   {
     "id": "201152",
     "name": "Лина",
-    "text": "I’m not going to change my answer entirely!"
+    "text": "Я ведь не собираюсь полностью менять ответ!"
   },
   {
     "id": "201153",
     "name": "Луна",
-    "text": "I’m sure nothing would’ve changed."
+    "text": "Уверена, ничего бы не изменилось."
   },
   {
     "id": "201154",
     "name": "Луна",
-    "text": "No mana is the right answer."
+    "text": "Правильный ответ — отсутствие маны."
   },
   {
     "id": "201155",
     "name": "Луна",
-    "text": "Rylai’s answer is closer to that."
+    "text": "Ответ Рилай ближе к нему."
   },
   {
     "id": "201156",
     "name": "Луна",
-    "text": "If Antimage burns all of your mana, you can’t do anything."
+    "text": "Если Антимаг сожжёт всю твою ману, ты ничего не сможешь сделать."
   },
   {
     "id": "201157",
     "name": "Луна",
-    "text": "He has almost no equal in a direct fight."
+    "text": "В прямом бою у него почти нет равных."
   },
   {
     "id": "201158",
     "name": "Лина",
-    "text": "You just... didn’t let me speak my mind!"
+    "text": "Ты просто... не дала мне высказаться!"
   },
   {
     "id": "201159",
     "name": "Луна",
-    "text": "Besides, Silencer is also a sorcerer with the same weaknesses."
+    "text": "К тому же Сайленсер — тоже чародей с теми же слабостями."
   },
   {
     "id": "201160",
     "name": "Луна",
-    "text": "And the question was about any sorcerer."
+    "text": "А вопрос был о любом чародее."
   },
   {
     "id": "201161",
     "name": "Луна",
-    "text": "Rylai - 2, Lina - 0."
+    "text": "Рилай — 2, Лина — 0."
   },
   {
     "id": "201162",
     "name": "Рилай",
-    "text": "*giggles*"
+    "text": "*хихикает*"
   },
   {
     "id": "201163",
     "name": "Рилай",
-    "text": "Your details wouldn’t have changed anything!"
+    "text": "Твои уточнения ничего бы не изменили!"
   },
   {
     "id": "201164",
     "name": "Луна",
-    "text": "Third question!"
+    "text": "Третий вопрос!"
   },
   {
     "id": "201165",
     "name": "Луна",
-    "text": "What is the sweetest fruit for any mage?"
+    "text": "Какой самый сладкий фрукт для любого мага?"
   },
   {
     "id": "201166",
     "name": "Лина",
-    "text": "Mmm... Considering the previous questions, I’m sure it’s the Enchanted Mango."
+    "text": "Ммм... Учитывая предыдущие вопросы, уверена, это Зачарованное манго."
   },
   {
     "id": "201167",
     "name": "Лина",
-    "text": "Since it restores magic power!"
+    "text": "Ведь оно восстанавливает магическую силу!"
   },
   {
     "id": "201168",
     "name": "Лина",
-    "text": "That’s so unpredictable!"
+    "text": "Какой неожиданный выбор!"
   },
   {
     "id": "201169",
     "name": "Рилай",
-    "text": "But I do actually like it."
+    "text": "Но он мне и правда нравится."
   },
   {
     "id": "201170",
     "name": "Рилай",
-    "text": "So bittersweet, it always reminds me of something!"
+    "text": "Такой горько-сладкий, всегда что-то мне напоминает!"
   },
   {
     "id": "201171",
     "name": "Лина",
-    "text": "I can guess."
+    "text": "Могу догадаться."
   },
   {
     "id": "201172",
     "name": "Рилай",
-    "text": "Only a real mage can truly appreciate its taste!"
+    "text": "Только настоящий маг может по-настоящему оценить его вкус!"
   },
   {
     "id": "201173",
     "name": "Рилай",
-    "text": "There are no other options!"
+    "text": "Других вариантов нет!"
   },
   {
     "id": "201174",
     "name": "Рилай",
-    "text": "It is, of course, the Enchanted Mango."
+    "text": "Это, конечно, Зачарованное манго."
   },
   {
     "id": "201175",
     "name": "Луна",
-    "text": "Hm!"
+    "text": "Хм!"
   },
   {
     "id": "201176",
     "name": "Луна",
-    "text": "We have two correct answers. How unexpected!"
+    "text": "У нас два правильных ответа. Какой сюрприз!"
   },
   {
     "id": "201177",
     "name": "Луна",
-    "text": "And if I count both, Rylai will immediately win this quiz."
+    "text": "И если я засчитаю оба, Рилай сразу победит в этой викторине."
   },
   {
     "id": "201178",
     "name": "Луна",
-    "text": "Let’s go with something more interesting."
+    "text": "Давайте перейдём к чему-то поинтереснее."
   },
   {
     "id": "201179",
     "name": "Луна",
-    "text": "We’ll ask our participants to tell us about their most exotic way of eating this curious fruit!"
+    "text": "Попросим наших участниц рассказать о самом экзотическом способе съесть этот любопытный фрукт!"
   },
   {
     "id": "201180",
     "name": "Луна",
-    "text": "Whoever demonstrates the most ingenuity will get the point!"
+    "text": "Кто продемонстрирует больше выдумки, получит очко!"
   },
   {
     "id": "201181",
     "name": "Рилай",
-    "text": "I like to stuff my mouth full of mango and wait for them to melt!"
+    "text": "Я люблю набить рот манго и ждать, пока они растают!"
   },
   {
     "id": "201182",
     "name": "Рилай",
-    "text": "And I also like eating them with sugar or syrup!"
+    "text": "А ещё люблю есть их с сахаром или сиропом!"
   },
   {
     "id": "201183",
     "name": "Лина",
-    "text": "Ah. That’s not what they’re asking, sis."
+    "text": "Ах. Тебя не об этом спрашивают, сестрёнка."
   },
   {
     "id": "201184",
     "name": "Лина",
-    "text": "I’ll tell you about an experience you’ll never get on your glacier."
+    "text": "Расскажу тебе об опыте, который никогда не получишь на своём леднике."
   },
   {
     "id": "201185",
-    "text": "*Somewhere in the Hazardous Barrens*"
+    "text": "*Где-то в Опасных пустошах*"
   },
   {
     "id": "201186",
     "name": "Лина",
-    "text": "Haa?!"
+    "text": "Хаа?!"
   },
   {
     "scene_name": "Life-saving Tits"
@@ -40199,22 +40199,22 @@
   {
     "id": "201187",
     "name": "Лина",
-    "text": "You’re tired already?"
+    "text": "Ты уже устала?"
   },
   {
     "id": "201188",
     "name": "Лина",
-    "text": "We’ve only crossed one desert and you’re already wimping out?"
+    "text": "Мы перешли всего одну пустыню, а ты уже раскисла?"
   },
   {
     "id": "201189",
     "name": "Носильщик",
-    "text": "We’re exhausted..."
+    "text": "Мы без сил..."
   },
   {
     "id": "201190",
     "name": "Лина",
-    "text": "I’ve paid in full, and the moving company gives me some dimwits that can’t even carry a couple of bags."
+    "text": "Я заплатила полностью, а транспортная компания присылает мне каких-то тупиц, которые не могут пронести даже пару сумок."
   },
   {
     "scene_name": "Life-saving Tits"
@@ -40222,72 +40222,72 @@
   {
     "id": "201191",
     "name": "Лина",
-    "text": "Who’s escorting who here?!"
+    "text": "Кого кого, но не меня тут провожать?!"
   },
   {
     "id": "201192",
     "name": "Носильщик",
-    "text": "We’ve been walking for several days, mistress...."
+    "text": "Мы идём уже несколько дней, госпожа...."
   },
   {
     "id": "201193",
     "name": "Лина",
-    "text": "Just a few days!"
+    "text": "Всего несколько дней!"
   },
   {
     "id": "201194",
     "name": "Носильщик",
-    "text": "But you were the one who insisted on going through the Desert of Mizrul."
+    "text": "Но ведь это ты настояла идти через пустыню Мизрул."
   },
   {
     "id": "201195",
     "name": "Носильщик",
-    "text": "No pack animal can go through it..."
+    "text": "Ни одно вьючное животное её не пройдёт..."
   },
   {
     "id": "201196",
     "name": "Лина",
-    "text": "And that’s an excuse for your weakness? Ha!"
+    "text": "И это оправдание твоей слабости? Ха!"
   },
   {
     "id": "201197",
     "name": "Лина",
-    "text": "You wanna argue with me?"
+    "text": "Хочешь со мной спорить?"
   },
   {
     "id": "201198",
     "name": "Лина",
-    "text": "I’m giving you five minutes to rest and then we’ll keep going."
+    "text": "Даю вам пять минут на отдых, потом идём дальше."
   },
   {
     "id": "201199",
     "name": "Носильщик",
-    "text": "Thank you, mistress!"
+    "text": "Спасибо, госпожа!"
   },
   {
     "id": "201200",
     "name": "Другой носильщик",
-    "text": "But..."
+    "text": "Но..."
   },
   {
     "id": "201201",
     "name": "Другой носильщик",
-    "text": "Excuse me, but..."
+    "text": "Простите, но..."
   },
   {
     "id": "201202",
     "name": "Лина",
-    "text": "But what?"
+    "text": "Но что?"
   },
   {
     "id": "201203",
     "name": "Другой носильщик",
-    "text": "We’ve run out of water..."
+    "text": "У нас закончилась вода..."
   },
   {
     "id": "201204",
     "name": "Лина",
-    "text": "So what’s the problem?"
+    "text": "Ну и в чём проблема?"
   },
   {
     "id": "201205",
@@ -40302,72 +40302,72 @@
   {
     "id": "201207",
     "name": "Лина",
-    "text": "Do you think I care about that?"
+    "text": "Думаешь, мне есть до этого дело?"
   },
   {
     "id": "201208",
     "name": "Лина",
-    "text": "Shouldn’t have been drinking like a fish."
+    "text": "Не надо было пить как рыба."
   },
   {
     "id": "201209",
     "name": "Носильщик",
-    "text": "Forgive us..."
+    "text": "Простите нас..."
   },
   {
     "id": "201210",
     "name": "Лина",
-    "text": "But if you collapse here, I’ll have to carry my bags myself."
+    "text": "Но если вы свалитесь здесь, мне придётся нести свои сумки самой."
   },
   {
     "id": "201211",
     "name": "Лина",
-    "text": "The last thing I need is to wrinkle my new dress."
+    "text": "Мне ещё нужно помять моё новое платье."
   },
   {
     "id": "201212",
     "name": "Носильщик",
-    "text": "If you would only give us a bit of water..."
+    "text": "Если бы вы дали нам хоть немного воды..."
   },
   {
     "id": "201213",
     "name": "Лина",
-    "text": "Do you think I’m going to fetch water for you?"
+    "text": "Думаешь, я буду носить вам воду?"
   },
   {
     "id": "201214",
     "name": "Носильщик",
-    "text": "Mistress..."
+    "text": "Госпожа..."
   },
   {
     "id": "201215",
     "name": "Лина",
-    "text": "I only have a few Enchanted Mangoes."
+    "text": "У меня осталось всего несколько Зачарованных манго."
   },
   {
     "id": "201216",
     "name": "Лина",
-    "text": "But I wasn’t going to waste them on you."
+    "text": "Но я не собиралась тратить их на вас."
   },
   {
     "id": "201217",
     "name": "Другой носильщик",
-    "text": "They’re so juicy..."
+    "text": "Они такие сочные..."
   },
   {
     "id": "201218",
     "name": "Носильщик",
-    "text": "Please, Lina..."
+    "text": "Пожалуйста, Лина..."
   },
   {
     "id": "201219",
     "name": "Лина",
-    "text": "Don’t even think you’ll get them whole!"
+    "text": "И даже не думай, что достанутся тебе целиком!"
   },
   {
     "id": "201220",
     "name": "Лина",
-    "text": "I have a better idea."
+    "text": "У меня идея получше."
   },
   {
     "scene_name": "Life-saving Tits"
@@ -40375,17 +40375,17 @@
   {
     "id": "201221",
     "name": "Лина",
-    "text": "Consider this your lucky day."
+    "text": "Считай, что тебе повезло."
   },
   {
     "id": "201222",
     "name": "Носильщик",
-    "text": "W-what are you doing?!"
+    "text": "Ч-что ты делаешь?!"
   },
   {
     "id": "201223",
     "name": "Лина",
-    "text": "I’m disappointed with your service."
+    "text": "Я недовольна вашим сервисом."
   },
   {
     "scene_name": "Life-saving Tits"
@@ -40393,12 +40393,12 @@
   {
     "id": "201224",
     "name": "Лина",
-    "text": "I will, of course, let them know what I think about you in my complaint."
+    "text": "Конечно, я выскажу всё, что о вас думаю, в своей жалобе."
   },
   {
     "id": "201225",
     "name": "Лина",
-    "text": "But if you don’t want to stay here under the blazing sun, you’ll have to make it up to me."
+    "text": "Но если вы не хотите остаться здесь под палящим солнцем, придётся загладить вину."
   },
   {
     "scene_name": "Life-saving Tits"
@@ -40406,37 +40406,37 @@
   {
     "id": "201226",
     "name": "Лина",
-    "text": "I’ve squeezed out some juice for you."
+    "text": "Я выжала для вас немного сока."
   },
   {
     "id": "201227",
     "name": "Лина",
-    "text": "Thirsty?"
+    "text": "Хочешь пить?"
   },
   {
     "id": "201228",
     "name": "Лина",
-    "text": "Here’s your water."
+    "text": "Вот ваша вода."
   },
   {
     "id": "201229",
     "name": "Лина",
-    "text": "Lick it all up."
+    "text": "Вылижи всё до капли."
   },
   {
     "id": "201230",
     "name": "Носильщик",
-    "text": "That is..."
+    "text": "Это..."
   },
   {
     "id": "201231",
     "name": "Носильщик",
-    "text": "You’re mocking us!"
+    "text": "Ты над нами издеваешься!"
   },
   {
     "id": "201232",
     "name": "Носильщик",
-    "text": "My pride won’t allow me..."
+    "text": "Моя гордость мне не позволит..."
   },
   {
     "scene_name": "Life-saving Tits"
@@ -40444,37 +40444,37 @@
   {
     "id": "201233",
     "name": "Другой носильщик",
-    "text": "Mmm!"
+    "text": "Ммм!"
   },
   {
     "id": "201234",
     "name": "Другой носильщик",
-    "text": "MMMMM...!"
+    "text": "МММММ...!"
   },
   {
     "id": "201235",
     "name": "Другой носильщик",
-    "text": "Ahhhh!"
+    "text": "Аххх!"
   },
   {
     "id": "201236",
     "name": "Другой носильщик",
-    "text": "Ahh! Finally!"
+    "text": "Ах! Наконец-то!"
   },
   {
     "id": "201237",
     "name": "Другой носильщик",
-    "text": "I’ve never tasted anything sweeter!"
+    "text": "Я никогда не пробовал ничего слаще!"
   },
   {
     "id": "201238",
     "name": "Лина",
-    "text": "There we go..."
+    "text": "Вот и хорошо..."
   },
   {
     "id": "201239",
     "name": "Лина",
-    "text": "Don’t even think of biting me if you don’t want to turn to ash."
+    "text": "И даже не думай меня укусить, если не хочешь обратиться в пепел."
   },
   {
     "id": "201240",
@@ -40484,7 +40484,7 @@
   {
     "id": "201241",
     "name": "Лина",
-    "text": "You were saying?"
+    "text": "Что ты говорила?"
   },
   {
     "scene_name": "Life-saving Tits"
@@ -40492,27 +40492,27 @@
   {
     "id": "201242",
     "name": "Носильщик",
-    "text": "Mmm..."
+    "text": "Ммм..."
   },
   {
     "id": "201243",
     "name": "Носильщик",
-    "text": "Mphhhhh..."
+    "text": "Мфффф..."
   },
   {
     "id": "201244",
     "name": "Носильщик",
-    "text": "Finally, water..."
+    "text": "Наконец-то, вода..."
   },
   {
     "id": "201245",
     "name": "Другой носильщик",
-    "text": "I thought I’d die here!"
+    "text": "Я думал, умру здесь!"
   },
   {
     "id": "201246",
     "name": "Другой носильщик",
-    "text": "You’re our savior, mistress Lina!"
+    "text": "Ты наша спасительница, госпожа Лина!"
   },
   {
     "scene_name": "Life-saving Tits"
@@ -40520,52 +40520,52 @@
   {
     "id": "201247",
     "name": "Лина",
-    "text": "What a polite young man."
+    "text": "Какой вежливый юноша."
   },
   {
     "id": "201248",
     "name": "Лина",
-    "text": "If you work your tongue more, I’ll think about squeezing out a second mango for you."
+    "text": "Поработай язычком получше, и я подумаю, выжать ли для тебя второе манго."
   },
   {
     "id": "201249",
     "name": "Лина",
-    "text": "But you have to leave me spotless."
+    "text": "Но ты должен оставить меня чистой."
   },
   {
     "id": "201250",
     "name": "Носильщик",
-    "text": "Thank you..."
+    "text": "Спасибо..."
   },
   {
     "id": "201251",
     "name": "Носильщик",
-    "text": "For saving us."
+    "text": "Что спасли нас."
   },
   {
     "id": "201252",
     "name": "Лина",
-    "text": "That’s right."
+    "text": "Именно."
   },
   {
     "id": "201253",
     "name": "Лина",
-    "text": "You’re lucky to be traveling with me."
+    "text": "Тебе повезло путешествовать со мной."
   },
   {
     "id": "201254",
     "name": "Лина",
-    "text": "Don’t forget to tell your friends about my kindness."
+    "text": "Не забудь рассказать друзьям о моей доброте."
   },
   {
     "id": "201255",
     "name": "Другой носильщик",
-    "text": "Mmm... You’re so sweet, mistress!"
+    "text": "Ммм... Вы такая сладкая, госпожа!"
   },
   {
     "id": "201256",
     "name": "Другой носильщик",
-    "text": "I’ll definitely tell them about you!"
+    "text": "Я обязательно расскажу о вас!"
   },
   {
     "scene_name": "Quiz"
@@ -40573,167 +40573,167 @@
   {
     "id": "201257",
     "name": "Рилай",
-    "text": "Sister!"
+    "text": "Сестрёнка!"
   },
   {
     "id": "201258",
     "name": "Рилай",
-    "text": "That’s so lewd!"
+    "text": "Это так развратно!"
   },
   {
     "id": "201259",
     "name": "Лина",
-    "text": "But very good for your skin!"
+    "text": "Но очень полезно для кожи!"
   },
   {
     "id": "201260",
     "name": "Лина",
-    "text": "And very pleasant."
+    "text": "И очень приятно."
   },
   {
     "id": "201261",
     "name": "Кто-то в толпе",
-    "text": "Lina! I also want to lick beer off your breasts!"
+    "text": "Лина! Я тоже хочу вылизать пиво с твоей груди!"
   },
   {
     "id": "201262",
     "name": "Кто-то в толпе",
-    "text": "Ha-ha-ha!"
+    "text": "Ха-ха-ха!"
   },
   {
     "id": "201263",
     "name": "Лина",
-    "text": "Exactly what I was talking about."
+    "text": "Именно об этом я и говорила."
   },
   {
     "id": "201264",
     "name": "Луна",
-    "text": "Well, we’ve just learned a new way of consuming Enchanted Mangos."
+    "text": "Что ж, мы только что узнали новый способ употребления Зачарованных манго."
   },
   {
     "id": "201265",
     "name": "Луна",
-    "text": "And the audience likes it!"
+    "text": "И публике понравилось!"
   },
   {
     "id": "201266",
     "name": "Луна",
-    "text": "The point goes to Lina!"
+    "text": "Очко достаётся Лине!"
   },
   {
     "id": "201267",
     "name": "Луна",
-    "text": "Rylai - 2, Lina - 1."
+    "text": "Рилай — 2, Лина — 1."
   },
   {
     "id": "201268",
     "name": "Рилай",
-    "text": "I thought everyone would like mangos with sugar!"
+    "text": "Я думала, всем понравится манго с сахаром!"
   },
   {
     "id": "201269",
     "name": "Лина",
-    "text": "I get how to play this game now, sis."
+    "text": "Понимаю, как играть в эту игру, сестрёнка."
   },
   {
     "id": "201270",
     "name": "Лина",
-    "text": "Two more questions and victory is mine!"
+    "text": "Ещё два вопроса — и победа моя!"
   },
   {
     "id": "201271",
     "name": "Лина",
-    "text": "Next one, Luna!"
+    "text": "Следующий, Луна!"
   },
   {
     "id": "201272",
     "name": "Луна",
-    "text": "Moving on to the fourth question!"
+    "text": "Переходим к четвёртому вопросу!"
   },
   {
     "id": "201273",
     "name": "Луна",
-    "text": "And the fourth question..."
+    "text": "А четвёртый вопрос..."
   },
   {
     "id": "201274",
     "name": "Луна",
-    "text": "I don’t have one, to be honest."
+    "text": "У меня его нет, если честно."
   },
   {
     "id": "201275",
     "name": "Лина",
-    "text": "What?!"
+    "text": "Что?!"
   },
   {
     "id": "201276",
     "name": "Луна",
-    "text": "I didn’t have time to think!"
+    "text": "Я не успела придумать!"
   },
   {
     "id": "201277",
     "name": "Луна",
-    "text": "Higgs, you’re the director!"
+    "text": "Хиггс, ты же режиссёр!"
   },
   {
     "id": "201278",
     "name": "Луна",
-    "text": "Do you have any ideas?"
+    "text": "Есть идеи?"
   },
   {
     "id": "201279",
     "name": "Хиггс",
-    "text": "Oh, you’re asking me?"
+    "text": "О, ты меня спрашиваешь?"
   },
   {
     "id": "201280",
     "name": "Хиггс",
-    "text": "Luna, sweetheart! Ask the audience!"
+    "text": "Луна, милая! Спроси публику!"
   },
   {
     "id": "201281",
     "name": "Хиггс",
-    "text": "Ask the audience any time something happens!"
+    "text": "Спрашивай публику всякий раз, когда что-то случается!"
   },
   {
     "id": "201282",
     "name": "Луна",
-    "text": "Looks like we’ll need to ask the audience for our fourth question."
+    "text": "Похоже, для четвёртого вопроса нам нужно спросить публику."
   },
   {
     "id": "201283",
     "name": "Луна",
-    "text": "Any volunteers?"
+    "text": "Есть добровольцы?"
   },
   {
     "id": "201284",
     "name": "Кто-то в толпе",
-    "text": "Yeah, me!"
+    "text": "Да, я!"
   },
   {
     "id": "201285",
     "name": "Кто-то в толпе",
-    "text": "Me too!"
+    "text": "Я тоже!"
   },
   {
     "id": "201286",
     "name": "Кто-то в толпе",
-    "text": "Hey, I’ve got a great question for the girls!"
+    "text": "Эй, у меня есть отличный вопрос для девушек!"
   },
   {
     "id": "201287",
     "name": "Луна",
-    "text": "Hey you!"
+    "text": "Эй, ты!"
   },
   {
     "id": "201288",
     "name": "Луна",
-    "text": "Come here!"
+    "text": "Иди сюда!"
   },
   {
     "id": "201289",
     "name": "Луна",
-    "text": "If you have the right question for our quiz, you’re the one we need!"
+    "text": "Если у тебя есть подходящий вопрос для нашей викторины — ты нам и нужен!"
   },
   {
     "scene_name": "Quiz"
@@ -40741,7 +40741,7 @@
   {
     "id": "201290",
     "name": "Парень с вопросом",
-    "text": "He-heh. Hey everyone!"
+    "text": "Хе-хе. Привет всем!"
   },
   {
     "scene_name": "Quiz"
