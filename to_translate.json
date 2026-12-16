@@ -553,10 +553,10 @@
     "scene_name": "Never have I ever killed Roshan"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don't drink*"
+    "content": "*Не пить*"
   },
   {
     "id": "109",
@@ -670,10 +670,10 @@
     "scene_name": "Never have I ever killed Roshan"
   },
   {
-    "content": "*'Defeat' Roshan*"
+    "content": "*«Победить» Рошана*"
   },
   {
-    "content": "*Don’t take part in their idiocy*"
+    "content": "*Не участвовать в их дурости*"
   },
   {
     "id": "132",
@@ -756,10 +756,10 @@
     "scene_name": "Luna in the Bar"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don't drink*"
+    "content": "*Не пить*"
   },
   {
     "id": "148",
@@ -826,10 +826,10 @@
     "scene_name": "Never have I ever stolen from heroes!"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don't drink*"
+    "content": "*Не пить*"
   },
   {
     "id": "161",
@@ -852,13 +852,13 @@
     "scene_name": "Never have I ever stolen from heroes!"
   },
   {
-    "content": "*Say it was someone's virginity.*"
+    "content": "*Сказать, что это была чья-то девственность.*"
   },
   {
-    "content": "*Say it was a creep.*"
+    "content": "*Сказать, что это был крип.*"
   },
   {
-    "content": "*Say it was the Aegis.*"
+    "content": "*Сказать, что это была Эгида.*"
   },
   {
     "id": "164",
@@ -996,10 +996,10 @@
     "scene_name": "Never have I ever stolen from heroes!"
   },
   {
-    "content": "*Steal the mug*"
+    "content": "*Стянуть кружку*"
   },
   {
-    "content": "*Don't steal it*"
+    "content": "*Не воровать*"
   },
   {
     "id": "195",
@@ -1117,10 +1117,10 @@
     "scene_name": "Never have I ever lied!"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don't drink*"
+    "content": "*Не пить*"
   },
   {
     "id": "217",
@@ -1198,10 +1198,10 @@
     "scene_name": "Never have I ever lied!"
   },
   {
-    "content": "*Try to explain*"
+    "content": "*Попытаться объяснить*"
   },
   {
-    "content": "*Don't make excuses*"
+    "content": "*Не оправдываться*"
   },
   {
     "id": "231",
@@ -1265,13 +1265,13 @@
     "scene_name": "Never have I ever lied!"
   },
   {
-    "content": "*Lie about something decent*"
+    "content": "*Солгать о чём-то приличном*"
   },
   {
-    "content": "*Lie about something indecent*"
+    "content": "*Солгать о чём-то неприличном*"
   },
   {
-    "content": "*Refuse to lie*"
+    "content": "*Отказаться врать*"
   },
   {
     "id": "242",
@@ -1482,10 +1482,10 @@
     "scene_name": "Never have I ever been under arrest!"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don't drink*"
+    "content": "*Не пить*"
   },
   {
     "id": "283",
@@ -1533,10 +1533,10 @@
     "scene_name": "Never have I ever been under arrest!"
   },
   {
-    "content": "*Tell a violent story*"
+    "content": "*Рассказать брутальную историю*"
   },
   {
-    "content": "*Tell a lewd story*"
+    "content": "*Рассказать пошлую историю*"
   },
   {
     "id": "291",
@@ -1785,10 +1785,10 @@
     "scene_name": "Never have I ever been under arrest!"
   },
   {
-    "content": "*Stay under 'arrest'*"
+    "content": "*Остаться под «арестом»*"
   },
   {
-    "content": "*Break free*"
+    "content": "*Вырваться*"
   },
   {
     "id": "339",
@@ -2133,10 +2133,10 @@
     "scene_name": "Never have I ever fought in a tavern!"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don't drink*"
+    "content": "*Не пить*"
   },
   {
     "id": "407",
@@ -2324,10 +2324,10 @@
     "scene_name": "Never have I ever fought in a tavern!"
   },
   {
-    "content": "*Armwrestle*"
+    "content": "*Армрестлинг*"
   },
   {
-    "content": "*Refuse*"
+    "content": "*Отказаться*"
   },
   {
     "id": "443",
@@ -2543,10 +2543,10 @@
     "scene_name": "Never have I ever gotten shit-faced!"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don't drink*"
+    "content": "*Не пить*"
   },
   {
     "id": "486",
@@ -2629,13 +2629,13 @@
     "scene_name": "Never have I ever gotten shit-faced!"
   },
   {
-    "content": "*Tell about a sad occasion*"
+    "content": "*Рассказать о грустном случае*"
   },
   {
-    "content": "*Tell about a fun occasion*"
+    "content": "*Рассказать о весёлом случае*"
   },
   {
-    "content": "*Tell there were no occasions*"
+    "content": "*Сказать, что случаев не было*"
   },
   {
     "id": "501",
@@ -2902,10 +2902,10 @@
     "scene_name": "Never have I ever gotten shit-faced!"
   },
   {
-    "content": "*Drink up together*"
+    "content": "*Выпить вместе*"
   },
   {
-    "content": "*Refuse*"
+    "content": "*Отказаться*"
   },
   {
     "id": "553",
@@ -3121,10 +3121,10 @@
     "scene_name": "Never have I ever given a massage!"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don't drink*"
+    "content": "*Не пить*"
   },
   {
     "id": "596",
@@ -5653,10 +5653,10 @@
     "scene_name": "Luna takes a break"
   },
   {
-    "content": "...to help you"
+    "content": "...чтобы помочь тебе"
   },
   {
-    "content": "...to kick you out from here!",
+    "content": "...чтобы выставить тебя отсюда!",
     "locked_choice": "It seems that Luna is not enough drunk..."
   },
   {
@@ -6407,10 +6407,10 @@
     "scene_name": "Luna takes a break"
   },
   {
-    "content": "...to kick you out from here!"
+    "content": "...чтобы выставить тебя отсюда!"
   },
   {
-    "content": "...to help you",
+    "content": "...чтобы помочь тебе",
     "locked_choice": "It seems that Luna is too drunk :("
   },
   {
@@ -7957,14 +7957,14 @@
     "scene_name": "Oho! Lyralei!"
   },
   {
-    "content": "Ask Lyralei to prove what she'd do herself. (Facefuck)",
+    "content": "Попросить Лиралей доказать то, что она сделала бы сама. (Трах в рот)",
     "locked_choice": "Online Only"
   },
   {
-    "content": "Forgive Lyralei... for a cut of the book sales."
+    "content": "Простить Лиралей... за долю с продаж книги."
   },
   {
-    "content": "Don't forgive Lyralei - demand deletion of Luna scenes"
+    "content": "Не прощать Лиралей - потребовать удалить сцены Луны"
   },
   {
     "id": "20146",
@@ -8781,28 +8781,28 @@
     "scene_name": "Oho! Lyralei!"
   },
   {
-    "content": "Chapter 1 - Shy windranger Lyralei"
+    "content": "Глава 1 - Застенчивая следопытка Лиралей"
   },
   {
-    "content": "Chapter 2 - I can jerk him off however I want!"
+    "content": "Глава 2 - Я могу дрочить ему как хочу!"
   },
   {
-    "content": "Chapter 3 - Really big arguments..."
+    "content": "Глава 3 - Очень большие споры..."
   },
   {
-    "content": "Chapter 4 - Touch me! Everywhere..."
+    "content": "Глава 4 - Трогай меня! Везде..."
   },
   {
-    "content": "Chapter 5 - Sweet but dirty lips"
+    "content": "Глава 5 - Сладкие, но грязные губы"
   },
   {
-    "content": "Chapter 6 - One mouth is not enough!"
+    "content": "Глава 6 - Одного рта недостаточно!"
   },
   {
-    "content": "Chapter 7 - Naughtiness in the water"
+    "content": "Глава 7 - Озорство в воде"
   },
   {
-    "content": "Chapter 8 - A magic dil... wand"
+    "content": "Глава 8 - Волшебная па... палочка"
   },
   {
     "id": "20309",
@@ -11133,10 +11133,10 @@
     "scene_name": "Forbidden things"
   },
   {
-    "content": "*Stop*"
+    "content": "*Остановиться*"
   },
   {
-    "content": "*Keep going*"
+    "content": "*Продолжать*"
   },
   {
     "id": "30010",
@@ -11733,10 +11733,10 @@
     "scene_name": "Forbidden things"
   },
   {
-    "content": "*Stay with Lyralei*"
+    "content": "*Остаться с Лиралей*"
   },
   {
-    "content": "*Return to the tavern*"
+    "content": "*Вернуться в таверну*"
   },
   {
     "id": "30124",
@@ -14706,10 +14706,10 @@
     "scene_name": "One mouth is not enough!"
   },
   {
-    "content": "*Cum in her mouth*"
+    "content": "*Кончить ей в рот*"
   },
   {
-    "content": "*Pull out*"
+    "content": "*Вытащить*"
   },
   {
     "id": "91113",
@@ -18588,10 +18588,10 @@
     "text": "Ну... (Вопрос: Я никогда не называла себя шлюхой!)"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Never have I ever called myself a slut!"
@@ -19194,10 +19194,10 @@
     "text": "Хм... (Вопрос: Я никогда не ходила на свидания за деньги!)"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Luna the Private Protector"
@@ -19378,10 +19378,10 @@
     "text": "Ах, вот что ты имел в виду."
   },
   {
-    "content": "*Tell about doing your duty*"
+    "content": "*Рассказать об исполнении долга*"
   },
   {
-    "content": "*Tell about “private” protection*"
+    "content": "*Рассказать о «личной» охране*"
   },
   {
     "scene_name": "Luna the Private Protector"
@@ -19702,10 +19702,10 @@
     "text": ""
   },
   {
-    "content": "*Give an honest answer*"
+    "content": "*Дать честный ответ*"
   },
   {
-    "content": "*Give a vague answer*"
+    "content": "*Дать уклончивый ответ*"
   },
   {
     "scene_name": "Moonlit romance"
@@ -19952,10 +19952,10 @@
     "text": "Ах..."
   },
   {
-    "content": "*Hold his hand*"
+    "content": "*Держать его за руку*"
   },
   {
-    "content": "*Don’t hold it*"
+    "content": "*Не сдерживаться*"
   },
   {
     "scene_name": "Moonlit romance"
@@ -20151,10 +20151,10 @@
     "text": "..."
   },
   {
-    "content": "*Take the bag*"
+    "content": "*Взять мешок*"
   },
   {
-    "content": "*Don’t take the bag*"
+    "content": "*Не брать мешок*"
   },
   {
     "scene_name": "Moonlit romance"
@@ -21038,10 +21038,10 @@
     "text": "Хочешь, чтобы это был приказ?"
   },
   {
-    "content": "*Luna should go first*"
+    "content": "*Луна должна пойти первой*"
   },
   {
-    "content": "*Mirana should go first*"
+    "content": "*Мирана должна пойти первой*"
   },
   {
     "scene_name": "Who would win? Soft vs firm!"
@@ -21564,10 +21564,10 @@
     "text": "..."
   },
   {
-    "content": "*Let Mirana win*"
+    "content": "*Позволить Миране победить*"
   },
   {
-    "content": "*Fight for your victory*"
+    "content": "*Сражаться за победу*"
   },
   {
     "scene_name": "Who would win? Soft vs firm!"
@@ -21944,10 +21944,10 @@
     "text": "..."
   },
   {
-    "content": "*Let Mirana win*"
+    "content": "*Позволить Миране победить*"
   },
   {
-    "content": "*Fight for your victory*"
+    "content": "*Сражаться за победу*"
   },
   {
     "scene_name": "Who would win? Soft vs firm!"
@@ -22694,11 +22694,11 @@
     "text": "..."
   },
   {
-    "content": "*Go and rest with Mirana* (lesbian or futa scene)",
+    "content": "*Пойти отдыхать с Мираной* (лесбийская или фута-сцена)",
     "locked_choice": "Online Only"
   },
   {
-    "content": "*Keep playing*"
+    "content": "*Продолжать играть*"
   },
   {
     "scene_name": "I won't stop!"
@@ -23187,10 +23187,10 @@
     "text": "... (Вопрос: Меня никогда не шлёпали по заднице!)"
   },
   {
-    "content": "*Drink up*"
+    "content": "*Выпить до дна*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Luna's lewd punishment"
@@ -23714,10 +23714,10 @@
     "text": "Да..."
   },
   {
-    "content": "*Be spanked*"
+    "content": "*Получить шлепки*"
   },
   {
-    "content": "*Refuse*"
+    "content": "*Отказаться*"
   },
   {
     "scene_name": "I shall protect my priestess!"
@@ -24738,132 +24738,132 @@
   {
     "id": "116020",
     "name": "Луна",
-    "text": "But I’ve been here for hours."
+    "text": "Зато я здесь уже несколько часов."
   },
   {
     "id": "116021",
     "name": "Луна",
-    "text": "You’ve just arrived, and you’re full of energy."
+    "text": "Ты только приехала, а полна сил."
   },
   {
     "id": "116022",
     "name": "Луна",
-    "text": "Don’t tell me you got to sleep too."
+    "text": "Только не говори, что тебе тоже удалось поспать."
   },
   {
     "id": "116023",
     "name": "Мирана",
-    "text": "O-ho-ho!"
+    "text": "О-хо-хо!"
   },
   {
     "id": "116024",
     "name": "Мирана",
-    "text": "Very funny, Luna."
+    "text": "Очень смешно, Луна."
   },
   {
     "id": "116025",
     "name": "Мирана",
-    "text": "I did not have any time to sleep, of course."
+    "text": "Мне, разумеется, не было ни минуты, чтобы поспать."
   },
   {
     "id": "116026",
     "name": "Луна",
-    "text": "Oh?"
+    "text": "О?"
   },
   {
     "id": "116027",
     "name": "Луна",
-    "text": "Then what were you doing in your room?"
+    "text": "Тогда чем ты занималась в своей комнате?"
   },
   {
     "id": "116028",
     "name": "Мирана",
-    "text": "Hmm."
+    "text": "Хмм."
   },
   {
     "id": "116029",
     "name": "Мирана",
-    "text": "So, what about your question, boy?"
+    "text": "Так, что там с твоим вопросом, парень?"
   },
   {
     "id": "116030",
     "name": "Парень",
-    "text": "Yes, my question!"
+    "text": "Да, мой вопрос!"
   },
   {
     "id": "116031",
     "name": "Парень",
-    "text": "You know, watching you two is very fun."
+    "text": "Знаете, за вами двумя очень забавно наблюдать."
   },
   {
     "id": "116032",
     "name": "Парень",
-    "text": "You have a very interesting relationship."
+    "text": "У вас очень интересные отношения."
   },
   {
     "id": "116033",
     "name": "Луна",
-    "text": "“Interesting relationship”, huh?"
+    "text": "«Интересные отношения», значит?"
   },
   {
     "id": "116034",
     "name": "Луна",
-    "text": "Did you hear that?"
+    "text": "Ты это слышала?"
   },
   {
     "id": "116035",
     "name": "Мирана",
-    "text": "Continue, please!"
+    "text": "Продолжай, пожалуйста!"
   },
   {
     "id": "116036",
     "name": "Парень",
-    "text": "Yes, so..."
+    "text": "Да, так вот..."
   },
   {
     "id": "116037",
     "name": "Парень",
-    "text": "My question!"
+    "text": "Мой вопрос!"
   },
   {
     "id": "116038",
     "name": "Парень",
-    "text": "Never have I ever confessed to anyone!"
+    "text": "Я никогда не признавался никому в чувствах!"
   },
   {
     "id": "116039",
     "name": "Луна",
-    "text": "Hmm..."
+    "text": "Хмм..."
   },
   {
     "id": "116040",
     "name": "Луна",
-    "text": "Is this a hint to confess to Mirana?"
+    "text": "Это намёк признаться Миране?"
   },
   {
     "id": "116041",
     "name": "Мирана",
-    "text": "Sounds intriguing."
+    "text": "Звучит интригующе."
   },
   {
     "id": "116042",
     "name": "Парень",
-    "text": "Oh no, that would be too direct."
+    "text": "О нет, это было бы слишком прямо."
   },
   {
     "id": "116043",
     "name": "Парень",
-    "text": "I’d be glad to hear more about you two..."
+    "text": "Я бы с радостью послушал о вас двоих побольше..."
   },
   {
     "id": "116044",
     "name": "Парень",
-    "text": "But I don’t want to force you into anything."
+    "text": "Но не хочу ни к чему вас принуждать."
   },
   {
     "id": "116045",
     "name": "Луна",
-    "text": "I need to think about this one."
+    "text": "Мне нужно подумать над этим."
   },
   {
     "scene_name": "Never have I ever confessed to anyone."
@@ -24871,55 +24871,55 @@
   {
     "id": "116046",
     "name": "Луна",
-    "text": "Did I ever confess to anyone... (Question: Never have I ever confessed to anyone!)"
+    "text": "Признавалась ли я кому-нибудь... (Вопрос: Я никогда никому не признавался в чувствах!)"
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Never have I ever confessed to anyone."
   },
   {
     "id": "116047",
-    "text": "*Luna drains her mug*"
+    "text": "*Луна осушает свою кружку*"
   },
   {
     "id": "116048",
     "name": "Луна",
-    "text": "Hum-hum..."
+    "text": "Хм-хм..."
   },
   {
     "id": "116049",
     "name": "Луна",
-    "text": "Yes, I think I do remember something."
+    "text": "Да, кажется, я что-то вспоминаю."
   },
   {
     "id": "116050",
     "name": "Мирана",
-    "text": "But I do not!"
+    "text": "А вот я нет!"
   },
   {
     "id": "116051",
     "name": "Луна",
-    "text": "This isn’t related to you, Mirana."
+    "text": "Это к тебе не относится, Мирана."
   },
   {
     "id": "116052",
     "name": "Мирана",
-    "text": "What a shame!"
+    "text": "Какая досада!"
   },
   {
     "id": "116053",
     "name": "Луна",
-    "text": "It was..."
+    "text": "Это было..."
   },
   {
     "id": "116054",
     "name": "Луна",
-    "text": "Hell, I don’t know what came over me."
+    "text": "Чёрт, не знаю, что на меня нашло."
   },
   {
     "id": "116055",
@@ -25270,10 +25270,10 @@
     "text": "Дай подумать."
   },
   {
-    "content": "*Luna should talk about her feelings*"
+    "content": "*Луна должна рассказать о своих чувствах*"
   },
   {
-    "content": "*Mirana should talk about her feelings*"
+    "content": "*Мирана должна рассказать о своих чувствах*"
   },
   {
     "scene_name": "Never have I ever confessed to anyone."
@@ -25307,13 +25307,13 @@
     "text": "И свои чувства я признаюсь..."
   },
   {
-    "content": "*...Mirana*"
+    "content": "*...Мирана*"
   },
   {
-    "content": "*...my lion Nova*"
+    "content": "*...мой лев Нова*"
   },
   {
-    "content": "*...Aghanim’s Scepter*"
+    "content": "*...Aghanim's Scepter*"
   },
   {
     "scene_name": "Never have I ever confessed to anyone."
@@ -26168,10 +26168,10 @@
     "text": "Ах... (Вопрос: Я никогда не дарила своё нижнее бельё!)"
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Never have I ever gifted my underwear!"
@@ -26689,10 +26689,10 @@
     "text": "Похоже, кто-то из вас сейчас отдаст мне свои трусики!"
   },
   {
-    "content": "*Give Luna’s panties*"
+    "content": "*Отдать трусики Луны*"
   },
   {
-    "content": "*Give Mirana’s panties*"
+    "content": "*Отдать трусики Мираны*"
   },
   {
     "scene_name": "Never have I ever gifted my underwear!"
@@ -27897,10 +27897,10 @@
     "text": "Уф. Ладно! (Вопрос: Я никогда не дрочила незнакомцу!)"
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Never have I ever jerked off a stranger!"
@@ -28508,10 +28508,10 @@
     "text": "Что же выбрать...?"
   },
   {
-    "content": "*Luna should jerk him off*"
+    "content": "*Луна должна подрочить ему*"
   },
   {
-    "content": "*Mirana should jerk him off*"
+    "content": "*Мирана должна подрочить ему*"
   },
   {
     "scene_name": "Never have I ever jerked off a stranger!"
@@ -30705,10 +30705,10 @@
     "text": "Хорошо... (Вопрос: Никто никогда не кончал мне на лицо!)"
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Never ever has anyone cum on my face!"
@@ -31511,10 +31511,10 @@
     "text": "От этого не легче."
   },
   {
-    "content": "*Luna should take it*"
+    "content": "*Луна должна принять его*"
   },
   {
-    "content": "*Mirana should take it*"
+    "content": "*Мирана должна принять его*"
   },
   {
     "scene_name": "Never ever has anyone cum on my face!"
@@ -34272,7 +34272,7 @@
   {
     "id": "145132",
     "name": "Мирана",
-    "text": "You should appreciate what I do for you!"
+    "text": "Ты должен ценить то, что я для тебя делаю!"
   },
   {
     "id": "145133",
@@ -34424,10 +34424,10 @@
     "text": "Тогда чей рот ты выберешь?"
   },
   {
-    "content": "*Luna’s mouth*"
+    "content": "*Рот Луны*"
   },
   {
-    "content": "*Mirana’s mouth*"
+    "content": "*Рот Мираны*"
   },
   {
     "scene_name": "Whose mouth to cum in?"
@@ -38822,10 +38822,10 @@
     "text": "Как я и сказал, обычный договор об участии в моём шоу!"
   },
   {
-    "content": "*Sign*"
+    "content": "*Подписать*"
   },
   {
-    "content": "*Keep reading*"
+    "content": "*Продолжать читать*"
   },
   {
     "scene_name": "Lina and Rylai in the tavern!"
@@ -38853,10 +38853,10 @@
     "text": "Всё в порядке, Луна!"
   },
   {
-    "content": "*Sign*"
+    "content": "*Подписать*"
   },
   {
-    "content": "*Keep reading*"
+    "content": "*Продолжать читать*"
   },
   {
     "scene_name": "Lina and Rylai in the tavern!"
@@ -38889,10 +38889,10 @@
     "text": "Уверен, людям понравится шоу и его героини!"
   },
   {
-    "content": "*Sign*"
+    "content": "*Подписать*"
   },
   {
-    "content": "*Keep reading*"
+    "content": "*Продолжать читать*"
   },
   {
     "scene_name": "Lina and Rylai in the tavern!"
@@ -38972,10 +38972,10 @@
     "text": "А нашей ведущей сегодня станет одна-единственная Луна!"
   },
   {
-    "content": "*Begin the show*"
+    "content": "*Начать шоу*"
   },
   {
-    "content": "*Declare your right to participate in the competition*",
+    "content": "*Заявить о своём праве участвовать в конкурсе*",
     "locked_choice": "Online Only"
   },
   {
@@ -39195,13 +39195,13 @@
     "text": "Что мы можем здесь делать?"
   },
   {
-    "content": "*A battle magic contest*"
+    "content": "*Конкурс боевой магии*"
   },
   {
-    "content": "*A peaceful magic contest*"
+    "content": "*Конкурс мирной магии*"
   },
   {
-    "content": "*A quiz*"
+    "content": "*Викторина*"
   },
   {
     "scene_name": "Tavern hall"
@@ -39240,7 +39240,7 @@
     "text": "Да мы просто шутим!"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "Tavern hall"
@@ -39279,7 +39279,7 @@
     "text": "Хе-хе, я тоже кое-что придумала!"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "Tavern hall"
@@ -39313,10 +39313,10 @@
     "text": "Будем считать это небольшой разминкой."
   },
   {
-    "content": "*Start the quiz*"
+    "content": "*Начать викторину*"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "Quiz"
@@ -39602,10 +39602,10 @@
     "text": "Луна! Я просто хочу правильно выразить свою мысль!"
   },
   {
-    "content": "*Let Lina correct her answer*"
+    "content": "*Позволить Лине поправить её ответ*"
   },
   {
-    "content": "*Don’t accept any corrections*"
+    "content": "*Не принимать никаких поправок*"
   },
   {
     "scene_name": "Not so Anti now"
@@ -41437,16 +41437,16 @@
     "text": "Пиво?"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about working in the tavern*"
+    "content": "*Спросить о работе в таверне*"
   },
   {
-    "content": "*Ask about the name*"
+    "content": "*Спросить об имени*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Owner?"
@@ -41703,16 +41703,16 @@
     "text": "Ммм?"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Lina?"
@@ -41723,16 +41723,16 @@
     "text": "Ммм?"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Lina?"
@@ -41781,10 +41781,10 @@
     "text": "Что, удивлена?"
   },
   {
-    "content": "Yes"
+    "content": "Да"
   },
   {
-    "content": "No"
+    "content": "Нет"
   },
   {
     "scene_name": "Who is Lina?"
@@ -42064,16 +42064,16 @@
     "text": "У них так много историй!"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Rylai?"
@@ -42092,16 +42092,16 @@
     "text": "У них так много историй!"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Rylai?"
@@ -42483,13 +42483,13 @@
     "text": "Что мы можем здесь делать?"
   },
   {
-    "content": "*A battle magic contest*"
+    "content": "*Конкурс боевой магии*"
   },
   {
-    "content": "*A peaceful magic contest*"
+    "content": "*Конкурс мирной магии*"
   },
   {
-    "content": "*A quiz*"
+    "content": "*Викторина*"
   },
   {
     "scene_name": "On the roof"
@@ -42528,7 +42528,7 @@
     "text": "Согласен. Когда я начну колдовать, я могу сдуть отсюда всех!"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "On the roof"
@@ -42572,10 +42572,10 @@
     "text": "Ох..."
   },
   {
-    "content": "*Start the peaceful contest*"
+    "content": "*Начать мирный конкурс*"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "On the roof"
@@ -42609,7 +42609,7 @@
     "text": "Я секунду не поверю, что ты беспокоишься об остальных."
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "Peaceful contest"
@@ -43009,10 +43009,10 @@
     "text": "Эм..."
   },
   {
-    "content": "*Say that Lina’s breasts are the same size.*"
+    "content": "*Сказать, что грудь Лины такого же размера.*"
   },
   {
-    "content": "*Say that Lina’s breasts are bigger.*"
+    "content": "*Сказать, что грудь Лины больше.*"
   },
   {
     "scene_name": "My tits aren't fake!"
@@ -43803,16 +43803,16 @@
     "text": "Ммм?"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Lina?"
@@ -43823,16 +43823,16 @@
     "text": "Ммм?"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Lina?"
@@ -43881,10 +43881,10 @@
     "text": "Что, удивлена?"
   },
   {
-    "content": "Yes"
+    "content": "Да"
   },
   {
-    "content": "No"
+    "content": "Нет"
   },
   {
     "scene_name": "Who is Lina?"
@@ -44164,16 +44164,16 @@
     "text": "У них так много историй!"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Rylai?"
@@ -44192,16 +44192,16 @@
     "text": "У них так много историй!"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Rylai?"
@@ -44578,13 +44578,13 @@
     "text": "Что мы можем здесь делать?"
   },
   {
-    "content": "*A battle magic contest*"
+    "content": "*Конкурс боевой магии*"
   },
   {
-    "content": "*A peaceful magic contest*"
+    "content": "*Конкурс мирной магии*"
   },
   {
-    "content": "*A quiz*"
+    "content": "*Викторина*"
   },
   {
     "scene_name": "On the street"
@@ -44623,10 +44623,10 @@
     "text": "Давайте. Не могу дождаться, когда что-нибудь подожгу."
   },
   {
-    "content": "*Start the battle contest*"
+    "content": "*Начать боевой конкурс*"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "On the street"
@@ -44665,7 +44665,7 @@
     "text": "Это должно быть сюрпризом только для посетителей нашей таверны!"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "On the street"
@@ -44694,7 +44694,7 @@
     "text": "Пойдём туда, где теплее!"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "scene_name": "Battle magic!"
@@ -44803,10 +44803,10 @@
     "text": "Это точно улучшит наши рейтинги!"
   },
   {
-    "content": "*Unzip the suit*"
+    "content": "*Расстегнуть костюм*"
   },
   {
-    "content": "*Don’t unzip it and do everything yourself*"
+    "content": "*Не расстёгивать и сделать всё самому*"
   },
   {
     "scene_name": "Battle magic!"
@@ -46038,10 +46038,10 @@
     "text": "Сегодня же праздник!"
   },
   {
-    "content": "*Give in*"
+    "content": "*Поддаться*"
   },
   {
-    "content": "*Keep yourself together*"
+    "content": "*Взять себя в руки*"
   },
   {
     "scene_name": "Luna's teasing"
@@ -46498,10 +46498,10 @@
     "text": "Расстегни хотя бы чуть-чуть!"
   },
   {
-    "content": "*Give in*"
+    "content": "*Поддаться*"
   },
   {
-    "content": "*Keep yourself together*"
+    "content": "*Взять себя в руки*"
   },
   {
     "scene_name": "Luna's teasing"
@@ -46812,16 +46812,16 @@
     "text": "Мм?"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Lina?"
@@ -46832,16 +46832,16 @@
     "text": "Мм?"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Lina?"
@@ -46890,10 +46890,10 @@
     "text": "Что, удивлена?"
   },
   {
-    "content": "Yes"
+    "content": "Да"
   },
   {
-    "content": "No"
+    "content": "Нет"
   },
   {
     "scene_name": "Who is Lina?"
@@ -47173,16 +47173,16 @@
     "text": "У них так много историй!"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Rylai?"
@@ -47201,16 +47201,16 @@
     "text": "У них так много историй!"
   },
   {
-    "content": "*Ask about alcohol*"
+    "content": "*Спросить об алкоголе*"
   },
   {
-    "content": "*Ask about her sister*"
+    "content": "*Спросить о её сестре*"
   },
   {
-    "content": "*Ask about Higgs*"
+    "content": "*Спросить о Хиггсе*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Who is Rylai?"
@@ -47764,10 +47764,10 @@
     "text": "Прекрати этот абсурд!"
   },
   {
-    "content": "*Defend the guy*"
+    "content": "*Заступиться за парня*"
   },
   {
-    "content": "*Defend Rylai*"
+    "content": "*Заступиться за Рилай*"
   },
   {
     "scene_name": "Don't mess with heroines!"
@@ -48587,10 +48587,10 @@
     "text": "Хм..."
   },
   {
-    "content": "*Suggest making Lina angry*"
+    "content": "*Предложить разозлить Лину*"
   },
   {
-    "content": "*Suggest making Lina horny*"
+    "content": "*Предложить завести Лину*"
   },
   {
     "scene_name": "What's wet does not burn"
@@ -49237,13 +49237,13 @@
     "text": "Моя задница лучше, чем у моей сестры?"
   },
   {
-    "content": "*Say that Lina’s ass is better*"
+    "content": "*Сказать, что задница Лины лучше*"
   },
   {
-    "content": "*Say that Rylai’s ass is better*"
+    "content": "*Сказать, что задница Рилай лучше*"
   },
   {
-    "content": "*Dodge the question*"
+    "content": "*Уйти от прямого ответа*"
   },
   {
     "scene_name": "What's wet does not burn"
@@ -49676,10 +49676,10 @@
     "text": "Я?"
   },
   {
-    "content": "*Suggest leaving Lina alone*"
+    "content": "*Предложить оставить Лину в покое*"
   },
   {
-    "content": "*Suggest making her angry and horny*"
+    "content": "*Предложить разозлить и завести её одновременно*"
   },
   {
     "scene_name": "What's wet does not burn"
@@ -50927,10 +50927,10 @@
     "text": "Щёлк — и обратно к конкурсу!"
   },
   {
-    "content": "*Agree*"
+    "content": "*Согласиться*"
   },
   {
-    "content": "*Decline*"
+    "content": "*Отказаться*"
   },
   {
     "scene_name": "Photoshoot"
@@ -51668,10 +51668,10 @@
     "text": "Обо мне? Давай, выкладывай, и продолжим."
   },
   {
-    "content": "*Ask a personal question*"
+    "content": "*Задать личный вопрос*"
   },
   {
-    "content": "*Focus on the photo shoot*"
+    "content": "*Сосредоточиться на фотосессии*"
   },
   {
     "scene_name": "Photoshoot"
@@ -52695,13 +52695,13 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*An enchantment contest*"
+    "content": "*Конкурс магического очарования*"
   },
   {
-    "content": "*An “endurance” contest*"
+    "content": "*Конкурс «выносливости»*"
   },
   {
-    "content": "*A cooking contest*"
+    "content": "*Конкурс кулинарии*"
   },
   {
     "id": "283506",
@@ -52745,7 +52745,7 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283513",
@@ -52788,7 +52788,7 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283520",
@@ -52821,10 +52821,10 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Start the contest*"
+    "content": "*Начать конкурс*"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283525",
@@ -52872,13 +52872,13 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*An enchantment contest*"
+    "content": "*Конкурс магического очарования*"
   },
   {
-    "content": "*An “endurance” contest*"
+    "content": "*Конкурс «выносливости»*"
   },
   {
-    "content": "*A cooking contest*"
+    "content": "*Конкурс кулинарии*"
   },
   {
     "id": "283606",
@@ -52922,7 +52922,7 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283613",
@@ -52985,10 +52985,10 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Start the “endurance” contest*"
+    "content": "*Начать конкурс «выносливости»*"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283624",
@@ -53026,7 +53026,7 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283630",
@@ -53074,13 +53074,13 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*An enchantment contest*"
+    "content": "*Конкурс магического очарования*"
   },
   {
-    "content": "*An “endurance” contest*"
+    "content": "*Конкурс «выносливости»*"
   },
   {
-    "content": "*A cooking contest*"
+    "content": "*Конкурс кулинарии*"
   },
   {
     "id": "283706",
@@ -53139,10 +53139,10 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Start the contest*"
+    "content": "*Начать конкурс*"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283716",
@@ -53185,7 +53185,7 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283723",
@@ -53223,7 +53223,7 @@
     "scene_name": "The Tavern"
   },
   {
-    "content": "*Consider your options*"
+    "content": "*Обдумать варианты*"
   },
   {
     "id": "283729",
@@ -53331,16 +53331,16 @@
     "text": "Луна, есть мысли?"
   },
   {
-    "content": "*Suggest ale*"
+    "content": "*Предложить эль*"
   },
   {
-    "content": "*Suggest an interesting cocktail*"
+    "content": "*Предложить интересный коктейль*"
   },
   {
-    "content": "*Suggest ambrosia*"
+    "content": "*Предложить амброзию*"
   },
   {
-    "content": "*Don’t interfere*"
+    "content": "*Не вмешиваться*"
   },
   {
     "scene_name": "Who is Patt"
@@ -53917,16 +53917,16 @@
     "text": "Ну дела."
   },
   {
-    "content": "*Suggest ale*"
+    "content": "*Предложить эль*"
   },
   {
-    "content": "*Suggest an interesting cocktail*"
+    "content": "*Предложить интересный коктейль*"
   },
   {
-    "content": "*Suggest ambrosia*"
+    "content": "*Предложить амброзию*"
   },
   {
-    "content": "*Don’t interfere*"
+    "content": "*Не вмешиваться*"
   },
   {
     "scene_name": "Who is Matt"
@@ -57329,13 +57329,13 @@
     "text": "Скажи, взяла бы ты Пэтта к себе в командиры?"
   },
   {
-    "content": "*Tell him Patt could be a commander*"
+    "content": "*Сказать ему, что Пэтт мог бы стать командиром*"
   },
   {
-    "content": "*Tell him Patt cannot be a good commander*"
+    "content": "*Сказать ему, что Пэтт не может быть хорошим командиром*"
   },
   {
-    "content": "*Deflect the question*"
+    "content": "*Увести разговор в сторону*"
   },
   {
     "scene_name": "Before the contest"
@@ -59089,13 +59089,13 @@
     "text": "Луна! Скажи, что я права!"
   },
   {
-    "content": "*Say that your own desires are more important*"
+    "content": "*Сказать, что собственные желания важнее*"
   },
   {
-    "content": "*Say that friendship is more important*"
+    "content": "*Сказать, что дружба важнее*"
   },
   {
-    "content": "*Deflect the question*"
+    "content": "*Увести разговор в сторону*"
   },
   {
     "scene_name": "Before the contest"
@@ -63863,10 +63863,10 @@
     "scene_name": "The end?"
   },
   {
-    "content": "*Hold one last contest*"
+    "content": "*Провести последний конкурс*"
   },
   {
-    "content": "*End the show*"
+    "content": "*Завершить шоу*"
   },
   {
     "id": "301255",
@@ -65103,10 +65103,10 @@
     "text": "Хорошо... Тогда я первый!"
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -65495,10 +65495,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -66034,10 +66034,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -66583,10 +66583,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
     "scene_name": "The end?"
@@ -67169,10 +67169,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
     "scene_name": "The end?"
@@ -67755,10 +67755,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
     "scene_name": "The end?"
@@ -68341,10 +68341,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
     "scene_name": "The end?"
@@ -68927,10 +68927,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -69098,10 +69098,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -69269,10 +69269,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -69440,10 +69440,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -69611,10 +69611,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -69782,10 +69782,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -69953,10 +69953,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -70124,10 +70124,10 @@
     "text": "..."
   },
   {
-    "content": "*Pick Rylai*"
+    "content": "*Выбрать Рилай*"
   },
   {
-    "content": "*Pick Lina*"
+    "content": "*Выбрать Лину*"
   },
   {
     "scene_name": "The end?"
@@ -70724,11 +70724,11 @@
     "text": "Хм..."
   },
   {
-    "content": "*Hold one last contest*",
+    "content": "*Провести последний конкурс*",
     "locked_choice": "It seems that rating of the show is too low..."
   },
   {
-    "content": "*End the show*"
+    "content": "*Завершить шоу*"
   },
   {
     "scene_name": "The end?"
@@ -72235,10 +72235,10 @@
     "text": "...придётся искупить вину лично."
   },
   {
-    "content": "*Accept her “apology”*"
+    "content": "*Принять её «извинения»*"
   },
   {
-    "content": "*Decline*"
+    "content": "*Отказаться*"
   },
   {
     "scene_name": "Sisterhood"
@@ -75100,10 +75100,10 @@
     "text": "Но стоит ли мне здесь оставаться?"
   },
   {
-    "content": "*Take a little break*"
+    "content": "*Сделать маленький перерыв*"
   },
   {
-    "content": "*Finish powdering your nose*"
+    "content": "*Закончить пудрить носик*"
   },
   {
     "scene_name": "The end?"
@@ -75206,10 +75206,10 @@
     "text": "Или мне остаться ещё на несколько минут?"
   },
   {
-    "content": "*Stay for a few more minutes*"
+    "content": "*Остаться ещё на несколько минут*"
   },
   {
-    "content": "*Collect yourself and leave*"
+    "content": "*Собраться и уйти*"
   },
   {
     "scene_name": "The end?"
@@ -75317,10 +75317,10 @@
     "text": "Или нет?"
   },
   {
-    "content": "*Unzip your suit*"
+    "content": "*Расстегнуть свой костюм*"
   },
   {
-    "content": "*Collect yourself and leave*"
+    "content": "*Собраться и уйти*"
   },
   {
     "scene_name": "The end?"
@@ -76793,13 +76793,13 @@
     "text": "У тебя есть вопросы?"
   },
   {
-    "content": "Remind me who I’m looking for."
+    "content": "Напомни, кого я ищу."
   },
   {
-    "content": "What is the merchant supposed to give to you?"
+    "content": "Что торговец должен тебе отдать?"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "So that's assassin!"
@@ -78865,16 +78865,16 @@
     "text": "Мимир слушает. Мимир всё равно не может от них сбежать."
   },
   {
-    "content": "*Ask about fixing the crystal*"
+    "content": "*Спросить о починке кристалла*"
   },
   {
-    "content": "*Ask about his strange manner of speaking*"
+    "content": "*Спросить о его странной манере речи*"
   },
   {
-    "content": "*Show him the Void Stone Ring*"
+    "content": "*Показать ему кольцо с Void Stone*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Mimihr"
@@ -79322,10 +79322,10 @@
     "text": "Так что выберешь?"
   },
   {
-    "content": "*Another round of “Never have I ever...”*"
+    "content": "*Ещё один раунд «Я никогда не...»*"
   },
   {
-    "content": "*Unlock the Gloryhole bathroom stall*",
+    "content": "*Открыть кабинку с глори-хоул*",
     "locked_choice": "In future versions!"
   },
   {
@@ -79584,10 +79584,10 @@
     "text": "Я думала, сейчас начнутся по-настоящему неприличные просьбы."
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Striptease"
@@ -80159,10 +80159,10 @@
     "text": "..."
   },
   {
-    "content": "*Luna will dance*"
+    "content": "*Луна потанцует*"
   },
   {
-    "content": "*Lanaya will dance*"
+    "content": "*Ланая потанцует*"
   },
   {
     "scene_name": "Striptease"
@@ -80250,10 +80250,10 @@
     "text": "..."
   },
   {
-    "content": "*Keep going*"
+    "content": "*Продолжать*"
   },
   {
-    "content": "*Let Lanaya dance*"
+    "content": "*Позволить Ланае станцевать*"
   },
   {
     "scene_name": "Striptease"
@@ -81502,10 +81502,10 @@
     "text": "Я так и знала..."
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Tits licking"
@@ -82338,10 +82338,10 @@
     "text": "..."
   },
   {
-    "content": "*He should lick Luna’s tits*"
+    "content": "*Ему следует вылизать сиськи Луны*"
   },
   {
-    "content": "*He should lick Lanaya’s tits*"
+    "content": "*Ему следует вылизать сиськи Ланаи*"
   },
   {
     "scene_name": "Tits licking"
@@ -83515,10 +83515,10 @@
     "text": "Я всегда любила такие вопросы."
   },
   {
-    "content": "*Kiss Lanaya*"
+    "content": "*Поцеловать Ланаю*"
   },
   {
-    "content": "*End the show*"
+    "content": "*Завершить шоу*"
   },
   {
     "scene_name": "Tits licking"
@@ -83767,10 +83767,10 @@
     "scene_name": "Mimihr"
   },
   {
-    "content": "*Show him the Amethyst Necklace*"
+    "content": "*Показать ему Аметистовое ожерелье*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "id": "410000",
@@ -83982,16 +83982,16 @@
     "text": "..."
   },
   {
-    "content": "*Ask who’s the friend he’s talking about*"
+    "content": "*Спросить, о какой подруге он говорит*"
   },
   {
-    "content": "*Ask how long they had been waiting to meet*"
+    "content": "*Спросить, как долго они ждали встречи*"
   },
   {
-    "content": "*Ask about the amethyst on the elf’s neck*"
+    "content": "*Спросить об аметисте на шее эльфийки*"
   },
   {
-    "content": "*Get away from the crazy elf*"
+    "content": "*Убраться подальше от сумасшедшей эльфийки*"
   },
   {
     "scene_name": "Winfrid"
@@ -84411,10 +84411,10 @@
     "text": "Она наверняка откажет..."
   },
   {
-    "content": "*Tell him he should*"
+    "content": "*Сказать ему, что следует*"
   },
   {
-    "content": "*Talk him out of it*"
+    "content": "*Отговорить его*"
   },
   {
     "scene_name": "Winfrid"
@@ -84511,10 +84511,10 @@
     "text": "..."
   },
   {
-    "content": "*Ask what got the elf that drunk*"
+    "content": "*Спросить, что так напоило эльфийку*"
   },
   {
-    "content": "*Get away from the crazy elf*"
+    "content": "*Убраться подальше от сумасшедшей эльфийки*"
   },
   {
     "scene_name": "Aldred"
@@ -84613,16 +84613,16 @@
     "text": "..."
   },
   {
-    "content": "*Ask Aldred about his personal business here*"
+    "content": "*Спросить Алдреда, что за личные дела привели его сюда*"
   },
   {
-    "content": "*Ask Aldred to watch his tongue - he is talking to a famous heroine*"
+    "content": "*Сказать Алдреду следить за языком — он разговаривает со знаменитой героиней*"
   },
   {
-    "content": "*Tell Aldred he should try Owner’s new milk cocktail*"
+    "content": "*Сказать Алдреду попробовать новый молочный коктейль Хозяина*"
   },
   {
-    "content": "*Get away from the snob*"
+    "content": "*Убраться подальше от сноба*"
   },
   {
     "scene_name": "Aldred"
@@ -84825,10 +84825,10 @@
     "text": "Было бы замечательно встретить единомышленника, любителя изысканных напитков... Но, увы, вкусы местных далеки от моих."
   },
   {
-    "content": "*Tell Aldred he should talk to Lanaya*"
+    "content": "*Сказать Алдреду поговорить с Ланайей*"
   },
   {
-    "content": "*Tell Aldred he should talk to Owner about the drink menu personally*"
+    "content": "*Сказать Алдреду лично поговорить с Хозяином о меню напитков*"
   },
   {
     "scene_name": "Aldred"
@@ -85028,25 +85028,25 @@
     "text": "..."
   },
   {
-    "content": "*Ask why Oswin isn't drinking*"
+    "content": "*Спросить, почему Освин не пьёт*"
   },
   {
-    "content": "*Ask what he’s doing this far away from Kalabor*"
+    "content": "*Спросить, что он делает так далеко от Калабора*"
   },
   {
-    "content": "*Ask about artifact recipes*"
+    "content": "*Спросить о рецептах артефактов*"
   },
   {
-    "content": "*Ask about his lower armor*"
+    "content": "*Спросить о его нижней броне*"
   },
   {
-    "content": "*Ask about the amethyst*"
+    "content": "*Спросить об аметисте*"
   },
   {
-    "content": "*Buy the amethyst back*"
+    "content": "*Выкупить аметист*"
   },
   {
-    "content": "*Leave*"
+    "content": "*Уйти*"
   },
   {
     "scene_name": "Oswin"
@@ -85180,10 +85180,10 @@
     "text": "Может, попробую счастья и попрошу кого-нибудь другого."
   },
   {
-    "content": "*Suggest asking one of the men*"
+    "content": "*Предложить спросить кого-то из мужчин*"
   },
   {
-    "content": "*Suggest asking Lanaya*"
+    "content": "*Предложить спросить Ланаю*"
   },
   {
     "scene_name": "Oswin"
@@ -85642,10 +85642,10 @@
     "text": "Что скажешь?"
   },
   {
-    "content": "*Sell the amethyst*"
+    "content": "*Продать аметист*"
   },
   {
-    "content": "*Don’t sell it*"
+    "content": "*Не продавать*"
   },
   {
     "scene_name": "Oswin"
@@ -85829,11 +85829,11 @@
     "text": "Я обязательно запомню это приключение!"
   },
   {
-    "content": "*Agree*",
+    "content": "*Согласиться*",
     "locked_choice": "In future versions!"
   },
   {
-    "content": "*Decline*"
+    "content": "*Отказаться*"
   },
   {
     "scene_name": "Oswin"
@@ -85973,13 +85973,13 @@
     "text": "..."
   },
   {
-    "content": "*Ask why a creep came to the tavern*"
+    "content": "*Спросить, зачем крип пришёл в таверну*"
   },
   {
-    "content": "*Ask about the question the creep wanted to ask*"
+    "content": "*Спросить, что за вопрос хотел задать крип*"
   },
   {
-    "content": "*Get away from the strange creep*"
+    "content": "*Убраться подальше от странного крипа*"
   },
   {
     "scene_name": "Berenwald"
@@ -86208,10 +86208,10 @@
     "text": "Дай подумать."
   },
   {
-    "content": "*He should ask Lanaya for help*"
+    "content": "*Ему следует попросить помощи у Ланаи*"
   },
   {
-    "content": "*He should ask Owner for help*"
+    "content": "*Ему следует попросить помощи у Хозяина*"
   },
   {
     "scene_name": "Berenwald"
@@ -86325,10 +86325,10 @@
     "text": "Выпить или поцеловать Мирану?"
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Kiss Mirana*"
+    "content": "*Поцеловать Мирану*"
   },
   {
     "scene_name": "Berenwald"
@@ -86479,7 +86479,7 @@
     "text": "..."
   },
   {
-    "content": "*Listen to the conversation*"
+    "content": "*Послушать разговор*"
   },
   {
     "scene_name": "Make this dick cum"
@@ -86854,13 +86854,13 @@
     "text": "И при этом он такой густой... это волшебство!"
   },
   {
-    "content": "*Ask for a cocktail*"
+    "content": "*Попросить коктейль*"
   },
   {
-    "content": "*Decline*"
+    "content": "*Отказаться*"
   },
   {
-    "content": "*Ask for your ring back!*"
+    "content": "*Потребовать кольцо обратно!*"
   },
   {
     "scene_name": "Make this dick cum"
@@ -87285,16 +87285,16 @@
     "text": "*шёпотом* Надо что-то делать с этой ногой."
   },
   {
-    "content": "*Try to move it*"
+    "content": "*Попытаться сдвинуть*"
   },
   {
-    "content": "*Try to hit it*"
+    "content": "*Попытаться ударить*"
   },
   {
-    "content": "*Try to talk*"
+    "content": "*Попытаться говорить*"
   },
   {
-    "content": "*Do something*"
+    "content": "*Сделать что-нибудь*"
   },
   {
     "scene_name": "Make this dick cum"
@@ -87532,10 +87532,10 @@
     "text": "(Но я не хочу и дальше сидеть под этим столом!)"
   },
   {
-    "content": "*Make the dick cum*"
+    "content": "*Заставить член кончить*"
   },
   {
-    "content": "*Use force*"
+    "content": "*Использовать силу*"
   },
   {
     "scene_name": "Make this dick cum"
@@ -87664,7 +87664,7 @@
     "text": "..."
   },
   {
-    "content": "*Listen to the conversation*"
+    "content": "*Послушать разговор*"
   },
   {
     "scene_name": "Make this dick cum"
@@ -88565,10 +88565,10 @@
     "text": "Дай-ка вспомню, насколько я близка с кем-то из своих подруг... (Вопрос: Я никогда не обменивалась одеждой ни с кем!)"
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Don’t drink*"
+    "content": "*Не пить*"
   },
   {
     "scene_name": "Never have I ever swapped clothes!"
@@ -91263,13 +91263,13 @@
     "text": "Я больше не могу сдерживаться!"
   },
   {
-    "content": "*Let them cum on Luna*"
+    "content": "*Позволить кончить на Луну*"
   },
   {
-    "content": "*Let them cum on Lanaya*"
+    "content": "*Позволить кончить на Ланаю*"
   },
   {
-    "content": "*Let them cum on both*"
+    "content": "*Позволить кончить на обеих*"
   },
   {
     "scene_name": "Hotswap"
@@ -91796,10 +91796,10 @@
     "text": "Могу осторожненько заглянуть в сумки... Просто чтобы убедиться, что Освин говорил правду!"
   },
   {
-    "content": "*Check the bags*"
+    "content": "*Проверить сумки*"
   },
   {
-    "content": "*Do not*"
+    "content": "*Не делать этого*"
   },
   {
     "scene_name": "Horseplay"
@@ -92194,7 +92194,7 @@
     "text": "Может, мне побыть с тобой ещё немного? Мне стоит?"
   },
   {
-    "content": "*Leave before someone notices*"
+    "content": "*Уйти, пока никто не заметил*"
   },
   {
     "scene_name": "Horseplay"
@@ -92589,13 +92589,13 @@
     "text": "Не могу дождаться этого зрелища!"
   },
   {
-    "content": "*Split the mug*"
+    "content": "*Поделиться кружкой*"
   },
   {
-    "content": "*Give the mug to Luna*"
+    "content": "*Отдать кружку Луне*"
   },
   {
-    "content": "*Give the mug to Lanaya*"
+    "content": "*Отдать кружку Ланае*"
   },
   {
     "scene_name": "The glass of cum"
@@ -95425,13 +95425,13 @@
     "text": "Но разве это не будет слишком непристойно?"
   },
   {
-    "content": "*Bet 100 gold on Lanaya’s mouth being full*"
+    "content": "*Поставить 100 золота на то, что рот Ланаи занят*"
   },
   {
-    "content": "*Bet 100 gold on Lanaya’s mouth being empty*"
+    "content": "*Поставить 100 золота на то, что рот Ланаи пуст*"
   },
   {
-    "content": "*Don’t bet*"
+    "content": "*Не ставить*"
   },
   {
     "scene_name": "The glass of cum"
@@ -96657,10 +96657,10 @@
     "text": "Она точно докажет, что она — самая преданная служительница твоей богини."
   },
   {
-    "content": "*Luna is the most devoted servant!*"
+    "content": "*Луна — самая преданная служительница!*"
   },
   {
-    "content": "*Leave this madman alone*"
+    "content": "*Оставить этого безумца в покое*"
   },
   {
     "scene_name": "The Goddess Herself"
@@ -98628,7 +98628,7 @@
     "text": "..."
   },
   {
-    "content": "*About summoning Selemene...*"
+    "content": "*О призыве Селемины...*"
   },
   {
     "scene_name": "The Goddess Herself"
@@ -98677,10 +98677,10 @@
     "text": "К чему волноваться о том, о чём взрослые вполне могут договориться и без тебя?"
   },
   {
-    "content": "*Agree to summon Selemene*"
+    "content": "*Согласиться призвать Селемину*"
   },
   {
-    "content": "*Leave again*"
+    "content": "*Уйти снова*"
   },
   {
     "scene_name": "The Goddess Herself"
@@ -99117,13 +99117,13 @@
     "text": "Не волнуйся. Я сделаю правильный выбор."
   },
   {
-    "content": "*Let the guy play with Luna’s tits*"
+    "content": "*Позволить парню поиграть с сиськами Луны*"
   },
   {
-    "content": "*Let Lanaya show off her titjob mastery*"
+    "content": "*Позволить Ланае показать своё мастерство испанского*"
   },
   {
-    "content": "*Agree to a “contest” between Luna and Lanaya*"
+    "content": "*Согласиться на «конкурс» между Луной и Ланайей*"
   },
   {
     "scene_name": "Punishing the Boobs"
@@ -101137,10 +101137,10 @@
     "text": "..."
   },
   {
-    "content": "*Kiss Lanaya*"
+    "content": "*Поцеловать Ланаю*"
   },
   {
-    "content": "*Hesitate*"
+    "content": "*Сомневаться*"
   },
   {
     "scene_name": "Two Mouths, Four Breasts"
@@ -102177,13 +102177,13 @@
     "text": "А теперь давай подумаем о вариантах."
   },
   {
-    "content": "*Use feet*"
+    "content": "*Использовать ступни*"
   },
   {
-    "content": "*Use asses*"
+    "content": "*Использовать задницы*"
   },
   {
-    "content": "*Use armpit*"
+    "content": "*Использовать подмышки*"
   },
   {
     "scene_name": "Never have I ever rubbed against a woman!"
@@ -107018,7 +107018,7 @@
     "text": "Ланая..."
   },
   {
-    "content": "*Look for Lanaya*"
+    "content": "*Поискать Ланаю*"
   },
   {
     "scene_name": "Veiled Blowjob"
@@ -110474,11 +110474,11 @@
     "text": "Лучше помоги мне развлечь гостей."
   },
   {
-    "content": "Go to Mirana (Orgy with Goth Bimbo)",
+    "content": "Пойти к Миране (оргия с гот-бимбо)",
     "locked_choice": "Online Only"
   },
   {
-    "content": "Stay with Owner"
+    "content": "Остаться с Хозяином"
   },
   {
     "scene_name": "Bimbo cum dumpster"
@@ -114670,13 +114670,13 @@
     "text": "И, вероятно, самый волнующий..."
   },
   {
-    "content": "*Put Luna's ass up for auction*"
+    "content": "*Выставить попку Луны на аукцион*"
   },
   {
-    "content": "*Put Lanaya's ass up for auction*"
+    "content": "*Выставить попку Ланаи на аукцион*"
   },
   {
-    "content": "*Put the futa potion up for auction*"
+    "content": "*Выставить фута-зелье на аукцион*"
   },
   {
     "scene_name": "Anal Enticement"
@@ -116503,10 +116503,10 @@
     "text": "*шёпотом* Что им сказать..."
   },
   {
-    "content": "*Lanaya's got a very firm butt!*"
+    "content": "*У Ланаи очень упругая попка!*"
   },
   {
-    "content": "*I'm going to prepare Lanaya's hole for you!*"
+    "content": "*Я подготовлю тебе дырочку Ланаи!*"
   },
   {
     "scene_name": "Fluffed Up For Purchase"
@@ -116710,10 +116710,10 @@
     "text": "*шёпотом* Что им сказать..."
   },
   {
-    "content": "*Lanaya loves it when you cum in her butt!*"
+    "content": "*Ланая обожает, когда кончают ей в попку!*"
   },
   {
-    "content": "*Lanaya cums way more when she gets fucked in the ass!*"
+    "content": "*Ланая кончает в разы сильнее, когда её имеют в зад!*"
   },
   {
     "scene_name": "Fluffed Up For Purchase"
@@ -116935,16 +116935,16 @@
     "text": ""
   },
   {
-    "content": "*Lanaya is crazy for big dicks!*"
+    "content": "*Ланая без ума от больших членов!*"
   },
   {
-    "content": "*Lanaya is ready for even the biggest of dicks!*"
+    "content": "*Ланая готова даже к самым большим членам!*"
   },
   {
-    "content": "*Lanaya can take even a massive cock!*"
+    "content": "*Ланая сможет принять даже огромный член!*"
   },
   {
-    "content": "*Lanaya loses it when you stick a huge cock inside her!*"
+    "content": "*Ланая теряет голову, когда внутрь неё вставляют огромный член!*"
   },
   {
     "scene_name": "Fluffed Up For Purchase"
@@ -118233,10 +118233,10 @@
     "text": "Я подброшу монетку за..."
   },
   {
-    "content": "...for Luna."
+    "content": "...ради Луны."
   },
   {
-    "content": "...for Lanaya."
+    "content": "...ради Ланаи."
   },
   {
     "scene_name": "Futa Potion"
@@ -121169,13 +121169,13 @@
     "text": "Хе-хе! Конечно, не скажу. (Вопрос: Я никогда не занимался сексом связанным!)"
   },
   {
-    "content": "*Tie Luna up*"
+    "content": "*Связать Луну*"
   },
   {
-    "content": "*Watch Lanaya's lesson*"
+    "content": "*Посмотреть на урок Ланаи*"
   },
   {
-    "content": "*Split the request between the two*"
+    "content": "*Разделить просьбу между двумя*"
   },
   {
     "scene_name": "Under His Control"
@@ -121963,10 +121963,10 @@
     "text": "*шёпотом* Нужно просто попросить..."
   },
   {
-    "content": "*Luna asks to fuck her*"
+    "content": "*Луна просит трахнуть её*"
   },
   {
-    "content": "*Luna asks to be untied*"
+    "content": "*Луна просит развязать её*"
   },
   {
     "scene_name": "Under His Control"
@@ -125463,10 +125463,10 @@
     "text": "Твои слова дали мне пищу для размышлений..."
   },
   {
-    "content": "*Flirt with Lanaya*"
+    "content": "*Флиртовать с Ланайей*"
   },
   {
-    "content": "*Give a serious answer*"
+    "content": "*Дать серьёзный ответ*"
   },
   {
     "scene_name": "Flirty Luna"
@@ -125829,10 +125829,10 @@
     "text": "*шёпотом* Или им это действительно нравится...?"
   },
   {
-    "content": "*Drink*"
+    "content": "*Выпить*"
   },
   {
-    "content": "*Do not*"
+    "content": "*Не делать этого*"
   },
   {
     "scene_name": "Help with blowjob"
@@ -126445,13 +126445,13 @@
     "text": "..."
   },
   {
-    "content": "*Luna will help Lanaya with a regular dick*"
+    "content": "*Луна поможет Ланае с обычным членом*"
   },
   {
-    "content": "*Lanaya will help Luna with a regular dick*"
+    "content": "*Ланая поможет Луне с обычным членом*"
   },
   {
-    "content": "*Ogre*"
+    "content": "*Огр*"
   },
   {
     "scene_name": "Help with blowjob"
@@ -126461,13 +126461,13 @@
     "text": "..."
   },
   {
-    "content": "*Luna will help Lanaya with a regular dick*"
+    "content": "*Луна поможет Ланае с обычным членом*"
   },
   {
-    "content": "*Lanaya will help Luna with a regular dick*"
+    "content": "*Ланая поможет Луне с обычным членом*"
   },
   {
-    "content": "*Ogre*"
+    "content": "*Огр*"
   },
   {
     "scene_name": "Help with blowjob"
@@ -130092,10 +130092,10 @@
     "text": "Или... Как думаешь, не будет ли уместнее назвать нас..."
   },
   {
-    "content": "*...partners?*"
+    "content": "*...партнёры?*"
   },
   {
-    "content": "*...lovers?*"
+    "content": "*...любовники?*"
   },
   {
     "scene_name": "Strange Door"
@@ -130996,10 +130996,10 @@
     "text": "Гмх...!"
   },
   {
-    "content": "*Choose the mysterious phylactery*"
+    "content": "*Выбрать загадочную филактерию*"
   },
   {
-    "content": "*Choose the strange dildo*"
+    "content": "*Выбрать странный дилдо*"
   },
   {
     "scene_name": "Strange Door"
@@ -135913,31 +135913,31 @@
     "scene_name": "Oho! Lyralei!"
   },
   {
-    "content": "*Tell the story of how Lyralei ran into a wounded Axe*"
+    "content": "*Рассказать историю о том, как Лиралей наткнулась на раненого Акса*"
   },
   {
-    "content": "*Tell the story of how Lyralei used her breasts as a distraction*"
+    "content": "*Рассказать историю о том, как Лиралей отвлекала всех своей грудью*"
   },
   {
-    "content": "*Tell the story of how Lyralei got stuck in a wall*"
+    "content": "*Рассказать историю о том, как Лиралей застряла в стене*"
   },
   {
-    "content": "*Tell the story of how Lyralei ran into a drunk Axe*"
+    "content": "*Рассказать историю о том, как Лиралей наткнулась на пьяного Акса*"
   },
   {
-    "content": "*Tell the story of how Lyralei substituted for Lina... in the bathroom*"
+    "content": "*Рассказать историю о том, как Лиралей заменила Лину... в туалете*"
   },
   {
-    "content": "*Tell the story of how Lyralei got lost in a cave*"
+    "content": "*Рассказать историю о том, как Лиралей заблудилась в пещере*"
   },
   {
-    "content": "*Tell the story of Lyralei's table dance*"
+    "content": "*Рассказать историю о танце Лиралей на столе*"
   },
   {
-    "content": "*Tell the story of how Lyralei got into an argument with the soldiers*"
+    "content": "*Рассказать историю о том, как Лиралей поругалась с солдатами*"
   },
   {
-    "content": "*Tell the story of how Lyralei can be dominated*"
+    "content": "*Рассказать историю о том, как Лиралей можно подчинить*"
   },
   {
     "id": "600171",
@@ -136030,10 +136030,10 @@
     "text": "Она..."
   },
   {
-    "content": "...tended to his wounds."
+    "content": "...обработал его раны."
   },
   {
-    "content": "...jerked off his dick."
+    "content": "...подрочил его член."
   },
   {
     "scene_name": "Nursed Back to Health"
@@ -136406,10 +136406,10 @@
     "text": "Но какое-то мимолётное чувство не давало её душе покоя..."
   },
   {
-    "content": "*Suddenly, Lyralei noticed a bulge in Axe's pants*"
+    "content": "*Внезапно Лиралей заметила выпуклость в штанах Акса*"
   },
   {
-    "content": "*Lyralei left Axe to recuperate*"
+    "content": "*Лиралей оставила Акса приходить в себя*"
   },
   {
     "scene_name": "Nursed Back to Health"
@@ -137883,10 +137883,10 @@
     "text": "Но с ним была всего одна проблема..."
   },
   {
-    "content": "...he was very suspicious."
+    "content": "...он был очень подозрительным."
   },
   {
-    "content": "...he was a huge, dirty, stinking oglodi."
+    "content": "...это был огромный, грязный, вонючий оглоди."
   },
   {
     "scene_name": "Proving Her Size"
@@ -140523,10 +140523,10 @@
     "text": "Ты ещё здесь?"
   },
   {
-    "content": "*Help Lyralei*"
+    "content": "*Помочь Лиралей*"
   },
   {
-    "content": "*Go about your business*"
+    "content": "*Заняться своими делами*"
   },
   {
     "scene_name": "A Lesson In Humility"
@@ -141419,10 +141419,10 @@
     "text": "..."
   },
   {
-    "content": "*Lyralei decided to just ask to be pulled out*"
+    "content": "*Лиралей решила просто попросить вытащить её*"
   },
   {
-    "content": "*Lyralei decided to ask to be pulled out and get the bag of coffee*"
+    "content": "*Лиралей решила попросить вытащить её и получить мешок кофе*"
   },
   {
     "scene_name": "Stuck In The Cat Flap"
@@ -143152,10 +143152,10 @@
     "text": "Эти двое голубков так быстро нашли общий язык..."
   },
   {
-    "content": "*Do what Axe wants*"
+    "content": "*Сделать, как хочет Акс*"
   },
   {
-    "content": "*Do what Lyralei wants*"
+    "content": "*Сделать, как хочет Лиралей*"
   },
   {
     "scene_name": "Tell the story of how Lyralei ran into a drunk Axe"
@@ -144843,10 +144843,10 @@
     "text": "Я могу столкнуться с..."
   },
   {
-    "content": "*...completely regular male penises?*"
+    "content": "*...совершенно обычные мужские члены?*"
   },
   {
-    "content": "*...massive, dirty, stinking meat rods!*"
+    "content": "*...огромные, грязные, вонючие мясные дубинки!*"
   },
   {
     "scene_name": "Gloryhole Substitute"
@@ -147911,16 +147911,16 @@
     "text": "Ну ладно... Посмотрим, что у нас тут есть..."
   },
   {
-    "content": "*Choose the broom*"
+    "content": "*Выбрать метлу*"
   },
   {
-    "content": "*Choose the tin cookware*"
+    "content": "*Выбрать жестяную посуду*"
   },
   {
-    "content": "*Choose the Robe of the Magi*"
+    "content": "*Выбрать Robe of the Magi*"
   },
   {
-    "content": "*Choose the red substance-covered knife*"
+    "content": "*Выбрать нож, покрытый красным веществом*"
   },
   {
     "scene_name": "Lyralei and the Tentacle Cave"
@@ -148662,13 +148662,13 @@
     "text": "Выбери предмет..."
   },
   {
-    "content": "*Choose spyglass*"
+    "content": "*Выбрать подзорную трубу*"
   },
   {
-    "content": "*Choose Staff of Wizardry*"
+    "content": "*Выбрать Staff of Wizardry*"
   },
   {
-    "content": "*Choose red candles*"
+    "content": "*Выбрать красные свечи*"
   },
   {
     "scene_name": "Lyralei and the Tentacle Cave"
@@ -149593,10 +149593,10 @@
     "text": "Посмотрим, не выделяется ли что-нибудь."
   },
   {
-    "content": "*Choose the parchment scroll*"
+    "content": "*Выбрать пергаментный свиток*"
   },
   {
-    "content": "*Choose the suspicious bottle*"
+    "content": "*Выбрать подозрительную бутылку*"
   },
   {
     "scene_name": "Lyralei and the Tentacle Cave"
@@ -151623,7 +151623,7 @@
     "text": "А первого помощника я уже выбрала."
   },
   {
-    "content": "*Pick the first legionary and keep dancing*"
+    "content": "*Выбрать первого легионера и продолжать танцевать*"
   },
   {
     "scene_name": "Dancing for the Cause"
@@ -151712,10 +151712,10 @@
     "text": "Раз уж я ищу настоящих мужчин, сниму свою..."
   },
   {
-    "content": "*...top*"
+    "content": "*...сверху*"
   },
   {
-    "content": "*...bottom*"
+    "content": "*...снизу*"
   },
   {
     "scene_name": "Dancing for the Cause"
@@ -151958,10 +151958,10 @@
     "text": "Ну! А теперь..."
   },
   {
-    "content": "*Keep dancing*"
+    "content": "*Продолжать танцевать*"
   },
   {
-    "content": "*End it here*"
+    "content": "*Закончить на этом*"
   },
   {
     "scene_name": "Dancing for the Cause"
@@ -152204,10 +152204,10 @@
     "text": "Ну! А теперь..."
   },
   {
-    "content": "*Keep dancing*"
+    "content": "*Продолжать танцевать*"
   },
   {
-    "content": "*End it here*"
+    "content": "*Закончить на этом*"
   },
   {
     "scene_name": "Dancing for the Cause"
@@ -152600,10 +152600,10 @@
     "text": "Ну! А теперь..."
   },
   {
-    "content": "*Keep dancing*"
+    "content": "*Продолжать танцевать*"
   },
   {
-    "content": "*End it here*"
+    "content": "*Закончить на этом*"
   },
   {
     "scene_name": "Dancing for the Cause"
@@ -152996,10 +152996,10 @@
     "text": "Ну! А теперь..."
   },
   {
-    "content": "*Keep dancing*"
+    "content": "*Продолжать танцевать*"
   },
   {
-    "content": "*End it here*"
+    "content": "*Закончить на этом*"
   },
   {
     "scene_name": "Dancing for the Cause"
@@ -153519,10 +153519,10 @@
     "text": "Да! По-другому тут не выйдет, танцовщица!"
   },
   {
-    "content": "*Take the belts off*"
+    "content": "*Снять ремни*"
   },
   {
-    "content": "*Suggest they wear condoms*"
+    "content": "*Предложить им надеть презервативы*"
   },
   {
     "scene_name": "Dancing for the Cause"
@@ -155176,10 +155176,10 @@
     "text": "Они помогут превратить твой рот в ёмкость для..."
   },
   {
-    "content": "*...spit*"
+    "content": "*...слюна*"
   },
   {
-    "content": "*...semen*"
+    "content": "*...сперма*"
   },
   {
     "scene_name": "Test of Spirit"
@@ -157013,10 +157013,10 @@
     "text": "С этими словами она потянула голову Лиралей вниз..."
   },
   {
-    "content": "...to her pussy."
+    "content": "...к её киске."
   },
   {
-    "content": "...to her cock."
+    "content": "...к её члену."
   },
   {
     "scene_name": "Tresdin's Domination"
